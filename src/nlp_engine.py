@@ -14,29 +14,35 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 from training.data_utils import MODELS_DIR, preprocess_cleaned, preprocess_transformer
 from training.train_bilstm import BiLSTMAttentionClassifier, encode_text
 
+FINETUNED_XLMR_DIR = MODELS_DIR / "xlmr_multilingual_finetuned"
 FINETUNED_DIR = MODELS_DIR / "distilroberta_finetuned"
 BILSTM_CKPT = MODELS_DIR / "bilstm_attention.pt"
 CLASSICAL_JOBLIB = MODELS_DIR / "classical_tfidf_logreg.joblib"
 FALLBACK_MULTILINGUAL = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
 
 MODEL_REGISTRY = {
+    "finetuned_xlmr_multilingual": {
+        "display_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+        "type": "hf_local",
+        "path": FINETUNED_XLMR_DIR,
+    },
     "finetuned_distilroberta": {
-        "display_name": "Fine-Tuned DistilRoBERTa (Ours)",
+        "display_name": "Fine-Tuned DistilRoBERTa (Ours — EN)",
         "type": "hf_local",
         "path": FINETUNED_DIR,
     },
     "custom_bilstm": {
-        "display_name": "Custom BiLSTM + Attention (Ours)",
+        "display_name": "Custom BiLSTM + Attention (Ours — EN)",
         "type": "bilstm",
         "path": BILSTM_CKPT,
     },
     "tuned_tfidf_logreg": {
-        "display_name": "Tuned TF-IDF + LogReg (Ours)",
+        "display_name": "Tuned TF-IDF + LogReg (Ours — EN)",
         "type": "classical",
         "path": CLASSICAL_JOBLIB,
     },
     "multilingual_xlmr": {
-        "display_name": "XLM-RoBERTa Multilingual (Fallback / TR+EN)",
+        "display_name": "XLM-RoBERTa Pretrained (Fallback — EN + TR)",
         "type": "hf_hub",
         "path": FALLBACK_MULTILINGUAL,
     },

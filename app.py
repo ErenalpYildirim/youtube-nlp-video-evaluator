@@ -207,6 +207,70 @@ def render_comment_card(item: dict) -> None:
     )
 
 
+@st.fragment(run_every=3)
+def render_live_training_monitor() -> None:
+    st.markdown("### 📡 Live Training Monitor (Auto-Updates Every 3s)")
+    status_path = EVAL_DIR / "live_training_status.json"
+    if not status_path.exists():
+        st.info("No active or recent live training telemetry found (`eval/live_training_status.json`).")
+        return
+
+    try:
+        data = json.loads(status_path.read_text(encoding="utf-8"))
+    except Exception:
+        st.caption("Reading live status update...")
+        return
+
+    status = data.get("status", "unknown")
+    badge_color = "#16a34a" if status == "completed" else ("#2563eb" if status == "running" else "#f59e0b")
+    st.markdown(
+        f"**Model:** `{data.get('model', 'N/A')}` · **Device:** `{data.get('device', 'N/A')}` · "
+        f"**Status:** <span style='color:{badge_color};font-weight:700'>{status.upper()}</span>",
+        unsafe_allow_html=True,
+    )
+    st.caption(data.get("message", ""))
+
+    pct = float(data.get("progress_pct", 0.0))
+    st.progress(min(1.0, max(0.0, pct / 100.0)), text=f"{pct:.1f}% Complete — Step {data.get('global_step', 0)} / {data.get('total_steps', 0)}")
+
+    m1, m2, m3, m4, m5 = st.columns(5)
+    m1.metric("⏳ Remaining (ETA)", data.get("eta_str", "--"))
+    m2.metric("⏱️ Elapsed", data.get("elapsed_str", "--"))
+    m3.metric("🔁 Epoch", f"{data.get('epoch', 0)} / {data.get('total_epochs', 0)}")
+    cur_loss = data.get("current_loss")
+    m4.metric("📉 Live Loss", f"{cur_loss:.4f}" if isinstance(cur_loss, (int, float)) else "--")
+    m5.metric("🖥️ GPU VRAM", f"{data.get('gpu_mem_mb', 0):.0f} MB")
+
+    step_hist = data.get("step_history", [])
+    if step_hist:
+        df_steps = pd.DataFrame(step_hist)
+        fig_loss = px.line(
+            df_steps,
+            x="step",
+            y="loss",
+            title="Real-Time Training Loss Curve",
+            labels={"step": "Optimizer Step", "loss": "Weighted Cross-Entropy Loss"},
+        )
+        fig_loss.update_layout(height=280, margin=dict(l=15, r=15, t=40, b=15))
+        st.plotly_chart(fig_loss, use_container_width=True)
+
+    ep_hist = data.get("epoch_history", [])
+    if ep_hist:
+        st.markdown("#### Epoch Validation Progress (English vs. Turkish)")
+        st.dataframe(pd.DataFrame(ep_hist), use_container_width=True, hide_index=True)
+
+    final_m = data.get("final_metrics")
+    if final_m:
+        st.markdown("#### Final Multilingual Test Evaluation")
+        rows = [
+            {"Benchmark": "EN TweetEval Test (N=12,284)", **final_m["en_tweeteval_test"]},
+            {"Benchmark": "TR Winvoker Test (N=5,000)", **final_m["tr_winvoker_test"]},
+            {"Benchmark": "EN YouTube Domain Test (N=90)", **final_m["en_youtube_test"]},
+            {"Benchmark": "TR YouTube Domain Test (N=60)", **final_m["tr_youtube_test"]},
+        ]
+        st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+
+
 def render_benchmarks_tab() -> None:
     st.markdown("### 🧪 Trained Models, Optimization & Ablation Benchmarks")
     summary_path = EVAL_DIR / "final_benchmark_summary.json"
@@ -256,6 +320,22 @@ def render_benchmarks_tab() -> None:
         )
 
 
+    multi_path = EVAL_DIR / "multilingual_results.json"
+    multi_img = EVAL_DIR / "multilingual_learning_curves.png"
+    if multi_path.exists():
+        st.markdown("#### 5. Bilingual Fine-Tuned XLM-RoBERTa (English + Turkish)")
+        mdata = json.loads(multi_path.read_text(encoding="utf-8"))
+        mrows = [
+            {"Benchmark": "EN TweetEval Test (N=12,284)", **mdata["en_tweeteval_test"]},
+            {"Benchmark": "TR Winvoker Test (N=5,000)", **mdata["tr_winvoker_test"]},
+            {"Benchmark": "EN YouTube Test (N=90)", **mdata["en_youtube_test"]},
+            {"Benchmark": "TR YouTube Test (N=60)", **mdata["tr_youtube_test"]},
+        ]
+        st.dataframe(pd.DataFrame(mrows), use_container_width=True, hide_index=True)
+        if multi_img.exists():
+            st.image(str(multi_img), caption="Bilingual XLM-RoBERTa Learning Curves (EN vs. TR)", use_container_width=True)
+
+
 def render_dashboard(data: dict) -> None:
     video = data["video"]
     stats = data["stats"]
@@ -285,13 +365,14 @@ def render_dashboard(data: dict) -> None:
 
     st.divider()
 
-    tab1, tab2, tab3, tab4, tab5 = st.tabs(
+    tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(
         [
             "📊 Video Scorecard",
             "🔍 Topics & Timestamps",
             "💬 Top Comments & Data",
             "⚖️ Compare Videos",
             "🧪 Model Benchmarks",
+            "📡 Live Training Monitor",
         ]
     )
 
@@ -479,6 +560,9 @@ def render_dashboard(data: dict) -> None:
     with tab5:
         render_benchmarks_tab()
 
+    with tab6:
+        render_live_training_monitor()
+
 
 def main() -> None:
     st.title("🎬 NLP-Based YouTube Comment Analysis & Video Evaluation System")
@@ -563,11 +647,11 @@ def main() -> None:
     if "analysis_result" in st.session_state:
         render_dashboard(st.session_state["analysis_result"])
     else:
-        st.info(
-            "Enter a **YouTube video URL** in the sidebar and click **Analyze Video**, "
-            "load a cached demo, or open the **Model Benchmarks** view below."
-        )
-        render_benchmarks_tab()
+        home_tab1, home_tab2 = st.tabs(["📡 Live Training Monitor", "🧪 Model Benchmarks"])
+        with home_tab1:
+            render_live_training_monitor()
+        with home_tab2:
+            render_benchmarks_tab()
 
 
 if __name__ == "__main__":

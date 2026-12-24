@@ -59,7 +59,18 @@ All sentiment models were trained on the 3-class **`cardiffnlp/tweet_eval` (`sen
 | FP32 (Original Fine-Tuned) | 313.3 MB | 4.43 ms | 1.00× | 0.9778 |
 | **INT8 Dynamic Quantized** | **190.1 MB (-39.3%)** | **1.73 ms** | **2.57×** | **0.9662** |
 
+### 4. Bilingual Transfer Learning: Fine-Tuned XLM-RoBERTa (English + Turkish)
+Trained from pure `xlm-roberta-base` on **49,999 balanced EN + TR comments** (25,000 English `TweetEval` + 24,999 Turkish `Winvoker`, 3 epochs, FP16, cosine warmup, tempered class weights) with real-time ETA & loss telemetry (`training/train_multilingual.py`):
+
+| Evaluation Benchmark | Samples | Accuracy | Macro-F1 |
+| :--- | :---: | :---: | :---: |
+| EN TweetEval Test (In-Domain) | 12,284 | 0.6844 | 0.6849 |
+| TR Winvoker Test (In-Domain) | 5,000 | **0.9340** | **0.8996** |
+| EN YouTube Domain-Transfer Test | 90 | **0.9778** | **0.9779** |
+| TR YouTube Domain-Transfer Test | 60 | **0.8167** | **0.8087** |
+
 ![Model Comparison](eval/model_comparison_chart.png)
+![Multilingual Learning Curves](eval/multilingual_learning_curves.png)
 ![Confusion Matrices](eval/confusion_matrices.png)
 
 ---
