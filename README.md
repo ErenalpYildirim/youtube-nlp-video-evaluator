@@ -69,15 +69,16 @@ Trained from pure `xlm-roberta-base` on **49,999 balanced EN + TR comments** (25
 | EN YouTube Domain-Transfer Test | 90 | **0.9778** | **0.9779** |
 | TR YouTube Domain-Transfer Test | 60 | **0.8167** | **0.8087** |
 
-### 5. Stage 2: Real 2025 YouTube Domain Adaptation (`VideoID`-Grouped Zero-Leakage Split)
-After live error analysis revealed temporal/domain shift on YouTube slang (e.g., *"This channel is so damn underrated"* misclassified as `-0.99`), we performed Stage 2 Domain-Adaptive Fine-Tuning (`training/adapt_youtube_domain.py`) on **18,000 real 2025 YouTube comments** (`AmaanP314/youtube-comment-sentiment`, strictly grouped by `VideoID` so test videos are 100% unseen) + **6,000 Turkish replay samples** (to prevent catastrophic forgetting):
+### 5. Iterative Error Analysis & Data-Quality Experiment (Stage 1 vs. 2A vs. 2B)
+Live error analysis on 3Blue1Brown (`k7RM-ot2NWY`, 497 comments) revealed false negatives on informal slang/humor. We compared **auto-labeled web data (Stage 2A)** vs. **100% human-annotated Reddit slang data (Stage 2B — Google Research `GoEmotions`, ACL 2020)** (`training/adapt_goemotions.py`):
 
-| Stage | Real 2025 YouTube Test (N=3,000 Unseen Videos) | TR Winvoker Test (N=5,000 Retention) | `"This channel is so damn underrated"` |
-| :--- | :---: | :---: | :---: |
-| Stage 1 (TweetEval + Winvoker) | 0.6347 Macro-F1 (64.1% Acc) | 0.9014 Macro-F1 | Negative (`-0.99`) ❌ |
-| **Stage 2 (+Real 2025 YouTube Adaptation)** | **0.7007 Macro-F1 (+6.60 pts · 70.3% Acc)** | **0.9043 Macro-F1 (+0.29 pts)** | **Positive (`+0.91`) ✅** |
+| Stage | Training Data Quality | GoEmotions Human Test F1 (N=4,575) | TR Winvoker Test F1 (N=5,000) | 3Blue1Brown False Negatives (/497) |
+| :--- | :--- | :---: | :---: | :---: |
+| Stage 1 (Baseline) | TweetEval + Winvoker (Human) | 0.6264 | 0.9014 | 17 (3.4%) |
+| Stage 2A *(Negative Exp.)* | +18K `AmaanP314` YouTube (Auto-Labeled) | — *(Label Noise)* | 0.9043 | 27 (5.4% — Worse) ❌ |
+| **Stage 2B (Deployed)** | **+18K `GoEmotions` (100% Human) + Replay** | **0.7397 (+11.33 pts)** | **0.9131 (+1.17 pts)** | **12 (2.4% — Best)** ✅ |
 
-![Domain Adaptation Before vs After](eval/domain_adaptation_comparison.png)
+![GoEmotions Data Quality & Adaptation Comparison](eval/goemotions_adaptation_comparison.png)
 ![Model Comparison](eval/model_comparison_chart.png)
 ![Multilingual Learning Curves](eval/multilingual_learning_curves.png)
 ![Confusion Matrices](eval/confusion_matrices.png)

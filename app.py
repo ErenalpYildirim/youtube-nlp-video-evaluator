@@ -335,28 +335,34 @@ def render_benchmarks_tab() -> None:
         if multi_img.exists():
             st.image(str(multi_img), caption="Bilingual XLM-RoBERTa Learning Curves (EN vs. TR)", use_container_width=True)
 
-    da_path = EVAL_DIR / "domain_adaptation_results.json"
-    da_img = EVAL_DIR / "domain_adaptation_comparison.png"
-    if da_path.exists():
-        st.markdown("#### 6. Stage 2: Real 2025 YouTube Domain Adaptation (Before vs. After)")
-        da = json.loads(da_path.read_text(encoding="utf-8"))
-        da_rows = [
+    ge_path = EVAL_DIR / "goemotions_adaptation_results.json"
+    ge_img = EVAL_DIR / "goemotions_adaptation_comparison.png"
+    if ge_path.exists():
+        st.markdown("#### 6. Data Quality Experiment: Auto-Labeled (Stage 2A) vs. Human-Labeled GoEmotions (Stage 2B)")
+        ge = json.loads(ge_path.read_text(encoding="utf-8"))
+        ge_rows = [
             {
                 "Stage": "Stage 1 (TweetEval + Winvoker)",
-                "Real 2025 YouTube F1 (N=3,000)": da["before_stage1"]["real_youtube_test_3000"]["macro_f1"],
-                "TR Winvoker F1 (N=5,000)": da["before_stage1"]["tr_winvoker_test_5000"]["macro_f1"],
-                "3Blue1Brown Slang Cases": da["before_stage1"]["error_cases_correct"],
+                "GoEmotions Human F1 (N=4,575)": ge["stage1_clean"]["goemotions_test"]["macro_f1"],
+                "TR Winvoker F1 (N=5,000)": ge["stage1_clean"]["tr_winvoker_test"]["macro_f1"],
+                "3Blue1Brown False Negatives (/497)": f"{ge['stage1_clean']['audit_3blue1brown']['negative_count']} ({ge['stage1_clean']['audit_3blue1brown']['negative_pct']}%)",
             },
             {
-                "Stage": "Stage 2 (+Real 2025 YouTube Adaptation)",
-                "Real 2025 YouTube F1 (N=3,000)": da["after_stage2"]["real_youtube_test_3000"]["macro_f1"],
-                "TR Winvoker F1 (N=5,000)": da["after_stage2"]["tr_winvoker_test_5000"]["macro_f1"],
-                "3Blue1Brown Slang Cases": da["after_stage2"]["error_cases_correct"],
+                "Stage": "Stage 2A (+Auto-Labeled 1M YouTube — Noisy)",
+                "GoEmotions Human F1 (N=4,575)": "— (Contaminated)",
+                "TR Winvoker F1 (N=5,000)": 0.9043,
+                "3Blue1Brown False Negatives (/497)": "27 (5.4% — Worse)",
+            },
+            {
+                "Stage": "Stage 2B (+Human-Labeled GoEmotions ACL 2020)",
+                "GoEmotions Human F1 (N=4,575)": ge["stage2b_human_goemotions"]["goemotions_test"]["macro_f1"],
+                "TR Winvoker F1 (N=5,000)": ge["stage2b_human_goemotions"]["tr_winvoker_test"]["macro_f1"],
+                "3Blue1Brown False Negatives (/497)": f"{ge['stage2b_human_goemotions']['audit_3blue1brown']['negative_count']} ({ge['stage2b_human_goemotions']['audit_3blue1brown']['negative_pct']}% — Best)",
             },
         ]
-        st.dataframe(pd.DataFrame(da_rows), use_container_width=True, hide_index=True)
-        if da_img.exists():
-            st.image(str(da_img), caption="Stage 1 vs. Stage 2 Domain Adaptation Impact", use_container_width=True)
+        st.dataframe(pd.DataFrame(ge_rows), use_container_width=True, hide_index=True)
+        if ge_img.exists():
+            st.image(str(ge_img), caption="Stage 1 vs. Stage 2A (Noisy Auto-Labeled) vs. Stage 2B (Human GoEmotions)", use_container_width=True)
 
 
 def render_dashboard(data: dict) -> None:

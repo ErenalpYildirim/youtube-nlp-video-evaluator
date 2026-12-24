@@ -1,0 +1,193 @@
+{
+  "dataset": "google-research-datasets/go_emotions (ACL 2020, 100% human-annotated Reddit comments)",
+  "stage2b_train_samples": 28000,
+  "train_seconds": 601.3,
+  "stage1_clean": {
+    "goemotions_test": {
+      "loss": 0.8738,
+      "accuracy": 0.6407,
+      "macro_f1": 0.6264,
+      "weighted_f1": 0.6269
+    },
+    "tweeteval_test": {
+      "loss": 0.6999,
+      "accuracy": 0.6844,
+      "macro_f1": 0.6849,
+      "weighted_f1": 0.6843
+    },
+    "tr_winvoker_test": {
+      "loss": 0.1568,
+      "accuracy": 0.9352,
+      "macro_f1": 0.9014,
+      "weighted_f1": 0.9389
+    },
+    "audit_3blue1brown": {
+      "total_comments": 497,
+      "positive_pct": 85.7,
+      "neutral_pct": 10.9,
+      "negative_pct": 3.4,
+      "negative_count": 17,
+      "audit_correct": "4/8",
+      "audit_cases": [
+        {
+          "text": "Why are these videos SO good??!",
+          "expected": "positive",
+          "predicted": "positive",
+          "score": 0.838,
+          "correct": true
+        },
+        {
+          "text": "These videos are absolutely incredible—you're spoiling us!",
+          "expected": "positive",
+          "predicted": "positive",
+          "score": 0.957,
+          "correct": true
+        },
+        {
+          "text": "This channel is so damn underrated",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.99,
+          "correct": false
+        },
+        {
+          "text": "You and Socratica are carrying tertiary maths education on your backs",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.509,
+          "correct": false
+        },
+        {
+          "text": "This playlist is so goated that I had to re-watch to understand everything once again 😭",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.925,
+          "correct": false
+        },
+        {
+          "text": "it's a crime how I passed linear algebra without watching this. Where were you 3 years ago!",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.724,
+          "correct": false
+        },
+        {
+          "text": "The audio is way too quiet and blurry, impossible to follow.",
+          "expected": "negative",
+          "predicted": "negative",
+          "score": -0.978,
+          "correct": true
+        },
+        {
+          "text": "What software did you use to render these animations?",
+          "expected": "neutral",
+          "predicted": "neutral",
+          "score": 0.016,
+          "correct": true
+        }
+      ]
+    }
+  },
+  "stage2b_human_goemotions": {
+    "goemotions_test": {
+      "loss": 0.5854,
+      "accuracy": 0.7499,
+      "macro_f1": 0.7397,
+      "weighted_f1": 0.7497
+    },
+    "tweeteval_test": {
+      "loss": 0.7624,
+      "accuracy": 0.663,
+      "macro_f1": 0.6489,
+      "weighted_f1": 0.6567
+    },
+    "tr_winvoker_test": {
+      "loss": 0.155,
+      "accuracy": 0.944,
+      "macro_f1": 0.9131,
+      "weighted_f1": 0.9462
+    },
+    "audit_3blue1brown": {
+      "total_comments": 497,
+      "positive_pct": 79.9,
+      "neutral_pct": 17.7,
+      "negative_pct": 2.4,
+      "negative_count": 12,
+      "audit_correct": "3/8",
+      "audit_cases": [
+        {
+          "text": "Why are these videos SO good??!",
+          "expected": "positive",
+          "predicted": "neutral",
+          "score": 0.09,
+          "correct": false
+        },
+        {
+          "text": "These videos are absolutely incredible—you're spoiling us!",
+          "expected": "positive",
+          "predicted": "positive",
+          "score": 0.977,
+          "correct": true
+        },
+        {
+          "text": "This channel is so damn underrated",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.857,
+          "correct": false
+        },
+        {
+          "text": "You and Socratica are carrying tertiary maths education on your backs",
+          "expected": "positive",
+          "predicted": "neutral",
+          "score": -0.246,
+          "correct": false
+        },
+        {
+          "text": "This playlist is so goated that I had to re-watch to understand everything once again 😭",
+          "expected": "positive",
+          "predicted": "negative",
+          "score": -0.701,
+          "correct": false
+        },
+        {
+          "text": "it's a crime how I passed linear algebra without watching this. Where were you 3 years ago!",
+          "expected": "positive",
+          "predicted": "neutral",
+          "score": -0.281,
+          "correct": false
+        },
+        {
+          "text": "The audio is way too quiet and blurry, impossible to follow.",
+          "expected": "negative",
+          "predicted": "negative",
+          "score": -0.759,
+          "correct": true
+        },
+        {
+          "text": "What software did you use to render these animations?",
+          "expected": "neutral",
+          "predicted": "neutral",
+          "score": 0.003,
+          "correct": true
+        }
+      ]
+    }
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5368,
+      "goemotions_val_f1": 0.734,
+      "tr_val_f1": 0.9139,
+      "combined_val_f1": 0.8239
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4622,
+      "goemotions_val_f1": 0.7331,
+      "tr_val_f1": 0.911,
+      "combined_val_f1": 0.822
+    }
+  ]
+}
