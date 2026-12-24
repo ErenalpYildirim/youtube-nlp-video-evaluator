@@ -1,0 +1,13 @@
+{
+  "dataset_size": 60,
+  "baseline_tfidf_logreg_5fold": {
+    "accuracy": 0.6,
+    "macro_f1": 0.5633,
+    "weighted_f1": 0.5633
+  },
+  "transformer_xlm_roberta": {
+    "accuracy": 0.9,
+    "macro_f1": 0.8998,
+    "weighted_f1": 0.8998
+  }
+}
