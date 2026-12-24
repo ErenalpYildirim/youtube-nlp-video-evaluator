@@ -335,6 +335,29 @@ def render_benchmarks_tab() -> None:
         if multi_img.exists():
             st.image(str(multi_img), caption="Bilingual XLM-RoBERTa Learning Curves (EN vs. TR)", use_container_width=True)
 
+    da_path = EVAL_DIR / "domain_adaptation_results.json"
+    da_img = EVAL_DIR / "domain_adaptation_comparison.png"
+    if da_path.exists():
+        st.markdown("#### 6. Stage 2: Real 2025 YouTube Domain Adaptation (Before vs. After)")
+        da = json.loads(da_path.read_text(encoding="utf-8"))
+        da_rows = [
+            {
+                "Stage": "Stage 1 (TweetEval + Winvoker)",
+                "Real 2025 YouTube F1 (N=3,000)": da["before_stage1"]["real_youtube_test_3000"]["macro_f1"],
+                "TR Winvoker F1 (N=5,000)": da["before_stage1"]["tr_winvoker_test_5000"]["macro_f1"],
+                "3Blue1Brown Slang Cases": da["before_stage1"]["error_cases_correct"],
+            },
+            {
+                "Stage": "Stage 2 (+Real 2025 YouTube Adaptation)",
+                "Real 2025 YouTube F1 (N=3,000)": da["after_stage2"]["real_youtube_test_3000"]["macro_f1"],
+                "TR Winvoker F1 (N=5,000)": da["after_stage2"]["tr_winvoker_test_5000"]["macro_f1"],
+                "3Blue1Brown Slang Cases": da["after_stage2"]["error_cases_correct"],
+            },
+        ]
+        st.dataframe(pd.DataFrame(da_rows), use_container_width=True, hide_index=True)
+        if da_img.exists():
+            st.image(str(da_img), caption="Stage 1 vs. Stage 2 Domain Adaptation Impact", use_container_width=True)
+
 
 def render_dashboard(data: dict) -> None:
     video = data["video"]

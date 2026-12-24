@@ -1,0 +1,4282 @@
+{
+  "video": {
+    "id": "k7RM-ot2NWY",
+    "url": "https://www.youtube.com/watch?v=k7RM-ot2NWY",
+    "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+    "channel": "3Blue1Brown",
+    "thumbnail": "https://i.ytimg.com/vi/k7RM-ot2NWY/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "stats": {
+    "total_fetched": 500,
+    "valid_comments": 497,
+    "spam_filtered": 3,
+    "toxic_count": 4
+  },
+  "evaluation": {
+    "overall_score": 85.7,
+    "sentiment_score": 83.6,
+    "community_health_score": 97.8,
+    "polarization_index": 0.068,
+    "confidence_level": "High",
+    "verdict": "Highly Recommended",
+    "distribution": {
+      "positive": 85.5,
+      "neutral": 11.1,
+      "negative": 3.4
+    },
+    "summary_bullets": [
+      "Evaluated across 497 valid viewer comments with an overall score of **85.7/100 (Highly Recommended)** — 85.5% positive, 11.1% neutral, and 3.4% negative.",
+      "Highest viewer satisfaction observed in **Pacing & Editing** (96.0/100 across 7 mentions).",
+      "Community Health rated **97.8/100** (3 spam filtered, 4 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 166,
+      "score": 89.8,
+      "avg_sentiment": 0.795,
+      "positive_ratio": 91.6,
+      "negative_ratio": 5.4
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 73,
+      "score": 94.3,
+      "avg_sentiment": 0.887,
+      "positive_ratio": 97.3,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 62,
+      "score": 88.5,
+      "avg_sentiment": 0.771,
+      "positive_ratio": 88.7,
+      "negative_ratio": 3.2
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 50,
+      "score": 93.6,
+      "avg_sentiment": 0.872,
+      "positive_ratio": 94.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 7,
+      "score": 96.0,
+      "avg_sentiment": 0.92,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "linear",
+      "count": 131,
+      "avg_sentiment": 0.737,
+      "tfidf_weight": 0.052
+    },
+    {
+      "term": "algebra",
+      "count": 107,
+      "avg_sentiment": 0.823,
+      "tfidf_weight": 0.0531
+    },
+    {
+      "term": "linear algebra",
+      "count": 101,
+      "avg_sentiment": 0.814,
+      "tfidf_weight": 0.0482
+    },
+    {
+      "term": "these",
+      "count": 78,
+      "avg_sentiment": 0.813,
+      "tfidf_weight": 0.0483
+    },
+    {
+      "term": "understand",
+      "count": 62,
+      "avg_sentiment": 0.728,
+      "tfidf_weight": 0.037
+    },
+    {
+      "term": "vectors",
+      "count": 52,
+      "avg_sentiment": 0.489,
+      "tfidf_weight": 0.0284
+    },
+    {
+      "term": "math",
+      "count": 45,
+      "avg_sentiment": 0.765,
+      "tfidf_weight": 0.0319
+    },
+    {
+      "term": "amazing",
+      "count": 38,
+      "avg_sentiment": 0.965,
+      "tfidf_weight": 0.03
+    },
+    {
+      "term": "span",
+      "count": 37,
+      "avg_sentiment": 0.524,
+      "tfidf_weight": 0.0214
+    },
+    {
+      "term": "love",
+      "count": 33,
+      "avg_sentiment": 0.922,
+      "tfidf_weight": 0.0328
+    },
+    {
+      "term": "explanation",
+      "count": 32,
+      "avg_sentiment": 0.905,
+      "tfidf_weight": 0.0283
+    },
+    {
+      "term": "great",
+      "count": 24,
+      "avg_sentiment": 0.948,
+      "tfidf_weight": 0.0258
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "09:30",
+      "seconds": 570,
+      "mentions": 3,
+      "avg_sentiment": 0.299
+    },
+    {
+      "time": "06:52",
+      "seconds": 412,
+      "mentions": 2,
+      "avg_sentiment": 0.603
+    },
+    {
+      "time": "04:02",
+      "seconds": 242,
+      "mentions": 2,
+      "avg_sentiment": 0.189
+    },
+    {
+      "time": "06:44",
+      "seconds": 404,
+      "mentions": 1,
+      "avg_sentiment": 0.981
+    },
+    {
+      "time": "03:15",
+      "seconds": 195,
+      "mentions": 1,
+      "avg_sentiment": 0.98
+    },
+    {
+      "time": "07:54",
+      "seconds": 474,
+      "mentions": 1,
+      "avg_sentiment": 0.976
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Thank you! This is probably one of the most beautifully explained videos ever, your voice and animations are incredibly helpful to understand and enjoy the video👏🏼💐",
+        "likes": 784,
+        "score": 0.9928,
+        "label": "positive",
+        "date": "2022-12-24"
+      },
+      {
+        "text": "this video was just amazing had so much fun learning it all thanks for been such a great buddy in learning, I really admire your mathematics and explanation skills, the animations are just love.",
+        "likes": 0,
+        "score": 0.9926,
+        "label": "positive",
+        "date": "2024-12-24"
+      },
+      {
+        "text": "Thank you very much. Graphical demonstrations are perfect and it helps to understand the idea of the concept very clearly.",
+        "likes": 0,
+        "score": 0.9923,
+        "label": "positive",
+        "date": "2023-12-24"
+      },
+      {
+        "text": "one of the greatest videos about a math topic that i've ever seen. Can't wait to check out the others.",
+        "likes": 0,
+        "score": 0.9919,
+        "label": "positive",
+        "date": "2024-12-24"
+      },
+      {
+        "text": "Next one's gonna be sweet, can't wait!!",
+        "likes": 8,
+        "score": 0.9917,
+        "label": "positive",
+        "date": "2016-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "This channel is so damn underrated",
+        "likes": 327,
+        "score": -0.9903,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "why are you such a legend men !! these nutty crazy proffs dont know how to deal with when they are teaching shit",
+        "likes": 4,
+        "score": -0.9663,
+        "label": "negative",
+        "date": "2017-12-24"
+      },
+      {
+        "text": "This playlist is so goated that I had to re-watch to understand everything once again😭",
+        "likes": 3,
+        "score": -0.9037,
+        "label": "negative",
+        "date": "2026-05-24"
+      },
+      {
+        "text": "why dont the teachers just tell me this stuff lmao, its like they don't want anyone to understand or pass",
+        "likes": 59,
+        "score": -0.874,
+        "label": "negative",
+        "date": "2017-12-24"
+      },
+      {
+        "text": "im going to hunt down my math teachers for not explaining like this",
+        "likes": 0,
+        "score": -0.7846,
+        "label": "negative",
+        "date": "2026-12-10"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "I don't know who you are, but these linear algebra videos are brilliant. They are pedagogically invaluable and should be incorporated into every introductory linear algebra course. I teach linear algebra and I mention these visualizations but my hand-drawn figures on the marker board, my clumsy gestures in the air, and the textbook's static graphics are all quite inadequate for most students. I will be directing my students to these videos in the future or even playing them in class. Thank you.",
+        "likes": 12000,
+        "score": 0.9142,
+        "label": "positive",
+        "date": "2016-12-24"
+      },
+      {
+        "text": "I don't know who you are, but I will find you and I will thank you",
+        "likes": 6300,
+        "score": 0.9093,
+        "label": "positive",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "I'm an astrophysics phd and I use linear algebra everyday but I'm here watching these videos because they are so intuitive...",
+        "likes": 5900,
+        "score": 0.9668,
+        "label": "positive",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "So many years of 'rigorous' linear algebra, but I still didn't have a good understand of the intuition behind it. Grant, you are a miracle worker. So happy to see you ended up in the math education field! fsc <3",
+        "likes": 2700,
+        "score": 0.9509,
+        "label": "positive",
+        "date": "2016-12-24"
+      },
+      {
+        "text": "Complex Algebra: \"We call the vertical unit i.\"\nLinear Algebra: \"We call the horizontal unit i.\"",
+        "likes": 2400,
+        "score": 0.0785,
+        "label": "neutral",
+        "date": "2019-12-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "1. a coordinate is a scalar, which scales the basis vector of its coordinate system\n2. anytime we describe a vector numerically, it depends on the basis vectors we are using\n3. a linear combination of a set of vectors is to scale them and add them together\n4. the span of a set of vectors is the set of all linear combinations of the vectors\n5. if a vector is a linear combination of a set of vectors, the vectors are linearly dependent\n6. if each vector adds another dimension to the span, the vectors are linearly independent\n7. the span of two linearly independent vectors is the 2D space, if the two vectors line up, their span is a certain line\n8. when thinking about one vector, think of it as an arrow, when thinking about a collection of vectors, think of them as points\n9. in three-dimensional space, the span of two linearly independent vectors is an infinite flat sheet, the span of three linearly independent vectors is the 3D space, if linearly dependent, the span is still a flat sheet\n10. the basis of a vector space is a set of linearly independent vectors that span the full space",
+      "likes": 1400,
+      "label": "neutral",
+      "score": 0.1771,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Imma take a break from studying linear algebra and watch some youtube. . .nevermind\"",
+      "likes": 1000,
+      "label": "positive",
+      "score": 0.3699,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't know who you are, but I will find you and I will thank you",
+      "likes": 6300,
+      "label": "positive",
+      "score": 0.9093,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Came here because I’m feeling guilty because the whole semester I am able to solve the problems of this subject, linear algebra. But I understand none of the concept, so here I am",
+      "likes": 848,
+      "label": "negative",
+      "score": -0.6352,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't know who you are, but these linear algebra videos are brilliant. They are pedagogically invaluable and should be incorporated into every introductory linear algebra course. I teach linear algebra and I mention these visualizations but my hand-drawn figures on the marker board, my clumsy gestures in the air, and the textbook's static graphics are all quite inadequate for most students. I will be directing my students to these videos in the future or even playing them in class. Thank you.",
+      "likes": 12000,
+      "label": "positive",
+      "score": 0.9142,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm an astrophysics phd and I use linear algebra everyday but I'm here watching these videos because they are so intuitive...",
+      "likes": 5900,
+      "label": "positive",
+      "score": 0.9668,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you vey much- from a struggling 14 year old who couldn’t understand vector basics. I am 32 now, and the effort behind every video is deeply appreciated. Thank you.",
+      "likes": 543,
+      "label": "positive",
+      "score": 0.9286,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Complex Algebra: \"We call the vertical unit i.\"\nLinear Algebra: \"We call the horizontal unit i.\"",
+      "likes": 2400,
+      "label": "neutral",
+      "score": 0.0785,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "So many years of 'rigorous' linear algebra, but I still didn't have a good understand of the intuition behind it. Grant, you are a miracle worker. So happy to see you ended up in the math education field! fsc <3",
+      "likes": 2700,
+      "label": "positive",
+      "score": 0.9509,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Found this series 5 days after taking my Linear Algebra final. It's nice to finally understand what was going on the whole semester lol",
+      "likes": 1200,
+      "label": "positive",
+      "score": 0.9471,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I literally left my Cornell math support tutoring crying, feeling worse, but some girl stopped me to direct me to your videos. Thank God for her and for your videos, bc I was on the verge of a breakdown <3",
+      "likes": 790,
+      "label": "positive",
+      "score": 0.2219,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you! This is probably one of the most beautifully explained videos ever, your voice and animations are incredibly helpful to understand and enjoy the video👏🏼💐",
+      "likes": 784,
+      "label": "positive",
+      "score": 0.9928,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The definition makes sense since a linearly independent vector (no matter how matter how many dependent vectors there are) unlocks exactly one new dimension. 1 vector can describe all of 1d space with a scalar of some kind, but only 1 space. Adding a linearly independent vector of that one unlocks another dimension and so on. If we were to add a linearly dependent vector we would not get a new dimension no matter how we scale it. awesome video btw (i hope my comment was readable)",
+      "likes": 697,
+      "label": "positive",
+      "score": 0.7681,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The peaceful music really helps set aside the onset of anxiety that usually comes at sight of numbers and equations.",
+      "likes": 745,
+      "label": "positive",
+      "score": 0.8761,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "09:30 Any vector within that space can be uniquely expressed as a linear combination of these basis vectors.",
+      "likes": 56,
+      "label": "neutral",
+      "score": 0.1822,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm just gonna binge this tonight instead of netflix haha",
+      "likes": 395,
+      "label": "positive",
+      "score": 0.4751,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "After 12 years,I realised why it's called linear algebra!! Hats off to you sir..",
+      "likes": 727,
+      "label": "positive",
+      "score": 0.9752,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro did this without chatgpt btw. What a GOAT",
+      "likes": 53,
+      "label": "positive",
+      "score": 0.2038,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You managed to explain in less than 10 minutes what my professor failed to explain to me for half a semester. All linear algebra students should be required by colleges and universities to watch your videos because your videos just cut to the important stuff without any unnecessary BS.",
+      "likes": 397,
+      "label": "negative",
+      "score": -0.6005,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "MIT undergrad here. Your video just taught me in 9 minutes what my math professor and teaching assistants couldn't in the past 2 weeks. You're amazing thank you!!",
+      "likes": 420,
+      "label": "positive",
+      "score": 0.9835,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The basis of a vector space is a set of linearly independent vectors whose linear combinations can span the whole vector space.",
+      "likes": 68,
+      "label": "neutral",
+      "score": 0.2139,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have never let my schooling interfere with my education. \n~Mark Twain (1835 - 1910)",
+      "likes": 174,
+      "label": "neutral",
+      "score": 0.3115,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This channel is so damn underrated",
+      "likes": 327,
+      "label": "negative",
+      "score": -0.9903,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'd love to see an 'essence of geometry' series",
+      "likes": 374,
+      "label": "positive",
+      "score": 0.9441,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "@6:44 such  a nice way to explain span love you dude",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.9812,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Let’s be honest: y’all watch this for the dialogue\n“I know this already”\n“Ah but young padawan, all knowing, you are not. A subtlety, there is.”",
+      "likes": 219,
+      "label": "neutral",
+      "score": 0.131,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are a gem.\nThey must be preserved for all eternity!",
+      "likes": 282,
+      "label": "positive",
+      "score": 0.9844,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's 10+ years that I finished my engineering degree. I realized my math knowledge was diminishing. This channel is so gold to go back and refresh the knowledge without dwelling too deep. Love it ❤️",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9241,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "all linear algebra lecturer should teach us like this so that student can get the picture about it ,not just read the definition.",
+      "likes": 217,
+      "label": "neutral",
+      "score": 0.3779,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The teacher I never had",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.4045,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Never could have known linear algebra without you",
+      "likes": 29,
+      "label": "positive",
+      "score": 0.6703,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't know if my answer to the question posed at the end of the video is correct but my answer to this is as follows.\n\n\"The basis of a vector space is the set of all linearly independent vectors that span the full space.\" Basically Grant Sanderson the creator of this video asks why does this definition make sense.\n\nThe reason it makes sense is because if the basis vectors for example in 2-Dimensional space were lined up on top each other on some line then they would not be able to span all of 2-Dimensional space since they are linearly dependent or in other words these two basis vectors are dependent on the same line they live in and can only manipulate the line they exist in, basically span all vectors on that line only. So an example here would be vector A(U) = vector B(V). NOTE: A and B are scalars. \n\nIt is only when the basis vectors are linearly independent meaning that in geometric space, the basis vectors don't interfere/touch each other or live inside the span of other vectors, that we are able to apply linear combinations and consequently span/reach all possible vectors in space. \n\nWhether the coordinate system is the xy axis or the basis vectors are in some weird coordinate system, geometrically these basis vectors should not touch each other or live on the same line or span of each other. This is is why linearly independent basis vectors are able to span the full space according to the definition at the end of the video.  \n\nI hope it helps and if it does please give it a thumps up so that others will be able to see it as well.",
+      "likes": 40,
+      "label": "neutral",
+      "score": 0.2006,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I studied linear algebra in one of my college courses. Towards the end I did manage to figure out what all these things mean and how to apply them, but holy shit why can't we just receive an intuitive explanation first and then go into the math.",
+      "likes": 44,
+      "label": "negative",
+      "score": -0.0808,
+      "date": "2021-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "I know my compliment will probably go unnoticed, but I'm reviewing for my matrices class final exam and decided to commit to the 10m (time is precious near finals) and this video was worth it.\r\nIt's absolutely fascinating how almost anyone who's sufficiently competent can teach a subject, but sometimes only a select few know the types of things to say to get it to click for the most people.\r\n\r\nYou understand that learning is not linear (no pun intended), that it's more like building a Lego set than a brick wall; sometimes you need to skip ahead for context for the current steps to make sense.\n\nSo, thank you <3",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8789,
+      "date": "2026-12-15",
+      "is_toxic": false
+    },
+    {
+      "text": "\"as you scale that new third vector, the sheet moves through the entire 3D space”, that’s the kind of thinking that pushes people to understand the concept for themselves. Thank you so much for your videos!",
+      "likes": 142,
+      "label": "positive",
+      "score": 0.9598,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this must be how 3d printers work",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.319,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Regarding the Quiz at the very end, about the definition of linear independence. Those two are not exactly the same, if I am not mistaken.\n\nThe problem arises when one of the vector, let's say u, is the zero vector. By the first definition the vectors v, w and u would not be linearly independent, because the equation can be solved with a = b = 0 and c chosen freely (it does not have to be 0).\nBut in the second definition we would conclude that they are linearly independent, because if we chose a and b to be 0 we would end up with u = a*v + b*w.\n\nSo what happens if one of the vectors is the zero vector, are they linearly dependent, or independent or is that question redundant because the zero vector is not a \"real\" vector (I have a hard time imagining it).\n\n\nBut I wanted to say that this is an excellent video and I love the animations. I'm looking forward to seeing the rest of the series, as it helps me understand the topic more intuitively. This comment is about a tiny detail, I realize that, and I don't think it really impacts the greatness of your video. :)",
+      "likes": 5,
+      "label": "neutral",
+      "score": -0.0054,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Today's generation is blessed to have this channel.",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.9832,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm a school dropout and I could never understand math. I thought I was stupid and had no talent for it, until I found this channel, which to my surprise helps me understand! This is better than any math book I've ever tried to conquer. The video format bypasses my mental block which interferes when I sit down with pen and paper. I feel like these videos are teaching me the general process of math and its nature of problem solving, so with this I can finally learn to self-learn.\n\nEducation has made some amazing advancements, and (at least my local)school system seems to be lagging behind. I have never learned from teachers and homework, and writing with pen and paper. There must be more people like myself out there that need to be shown that there are alternate methods to learning which might suit them better.",
+      "likes": 72,
+      "label": "positive",
+      "score": 0.9112,
+      "date": "2020-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "9:50 if a is something not zero, then b and c needs to retract the effect to make the summation of three vectors equal to zero. Which makes the \"a\" equal to the linear combination of b and c. right? right?",
+      "likes": 19,
+      "label": "neutral",
+      "score": 0.1992,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow, I didn't expect the videos in this series to come out so fast.",
+      "likes": 139,
+      "label": "positive",
+      "score": 0.9108,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are absolutely incredible—you’re spoiling us!\nAlso, someday, for the coders among us, you must show us your workflow in detail! Please?",
+      "likes": 120,
+      "label": "positive",
+      "score": 0.8748,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The best explanation related to linear dependence and rank. I immediately get why rank is important in case of saving memory for neural networks",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9406,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "One 10 minute video explained the basics of Linear Algebra better than an entire semester at college.  Thanks Grant!",
+      "likes": 20,
+      "label": "positive",
+      "score": 0.9658,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best material on linear algebra.\n\nThank you so much.",
+      "likes": 217,
+      "label": "positive",
+      "score": 0.9915,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "is it just me or does the representation of coordinates in ihat and jhat kind of look like the imaginary coordinate system?",
+      "likes": 6,
+      "label": "neutral",
+      "score": -0.0975,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I would like to leave an appreciation for the fact that you start with something most students are familiar with, develop our intuition and finally provide the definition. School teachers please learn how it's done. I cannot stress enough how helpful your videos are, thank you! Greetings from Portugal",
+      "likes": 155,
+      "label": "positive",
+      "score": 0.9738,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "why dont the teachers just tell me this stuff lmao, its like they don't want anyone to understand or pass",
+      "likes": 59,
+      "label": "negative",
+      "score": -0.874,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I want all my mechanical engineering brethren to watch this whole series. 6 years and still the most intuitive linear algebra material I've ever come across.",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.9655,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As a 41 year old software engineer I thank you for this outstanding playlist allowing me to understand things in a new, more practical and visually stunning (as well now visualizing) way!",
+      "likes": 64,
+      "label": "positive",
+      "score": 0.9844,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:02 \"If each vector adds another dimension to the span, they are linearly independent\"---LIGHT BULB moment for me. Uni professors/GTAs couldn't explain this simple thing. Hats off to you sir!",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.7698,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "every video, I try to write each valuable Information to craft it in my mind, I end with writing each possible word you spoke.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.6465,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Holy crap. I have been hammering through my textbook and lecture notes on spans, linear dependence/independence, and basis, and I feel like I’ve had my mind blown by the intuition you gave me by showing the math graphically. Everything makes so much more sense. Normally I don’t comment like this on other tutoring videos but this is soooo helpful",
+      "likes": 36,
+      "label": "positive",
+      "score": 0.9646,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am 40 yrs old learning this for the first time....this brings a sense of completeness and tranquil to my life.....even if so in tiny bits.  You should be proud of your service to mankind (and kids kind !!)",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.9785,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have just learned about vector both in physics and computer science but no one could explain as clear and understandable as you.  I love this playlist \"Essence of linear algebra\" and every video you make. Hope you will get more subscribers, I will share this channel to my friends.",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The lecturers on the linear algebra course at my university recommend this series as supplement. And I see why. It especially helps me to visualize what's going on.",
+      "likes": 23,
+      "label": "positive",
+      "score": 0.9278,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is so much better than what most books and lecturers do: throwing a rigorous definition at you, and then working on examples with the definition that we barely understand, hoping that we can learn as they do the examples",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.7945,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first time I understood what exactly linearly dependent and independent means. Professors were never able to make it this clear. Thank You for these videos...they are amazing.❤",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9591,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "im actually screaming this made so much sense like i think i get it now my mind is blown",
+      "likes": 32,
+      "label": "positive",
+      "score": 0.5911,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "JOIN ME IN THINKING :\nWhen 2 vectors are on the same line, they're not linearly independent - one doesn't stretch the span of the other/one is IN the span of the other (which is now just a line).. Same as when adding 3rd vector doesn't stretch the span of two others (a plane). SO - when two vectors are on the same line, one of them is redundant. Span of a line can be created by just one vector. Thinking - is then span still defined as set of linear \"combinations\"? If yes, then it has to be a combination of that one needed vector and a zero vector. \nHmm...\n\nLevels of span (sets of):\n- POINT        - linear combination of two zero vectors\n- LINE           - linear combination of a vector and a zero vector\n- PLANE       - linear combination of two linearly independent vectors\n- 3D SPACE - linear combination of three linearly independent vectors\n- 3D SPACE in time (e.g.) - ...four...\n- etc.\n\nWhen thinking maybe little too much... :\nSpan is always a set of linear combinations of two or more linearly independent vectors. In case of a LINE span - some vector and a zero vector has to be linearly independent too.. So a zero vector is just a vector in a dimension which we chose not to see. It has its length and direction, but we are ignoring it. This set of linear combinations of a vector and a zero vector then could be a line in our 3D space, but it can be also a plane if we choose to not ignore that one dimension of that zero vector.. just for a moment. :)",
+      "likes": 16,
+      "label": "neutral",
+      "score": -0.1091,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This playlist is so goated that I had to re-watch to understand everything once again😭",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9037,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "At the time I was at grad school, there was not a Youtube channel like this. You have no idea of the valuable public service you are doing with these videos. Thank you a lot and congradulations on the great job!!",
+      "likes": 24,
+      "label": "positive",
+      "score": 0.9636,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm currently taking a linear algebra course in college and was trying to visualize how vectors act in 3 space, especially when you say it's dependent or independent. The book doesn't help and the instructor can only do so much, but I'm glad I found your videos. You do an amazing job and I'll keep watching as I learn the new topics to better visualize, and I will definitely recommend this to my classmates",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9601,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Really helpful video! I'm just starting Linear Algebra. I have studied something about vectors and matrices in high school, but now they use matrices and call them vectors, which is pretty confusing. Now I get it. Thank you a lot, man!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9366,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:35 that flat sheet visualization really hammered home the span concept in 3D space",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.7614,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the best way to learn linear algebra. Thanks for uploading this series. Wish there were some videos for multivariate calculus on your channel.",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.9878,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is poetry. All your videos are master works and go a long way in shaping how one should think about mathematics, visualising hard concepts,  and their relevance in solving real world challenges. Thank you for your incredible contribution.",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.9719,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You opened my 3rd eye, enormous respect and love for you teacher.",
+      "likes": 44,
+      "label": "positive",
+      "score": 0.9871,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've watched this series out of interest about a year ago. I did not see how helpful this would turn out to be! (Taking Linear Algebra 1)\nTHANK YOU, thank you, a thousand times thank you.",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.955,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Still by far, THE BEST SOURCE to learn linear algebra. Hands down. \nAnd not just that. It is the best teaching material I have ever seen. No amount of different teachers, different profs or anybody has ever teached me something as concise as this. If universities dont start getting away from old tech like a powerpoint presentation or worse, a chalkboard, THEY WILL loose to one guy explaining things in one video that can be infinitely repeated, understood in less time and with lower cost. I am studying CS and it pains me to see that NOT ONE prof EVER prepared for a lecture like this. This guy is teaching one dimension higher.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9436,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am a computer science student and never once in class the professor told us how and why we use vectors in CS. So it used to be something I dread cause of the lengthy and complex definitions they give. You are a life saver sir. I can't describe how much this helps me.",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.8358,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "finally, after graduation, i got intrest in mathematics👀😃😃",
+      "likes": 25,
+      "label": "positive",
+      "score": 0.7315,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These Fundamentals must be understood and internalized before daring to continue studying this beautiful subject. Students will need these fundamentals when asked to prove and derive linear algebra results. Mathematics is a foundational continuum of discovery of laws of the Universe. This teacher has a deep understanding of this subject. He uses his creativity and imagination to motive learning of these concepts with a clear and simple presentation.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8294,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Will it be possible for you to had subtitles in other languages? It would be easier for students who aren't studying in English. If you need some, I can translate in French.",
+      "likes": 35,
+      "label": "neutral",
+      "score": 0.3692,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This man singlle handly carrys every 1. Year Physics Student during pandemic through their exams. Thank you a lot!",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.8735,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This series of videos is a real gift for all of students all around the world, thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.985,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Took two semesters of linear algebra and honestly passed those classes by just memorizing the patterns in how to solve the problems. Never actually gleamed any knowledge on any of it which is a shame. Thanks for these vids.",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.4112,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love your graphics and your math was superb. However, I feel it would be less confusing, to learn this definition for linearly independent: av+bw=0 iff a,b=   0 given a,b are scalars and v,w are vectors. Your definition is logically  equivalent, but this is another idea.",
+      "likes": 57,
+      "label": "positive",
+      "score": 0.827,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Linearly independent vectors can allow you to span/reach/visit any point in 3D space forming the basis to move in this space.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.4743,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "This is an absolute pleasure to watch. While taking linear algebra, I had to form most of these mental models on my own—glad to see them illustrated so well!",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9861,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the number of \"eureka\" moments in your videos is incredible ^^ these videos are brillant",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9859,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am so glad my Linear Algebra professor assigns these videos. They make everything so intuitive and visualizable.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9834,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7:54 really helped me visualize that concept",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9756,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Pure gold! Thanks for these!",
+      "likes": 40,
+      "label": "positive",
+      "score": 0.9897,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Because basis vectors are linearly independent, does that mean basis vectors always have to be at right angles to each other?",
+      "likes": 118,
+      "label": "neutral",
+      "score": 0.101,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Many beautiful words were said about how helpful your videos are.\nI'll just say, this is one of the first times when I'm watching an \"educational\" video without having my eyes wandering to the \"recommened\" videos.\nYou sir are doing a better job fighting ADHD than any pills I've tried!",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9733,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I never fully visualized everything I've learned in math through high school and college until now, your videos are amazing and saving me for my linear algebra class!",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for incorporating images and animations in your videos. It is impossible for me to understand a linear algebra concept without me seeing it in a geometric form.",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9438,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The video really help me understand the topic !! Thank you so much.",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9894,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish I found such videos back when I was being stuffed with each concept the wrong way. My love for math would grow more and more and will finally become something that can benefit me in real life. I am 35 years old, do you guys think there still time to set back and understand them again this way so I could use them the way they meant to be used?",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.7196,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Got a test in linear algebra this friday and u  literally just went over basically everything on it 10x better than my professor.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9185,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Crazy how good you are at explaining this, 2nd year maths student and i feel like im only just now understanding the concepts properly from these videos",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9565,
+      "date": "2026-12-14",
+      "is_toxic": false
+    },
+    {
+      "text": "You just took us to another dimension. thanks for your efforts.",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9782,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "pure joy who needs netflix!? perfect! 20 years later after my studying but it's what I should have watched back then!",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.983,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This video was basically a cipher key for me while i try to learn tensor products. Linear algebra is so useful yet i retained very little of what i learned back in college. Thx",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7833,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish I had you as my Linear Algebra teacher. You explain so clearly in 10 minutes a concept which I did not get the entire semester, despite being able to mechanically solve more difficult math problems.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8904,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You can't imagine how much this was helpful fo me!\nI'm a chemistry student and I'm studying linear algebra and through your beautifully made videos with these really convincing animations you have helped me a lot.\n\nI was just studying the maths behind vectors, matrices, span, basis etc.. without something visual I could refer to.\n\nThank you 3blue1brown, I think we are all really happy to have you for free on YouTube going through all this work to help us understand better.\n\nWe love you man!",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9825,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your end slide captures the essence of what makes your videos (3Blue1Brown) and another YouTube channel, QuantumSense, so brilliant.  You start off presenting the intuitive concepts, and then carry the viewer into the fuller picture.  This is THE right way to teach.  \n\nToo many others begin with abstract, sterile definitions plucked from nowhere, proceed to prove abstract theorems, and only then give the student any sense of what all of this means.  No wonder students find these subjects daunting.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9092,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the quote from Angus K. Rodgers in the beginning of the video make me cry. it was just beautiful",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.98,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are absolutely amazing. They're making the geometry of linear algebra not only clear but beautiful.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Been a fan of this channel for years and got linked to this in my college class now...",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9362,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The animations leave things waaaaaaaay more understandable",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.8533,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who else here has completed a linear algebra course but still comes here for the joy of seeing 3b1b explain things?",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.7947,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've spent the whole semester trying to understand linear algebra, but i couldn't. Gotta thank you for these videos, now everything is starting to make sense.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9069,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing! This single video has taught me things I was unable to understand in 3 hr lectures of linear algebra class. Thanks a bunch!\nP.s The quiz was very helpful in deepening my understanding.",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9843,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Next one's gonna be sweet, can't wait!!",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.9917,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You are the definition of what a teacher is supposed to BE. God bless you sir. I finally am understanding this. Thanks",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9742,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love that classical music. It adds even more joy to the joy of actually understanding the simplest Linear Algebra concepts :)))",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.9898,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This man is carrying me in my college Linear Algebra course.",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.6336,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Incredible use of animation. I can finally grasp the first part of Gilbert Strang's Introduction to Linear Algebra, which goes to show it's often just a tiny concept that needs to click before the rest makes sense.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8962,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:00 span of two vectors\r\n6:50 two vectors in different plane. your span is the new plane\r\n7:48 third not on the same plane as other two (ie their sum) means it unlocks every 3 dimensional movement in that third v direction\r\n8:33 linear dependence",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.2171,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How do you create those animations? It's incredibly enlightening to see the abstract concepts in lecture books visualised in such a straightforward, intuitive manner.\nThank you for your work! I really enjoy watching your videos!",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9794,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The idea of the moving plane, or line in 2 dimensional space, makes for a wonderful mental image when explaining why the entire set of the space becomes reachable even when vectors deviate only minutely in general direction.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9338,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "wow ❤ I'm seeing beautiful algebra,😄 thanks a lot",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9911,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "genius work... really enjoyable",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9876,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Completed linear algebra in my college but could never understand the actual sense of it. So here I am, to dive deeper into how it actually is. And honestly its pretty impressive how you have explained every bit of it carefully and made it so easy to grasp.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9727,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "outstanding Video! I have understood a semester course in just 9 Minutes. Amazing!",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9902,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Give this man the nobel peace prize.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.5356,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "In 20 minutes, you wiped away all my anxiety that was stemming from being unable to comprehend linear algebra. Massive props to you!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9502,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "We need to clone this guy and make him work on every mathematical topics on wikipedia",
+      "likes": 7,
+      "label": "neutral",
+      "score": 0.1318,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Man, I wish I had seen these a few years ago",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.566,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Woww mannn hats off!!! This video has taught me what my graduation couldn't be !!.. thanks a lot brother !!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9686,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I would love seeing what's being done here link to the work of the great Herb Gross on linear algebra in the context of calculus and beyond (c.1970-72 at MIT). And I also have recommended the lectures on abstract vector spaces presented in Benedict Gross' 2003 abstract algebra class at Harvard (also available free on YouTube and elsewhere). Note that none of this is going to serve all students, but having excellent resources at various levels gives a wider range of students a chance to go from the purely computational with little or no attention to conceptual understanding (the usual fare in basic undergraduate linear algebra classes) to something deeper, without demanding that people be able to instantly jump in with both feet into high levels of abstraction. \n\n https://ocw.mit.edu/resources/res-18-008-calculus-revisited-complex-variables-differential-equations-and-linear-algebra-fall-2011/index.htm#",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.8283,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is art <3",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.9334,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bro really living up to that first quote he shares and makes sure we too try to follow it",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.692,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i-hat and j-hat...\n\nis that the reason why I have been making for loops like this for years?\n\nfor(int i = 0; i < 10; i++){\n    for(int j = 0; j < 10; j++){\n        for(int k = 0; k < 10; k++){\n            //it doesn't feel like a coincidence to me\n        }\n    }\n}",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.1804,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Portuguese captions please! Amazing videos, i love it <3",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9882,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your explanation is honestly insanely clear and intuitive, I understood better by watching your videos for 10 min than reading lecture notes for an hour",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9491,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Idk why this concept make me think is this the basic idea of how 3d printers work ?",
+      "likes": 3,
+      "label": "neutral",
+      "score": 0.0568,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Commenting to make comment count to 2600",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.2116,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this video clarified 3 lectures worth of content. Thank you so much",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9857,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sending Love broo with an Vector of infinite magnitude, directly from the direction of my heart (yeah Origin of love)",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.7661,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It may bear explicitly pointing out that basis vectors need not be unit vectors.  This is because people usually see basis vectors expressed as unit vectors and may thereby end up being confused by some of this presentation.",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.2626,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Please do not ever stop posting videos as easy to understand like this 🙏🙏🙏🙏🙏",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4416,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm gonna find you and marry you. You made life and vectors so easy <3",
+      "likes": 41,
+      "label": "positive",
+      "score": 0.9788,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:21 it makes sense cause the basis would let us represent all the vectors in given space using the operations of vector addition and scalar multiplication",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.4196,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for adding the visuals. I've been taking linear algebra classes for nearly 3 years now and haven't been able to grasp this seemingly abstract concept. I am someone who likes to visualize what I learn, but all my professors strayed away from the geometry, choosing to focus purely on the numbers. I finally feel like I understand these fundamental terms I had to relearn every year.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4721,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Watched it twice to understand :)",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.811,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is gold, thank you so much.\nWhy won't you monetize your videos?",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.8917,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The satisfaction😌 when we understand every word and can visualize in the mind brings in a unique feeling of happiness that we rarely get school/college.\nThank you for that!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9849,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "why are you such a legend men !! these nutty crazy proffs dont know how to deal with when they are teaching shit",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9663,
+      "date": "2017-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "Much simpler than his calculus series",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.5226,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "whenever i feel like clearing my LA basics, I come back here..Thanks so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9524,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Waiting for Essence of Topology",
+      "likes": 26,
+      "label": "neutral",
+      "score": 0.0444,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "yay another one of these ^_^",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.8947,
+      "date": "2016-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I learned about 'span' years ago. Recently, taking up a short course on linear algebra and decided to look up the defn. of span for more clarification (txtbooks tend to be a little dry on the subject), and came across your video. Never has the idea of 'span' been depicted as in your channel. Absolutely beautiful. Ty",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9801,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi grant, can we request some playlist of discrete math? I believe there will be a lot that want to watch it with your style of teaching, because it is very fundamental for computer science students, please... thank you",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.8697,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Me after watching this video: OMG I finally understand !!!\n\nMe checking the textbook the next second: what the duck is this ?_?",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.6477,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As a person in architecture + design, I am so grateful for these videos. I missed math after so many years of not needing it, and wanted to teach myself linear algebra. These videos show that thoughtful design can enhance everything that we do, especially learning. Imagine if every class we ever took taught concepts like this... The movement, simplicity, and clarity made the topic not only easy to understand for a visual learner, but also soooo fun to learn. THANK YOU <3",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9801,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "For the technical definitions:\n\nIf you imagine a 2D vector space:\nThe basis would be the i-hat and j-hat vectors. These are both linearly independent as they are in separate dimensions, one travels in the vertical direction, one travels in the horizontal direction. Neither of them affect each other. However, they span the entire 2D vector space as their combination would be ever single vector in the 2D plane. This process applies to all dimensions of a vector space.",
+      "likes": 7,
+      "label": "neutral",
+      "score": 0.1915,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi I’m still not sure about this 2:10 like what does it mean about choosing a different basis vector? I watched the video further and I still don’t get it? Like does it mean it can start anywhere and it'd still be called a basis vector or what? Like it doesn’t start from the origin but maybe 7i+3j? Idk I really don’t get it I hope someone would help me",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.3462,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro wtf, this is the exact type of stuff I’ve been learning in high school. But the way you’ve visualised it helped me understand on a deeper level. \nThank you so much!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9518,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7:02 I'm just hoping some brazilians laugh with me at this one",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.5967,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "8:37 maybe it would be better to just call them redundant vs introducing redundant terminology... /s lolollo",
+      "likes": 9,
+      "label": "neutral",
+      "score": -0.1037,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The definition makes sense because the vectors have to be linearly independent.Otherwise if they are linearly dependent the span doesn't increase or the redundant vectors are not needed for the \"full use\".",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1691,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have always been thinking of how we express the behavior of things at any point in space and I got into this playlist and WOOWW thank you so much for this valuable content ABSOLUTE CINEMA!!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The way you know somebody is good at teaching their subject is when it can make a newfound appreciation and love in their students for the subject. I really love math when I see it through your lens, and I'm so glad I got to be able to have you share this perspective.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9807,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These visuals and narrations really help bring the textbooks to life. Just reading the text and doing practice problems always felt like something was missing until now. Thank you so much!!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9743,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "my man you just eloquently summarised like 2 weeks of my uni work that I was really struggling with and I am in your debt",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7046,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love how the intro video to this series and this series you pointed out the difference of how physics, math, and CS students view things. I love how you break these things down bc it helps me digest this so much easier!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9697,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is a beautiful series. I have been studying linear algebra for the last couple of months, and while I did understand the theorems and the algebra itself, I really did not understand what it all means. Those geometric representations really gave me a better understanding of what I am actually doing. Thank you so much!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9833,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I recently attended a linear algebra exam which in spite I worked it out, now I wish I found this video before it would've saved me a lot of time just delving into the bulky text book to understand those concepts",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4569,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Theses videos should be mandatory in any Linear Algebra class! It's amazing to see that linear algebra is way more than a bunch of abstract concepts. Finally understanding linear algebra, thank you so much!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9799,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This video is 8 years back from when I'm watching, but this is still absolutely class and useful for me. Thanks a lot for the quality content!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9875,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "iam sitting in the library with headphones, watching these videos and everytime the piano starts playing, i were so boggled because i thought the sound came out of my laptops speaker. Good Video",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6761,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "From last 10 years teaching and helping engineering students all over the globe.  Hat's off🫡",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8823,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Its incredible how much it helps to visualize this terms. Now I think of bases as a football field. You can play in turf, you can play in natural grass, you can play at the beach or inside.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9168,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you Grant, you and GenAI are what is making math interesting for me. Cannot imagine taking math classes without yall.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9757,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm a student from Vietnam, we study math rigorously throught tests and exams but I still can't learn such concepts as intuitively as watching your videos. Thank you, for your effort.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7013,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish i had teachers like you before... You should get a  national award for explanation....",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5038,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This 10 minute video gave me a better understanding of basic linear algebra than reading a university textbook for 2 hours did. Even though rigorous definitions in textbooks using mathematical jargon might be important for mathematics, I think this type of visual learning should be implemented more in educational institutions. Thank you for this!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9429,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm genuinely speechless. Your explanation is so good that I'm struggling to find the right words to express my admiration. It was truly exceptional! The only regret is that it took me almost 8 years to stumble upon your work. you are legend🙏. God bless you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.98,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have heard a lot about you, but today i got realized, how wonderfully you explain the bits and bytes of each terminology, I can now imagine , the vectors, unit vectors, scalers, Basic, linearly dependent and independent vectors terms, even in 3D space. Thanks a lot to make such videos",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best video I’ve ever seen. The way you are able to explain these concepts that place it in an intuitive way is amazing. Doing LA problems and getting an intuitive understanding are two different things.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9808,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "learning are easy when teacher teaches nicely.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9594,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Checking in on my journey to learning neural networks . I have 15 more videos on linear algebra, then I will watch the videos on calculus, if I need it I will then watch   the videos on differential equations, then I can finally get to my original goal of understanding nerual networks.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5187,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Very intuitive animation. Never visualized linear algebra in this fashion. Great work!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9909,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The best skill of this channel is that uses well done animation, but most important is that they use them in a way to vizualize evn the abstract part of mathematics. Thank you, really.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9692,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have never commented something like this on an educational video, but this is insanely helpful. I've always been good at math, and after taking through calc 3, linear algebra is the first course where I REALLY need something like this to help me visualize it to understand it. Nothing like this is ever shown in the textbook or in class. I'd be stuck with mindless memorization without this! Thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9673,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Another banger video that made me understand the fundamentals of what I'm learning at university.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8556,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for making these videos! It's been 17 years since I was taught linear algebra in high school, and I'm only just now returning to university to finish my degree and this course is helping a lot.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9831,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My teacher suggested your channel. Been watching your videos in regards to machine learning like a few years ago if I recall correctly. It's awesome how teachers are learning to suggest videos like these. Since I bet you have used quite a bit of time to figure out how to come up with an easy to show solution and short and precise description. It's a lot better than a teacher who stumbles while speaking since it's a lot different to present live than on a video.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9231,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been watching this series in awe for at least 4 years, and now I'm finally far enough in my education that I am taking linear algebra and I feel like I'm only reviewing stuff because of you. thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9485,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This video has singlehandedly revived my choking intuition while wallowing in the swamp of a disorganized linear algebra textbook. I almost cried when it finally clicked for me. Forever my favorite channel on YouTube!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.976,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The visual explanation adds a different level  of understanding.\nThank you bro!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9748,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I really wish this would have been around 30yeard ago. My life may have taken a different path. Keep up the great work.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8821,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh my god, this channel is a gift for people all around the world. \nRead this: If you don't understand the videos, it can only be if you haven't watched the playlist from the very first video, or you haven't studied the topic properly.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8342,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Absolutely beautiful. I've been learning linear algebra in college since my first semester, I'd always thought abt linear algebra methodically, only thinking with regards to how I'd solve a problem. I saw the first video on this playlist during my 1st sem but assumed it was mostly just gonna be stuff I wouldnt need to get into. Now I've hit 4th sem and after watching I realised just how beautiful this field can be. When our professor talked about span and basis, it went right over our heads but now I can genuinely appreciate the logic behind it. Thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9731,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’ve been struggling for many days to understand this, and now it’s finally clear. Very good, thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9636,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "A simple, basic and yet a powerful explanation that Grant missed out in his video here, which would make a lot of difference for a newbie to follow along smoothly into this next 3 videos. It is, asking the watcher to think of: i-hat as co-ordinates [1,0] and j-hat as co-ordinates [0,1] , which they are. This makes a ton of difference in following along.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8035,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You are such an excellent, outstanding teacher. The way you explained visually, gave certain etymologies or your self-made examples/definitions, all of them blew my mind. I was having such a hard time visualizing all the terminologies; I could understand them based on the definition given in the textbook but was getting such a hard time having a clear mental image. I could solve the problems but I always felt some sort of emptiness inside of me, a void, a feeling which is hard to describe but can be understood; and now the void has been filled, feels like a cool breeze just blew and opened a gate to understanding. I can't thank you enough for this❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8258,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This series of videos has increased my understanding of linear algebra more than a whole week of my college class. I cannot stress enough how fantastic these visuals are. This video has cleared up days of confusion.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9811,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This guy amazes me at how amazing he can help people understand. First he helped me understand calculus, and now linear algebra. When I was learning about basis for Linear Algebra, I was so confused, especially when the teacher gave me 2 vectors in r3 and just said, obviously this isn't a basis, but i was so confused, why does it have to be 3, your explanation perfectly helped me understand why!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.893,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much! You are a brilliant and gifted teacher. I have been struggling through my first semester of Linear Algebra, and your videos provide the visual and conceptual understanding I needed but was lacking! Thank GOD for you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9727,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Predicting a vectors question for the math paper 3 investigation exam- your videos are a lifesaver.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9489,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i have a math oral exam in 5 days  and i found your series its to late now but i will watch it tomorrow and train for the exam instead of capitulating.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0908,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best Linear Algebra video I had ever seen. The animations are fire bro.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9808,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I think you should get a prize for these videos!\nI can only thank you for it now, wish I had it when I started mechanical engineer years ago.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9755,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks and here's what I think \nthe definition makes sense bcoz it tells that basis is not only an abstract jargon but it refers to the very basic idea that what minimal numbers of vectors we need to plot every location or everything or any space.\n1. If a new vector isn't linearly independent. If the vector is redundant a location can have more than one different addresses. Linear independency gives *uniqueness*.\n2. If the new vector can't span a space add no new dimension besides the existing ones.  We will have regions we cannot reach. Blind spots. Incompleteness will be there. So spanning space gives *completeness*.",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.4067,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "lord praise this guy, best linear algebra expression ever.  learnt a lot , thank you! really!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9857,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you so much , never thought ill reach a point in academics where ill be watching your videos for studying instead of a hobby to be interested in math and physics",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9196,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Simply \"WOW\"! \nI've been working with matrices (from a pure mathematical perspective) for a long time, without actually fully understand the intuition behind the terminology and operations. Now I'm super impressed. That's really an innovative way of teaching!\nBest wishes :) You're a genius!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "THIS IS MIND BLOWING\nYou're so talented at this",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9671,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I was just stuck with this topic not even my college professors were explaining it nicely then I found you. You owe a salute sir 🙇🙇",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1629,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "OKAY WHAT. i was told to mug up these things in school but now that youre explaining it makes SO SO SO much sense. This is your 2nd video im watching and I have subscribed. JUST WOW. cuz i never imagined these things worked like that we were just told about them not explained. This clears A LOT. Thank you!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9779,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish I had this lecture at high school. So clearly explained.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5717,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Holy moly for a whole year I had to memorise this without understanding it until now wow! I had to sit there with my jaw dropped for a few minutes after you mentioned linearly dependent vectors 😭 It all makes so much sense now!!! Thank you for the clear and very intuitive explanation!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8965,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the visualisations are simply brilliant, they have helped me understand very clearly. thank you so much !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9892,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "so clear and intuitive, this channel is god",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9787,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh my God! This video (and the playlist) saves my ass! I spend like 6 Months to understand this in lectures but now these videos tell me everything in an easy way!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9579,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I think this explanation helps me remember the meaning of linear dependency/independency for good",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.689,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The visuals are so purposefully made and so very helpful to visualize for these concepts. Otherwise, something like \"linear independence\" meant nothing more than some more math. Thanks a lot!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9778,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "There is a link given to your video in our mathematics course book. I find it very helpful. Thank you ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9898,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank u ! I am a freshman majoring in mathematics , I had trouble learning linear algebra.These videos have inspired me a lot.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9671,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your videos are incredible. You make maths make so much sense. The visuals are amazing in illustrating these abstract concepts. I find your videos way more helpful than textbooks or lectures. All I can say is wow and thank you!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9906,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I watched one video in this playlist and already subscribed.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5872,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i come from fujian of china,u made amazing animation aboat vector. i have calculus understanding,but linear algebra is much difficult,need a lot imagination。thank you,good man.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9696,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The fact that the basis of a vector space is a set of linearly independent vectors that span the full space makes sense; because, if we take the sum of all the possible linear combinations of the basis ( span ) it will cover the full space.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.4082,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Linear algebra terms are starting to make sense. Thank you for your efforts.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9695,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love You, man! I just can't explain how thankful I am to you.  You just did an amazing job by making these videos. Really I wish I could help you in this stuff I wish  I could work with you. If you are reading me, please reply to these comment",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9861,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing explanation. I’m a math major and this video makes the gibberish in the book a lot more understandable. Thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.987,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh my god...\nI literally sat in my LinAlg Lecture feeling like I was so close to grasping this concept of describing vectorspaces but didnt quite get it.\nI had all the visual interpretations in my head but somehow the visual explanation of linear combinations is what got me to understand it.\n\nThank you so much!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9268,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Tommorow is my exam I have read the syllabus now and instead of going through the theories and concept, here I am visualising the real things....loving it.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9232,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Świetne wytłumaczenie – wreszcie zrozumiałem, czym jest span i jak działają kombinacje liniowe!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9871,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best linear algebra course ever, explains top concepts for people with no experience that can still understand",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9848,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you very much. Graphical demonstrations are perfect and it helps to understand the idea of the concept very clearly.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9923,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The animations help me understand \"span\" so much better. Thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "OMFG! I could cry my eyes off with tears of delight and respect over how awesome your series is!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9859,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "youre a miracle worker. I hope someone rewards you for your excellence.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9332,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I discovered this video after I completed my Linear Algebra course at uni. I spent 2 hours rewatching this 10-minute-long video to fit everything in context finally. Thank you so much.\n\nwhy this all didn't click during my lessons?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8789,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Professor thank you very much you're a gift from God , i was struggling alottt with visualizing these terminologies and concepts , i went on reddit to see posts on what other people thought about the topics and one person has recommended your videos in the comments . Am really really glad i came across that comment now . Thank you very much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9659,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "one of the greatest videos about a math topic that i've ever seen. Can't wait to check out the others.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9919,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "as someone who is tryna figure linear algebra out in my second year of an IT major, God bless you for this excellent teaching content. You have truly made the world a better place.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9636,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You explain linear algebra in such a beautiful way. Thanks!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9902,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your voice is melody, so calm  that makes explanation even smoother  thankyou",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9745,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This series is so clear and visually well explained. It is a million times better than my linear algebra courses, and takes about 1/100 times as much time",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9758,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Endless thanks.\nThis is what I was looking for and just found it here.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9889,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your videos are so brilliant and intuitive, uni prof thinks its better than uni lectures. Love these videos. Thanks a lot!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9887,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thankyou for existing, u make maths so much better",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9827,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sir, I am really happy that I found such an excellent video. can u explain what is a vector space and a field using visualization?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9722,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you, I have never been this confused with math before you videos are explaining alot. \nThe various terms in linear algebra. the visuals are great",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9819,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "because from the definition of being linearly independent that you gave follows that if we perform transformation such that all coordinate axes of that space each will have one of those vectors in them, space will not collapse into lower dimension from one side of given situation and such transformation is possible on other side.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.325,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You explained it with great clarity. Thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9885,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I found your videos entertaining and useful as an English second language student, and they demonstrate a concept for people who are not good at Math and English. Thank you very much 🤗",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9862,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing way to learn the concept of basic vector!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9791,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I was so confused in this terminologies linearly dependent and independent ,like i was solving question on it but never truly understood what it meant. Thanks alot Sir ,it was extremely useful",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6195,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thx a lot for the best explanation of vector by far!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9767,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Im taking a linear algebra course right now and I rewatch these videos AFTER the lectures to get a better understanding lol. Needless to say these videos are invaluable",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9804,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "taking linear algebra right now. thank you. im about halfway done with the semester and never understood what the computations actually meant but i def have a better understanding now alongside my ability to compute the problems",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9574,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I got goosebumps at the end, wtf i'm in calculus three in college and have never thought about math in a different way",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2755,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Excellent video series",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9691,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "im going to hunt down my math teachers for not explaining like this",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7846,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow! Thats great! At school we learned matrices, multiplying matrices and determinants and I was always curious to learn some basics about linear algebra! Thanks for this course!❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9884,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "these videos are much more brilliant than the courses I had in the university",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9865,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's the best content I ever saw on the internet. Thankyou so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9914,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "you literaly made me fall in love with maths once again",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9743,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Holy shit I’ve been sitting in my linear algebra class following along, and the math was mathing, but I didn’t understand why it was mathing\n\nNow I understand and can see why it is mathing \n\nThank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5671,
+      "date": "2023-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "I have never learn math so intuitively. Thank you. This forms the basis for my computational subjects like ML.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9741,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's been said before but I'll add my voice to the chorus - phenomenal video! absolutely brilliant. I don't think I've found another video series which puts the mental image in my head of what it is that I'm actually doing.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9815,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "that conclusion was mind blowing",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6862,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for the content it makes it easy to understand Gilbert Strang lec in (visually)",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9548,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video. best maths channel out there!!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Very nice teaching method, always  i was in search for a teacher like you who can tell the real use of mathematics",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.981,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "That was an incredible way of explanation.......Thanks.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9801,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much Sir. Wonderful explanation.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.985,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "after getting a 30 on a linear algebra quiz where the class avg was 60, i almost lost all hope that i can really understand this class but these videos are great!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8804,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks, man! I was struggling big time trying to conceptualize what span is when we started covering it in class until now.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3361,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "God bless all the visualization and mental image  🙏 thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9803,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You're an unsung hero, sir. Thank you so much for such brilliant explanations of linear algebra",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9732,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm 17, hoping to go into the ML field. Your videos have helped me understand more than any other videos, papers, etc have. If I get my dream job it's all thanks to you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9726,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The piano + the explanation + the changing graphic. I don't think I've ever experienced math in such a beautiful way. This was so unexpected and such beautiful theory",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9823,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for these videos man! I've just started a masters in data science, and never dealt with vectors/matrices before. These vids are invaluable for a basic understanding",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9829,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Scalar is a tool that can stretch , squeeze or flip the given vector.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.1368,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "So far this is the BEST video on this topic, such a beauty of explanation !!!!!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9916,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks a ton for these extremely intuitive videos that aid the imagination of the learners. Seeing the positive comments from other people, I can see that you are an angel in our lives.\nI would like to have a simpler understanding of this, please correct me if I am wrong, the basis is like the coordinates and the span is like the plane is Z axis right ?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9462,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish you could add utility to these vids, makes it so much easier to understand.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8745,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "By far the best linear algebra video ever",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "GOD BLESS! I was looking for supplemental material with visualizations because I was having trouble understanding a section in my textbook, and Ike so happy there’s a 3b1b series! I’m 6 weeks into my course and it’s going to get so much easier from here 😅. Essence of calculus helped me so much with the concepts",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9696,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this video was just amazing had so much fun learning it all thanks for been such a great buddy in learning, I really admire your mathematics and explanation skills, the animations are just love.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9926,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sir, Thanks a lot for This Amazing Lecture 🥰\r\nLecture - 2 Completed ✅ in Essence of Linear Algebra ↖",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9882,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "So good lecture. In linear combination, when you say that fixed one scaler, then move another, I think the result vector is not a line, but a rectangle region",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9138,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I salute you great man. The explanations are easy to understand and the visual elements wraps around the explanations beatifully. Thank you for your help",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9822,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This really helped me understand the concepts that I was not able to conceptualize by myself. Thank you!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9781,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Math ASMR.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0551,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hey your videos are more clear and more interesting that any complete undergraduate course about linear algebra!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9687,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Surprisingly illuminating!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9048,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kudos to this channel for making math so much more fun and understandable.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9883,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The best explanation possible",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9521,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what a great video ! I thank u very much for this magnificent effort !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9801,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "brooo\ni cant explain how grateful i am \nseriously i want to meet you in person \nlove you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9859,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Love you for what you have created to help students! It is super simple and easy to understand. Even without a background in algebra, I could grasp it easily. Thank you so much! 🙏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9913,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't know if you could be called an Influencer, but the true is that all your videos have influenced positively on my way of thinking in Math. Thank you! They also show a very hard work behind scenes!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9769,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "instead of mechanically calculating i finally understand what they actually mean thank you for the videos",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.946,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've never listened to somebody more captivating than this person.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9564,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You're graphics are amazing thanks",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9825,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for these linear algebra animations. I'm studying KKT conditions and holy it contains a looooot of matrixs. Thank you so much for letting me can visually have an idea of what am I doing right now.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9656,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Beautifully explained!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9794,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Currently trying to catch up for my Theoretical Dynamics course as someone who didn’t take either Calculus III or Differential Equations, these videos are doing wonders for my understanding.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9442,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Why are these videos SO good??!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8376,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "After completing 2 courses of linear algebra I know how to solve various problems, but I don’t understand what I am actually doing, just “following the algorithm”, your videos help me understand",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4217,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've no words to explain how beautiful these videos are.\nI was literally confused and how easily you cleared my concepts.\nThank you so much, ❤️🙏🙏🪷",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9695,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is peak internet.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7648,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Holy Cow this video was so helpful in remembering all these weird properties and definitions for my midterm by deepening my overall understanding of the concepts. I would have been so cooked for this exam. Thank you so much.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9547,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for this! This made so much sense and helped me so much as an undergrad student in Linear Algebra.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9876,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This this this is crystal clear mister. I cleared out dark point about span in my head. I wish there are more like buttons to click.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4928,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you this is an amazing explanation",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9884,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I used to feel that I'm in some kind of existential crisis whenever I try to learn linear algebra but these videos making sense why we are using linear algebra.\nThanks a lot mr.grant sanderson",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7422,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If you scale the basis vectors, you should be able to reach every point of that vector space.\nThis cannot happen if the vectors are linearly dependent, because then they cannot access the entire space as you showed. \nAnd if you compile all the linear combinations of these two basis vectors, you will basically \"span\" the entire space i.e the vector space itself 😊.\n\nThank you so much for these videos. It has one thing I just can't seem to find in my college lectures - the intuition behind math. Thank you so much for providing such good links between concepts.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8869,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have started to love Algebra because of you. Love from India",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9807,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "There is another very good way of thinking about an independent vector. It's as follows :-\nIf a vector has some non - zero component in a direction which is perpendicular to the direction of all other vectors, it is linearly independent from the system of those vectors as it can't be expressed as a linear combination of other vectors in any way.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.4122,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Invaluable lecture into the space of linear algebra, that too in the most understandable way!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9813,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Interesting introduction and visualization. I like the connection of base vector and span. A nature question is how to visualize 4D vector due to linear independence, but one can write it down in algebra way…",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9299,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You did a great job to explain very abstract concepts. Thank you so much! I should watch your vedio when I took Linear Algebra.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9837,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I came here for High school maths and am back here to get through my AI bachelor's with grace. This man is a legend, and his work is timeless.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9607,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bravo! Way to go - great visuals! Without them students are lost. Thank you!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9463,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "you're a lifesaver! thanks for feeding my curiosity!!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.986,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Electrical engineering student. Thank you so much, cleared everything I didn't understand up in just 10 minutes",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9775,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm currently in yr7 in British schools I am in top set for maths and loving this I honestly find maths fun thank you for this series",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9852,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:25 Another way to think about Linearly Independent - If I multiply vector v by any scalar, I will never be able to get the vector w. And any linearly independent vector can be a basis vector. Hence set of linearly independent vectors form the basis of a vector space. Amazing video. Thanks!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9283,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Simply incredible.\nI would like to say special thanks for you 😊",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9865,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "in the last slide the two representations for linear independency of three vectors are saying the same thing as when you move v and w vectors to LHS then it says that u + av + bv != 0, which holds the first representation true as here in this case the condition for (a = b = c = 0) is violated. Thank you 3b1b for this creative content!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2557,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Muchísimas gracias amigo!! Me encanta muchísimo como nos ayudas a pensar igual que vos.🙌🏻❤️🤝",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9912,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bro i don't know how we can thank you, these explanation of yours is mind blowing; thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8831,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are great. Now im pursuing a masters course in ML. For refreshing basic, these videos are good.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9874,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8206,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "To the message at the end. Intuitively I like 3b1b's prefered definition cause it just says all vectors enable reaching to an otherwise unavailable space. But the idea that there is  no possible combination of non-zero linearly independent vectors that point back to the origin is cool",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8069,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bro you're crazy for this i thought this topic would take me ages🙏🙏🙏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4996,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Did you get that?  The introduction of the notion of points of view?  So very, very cool.  As this notion is the basis, if you step back a bit, of much of the generic notions of knowledge.   Knowledge then, or to a larger extent, is  points of view.  This is the place where many politicians trip over their own feet.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6763,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love you so much. This is exactly how i need math taught. This is really helping me learn the language of math. I dont want to just solve the equations i want to actually speak the language!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Estoy muy agradecido, yo vi álgebra lineal hace años, 2 mas o menos y si esta hubiera sido la forma de entender el concepto a diferencia de como lo hicieron con solo fórmulas y la suposición de que esto es así porque sí, hubiera sido una película muy diferente en el desarrollo de mi vida profesional.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9698,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best of the best is here no doubt",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9874,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sir your work is Art.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6835,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i always enjoy the intro outro piece intensivley",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9787,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "SIR, AMAZING LINEAR ALGEBRA BASICS VIDEOS.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9019,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am here to understand the concept in depth .Thank you 3b1b for explaining.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9086,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Every time I watch this video it unlocks a new piece of knowledge",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9339,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hello my name IS Previ eben from cameroon in hight  school of Douala this is my last year and i know mathematics IS not only about numbers but imagination, thanks very much for your helping me to bring out that faculty .the much i Can Say IS thanks and l will like you help me if i have question😢 please i too i will do my BEST to get m'y fr in your chanel. Thanks again .",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9419,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Okay, I just want to get this off my chest but The Grant's New Etude is so ugh!!! anyway, back to the video. and Thanks! For all effort you put into making these videos.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.748,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These are amazing lectures, thank you so much for creating this!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9891,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3b1b my goat. It's different when you're learning math from someone you watch for fun",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.3367,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks!",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9304,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Man I can't wait for my Linear Algebra class! These videos are so exhilarating to watch!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9891,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "May your pillows always be cold. Im studying electrical engineering as its my passion but I have always struggled with visualizing mathematical concepts (which is a bummer, as they greatly help my understanding). Your videos genuinely help me immensely. Thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9271,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:15 Blew my mind! Really impressed by the explanation of the name.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9801,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I think we define a vector space as the span of the basis set , since all the vectors compositions would stay in the set , because its already a span it went through all possivle linear combinations of those basis vectors",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1525,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I will remember the concept for life!!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8317,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "A fun little application of span: a simple way to render simplistic 3D graphics (I don't think this is used in the video) is to place i, j, and k somewhere on your 2D screen. Their span is 2D, so the entire 3D scene is now on the 2D plane. This is called orthographic projection. Obviously the rendering process is a little more complicated and most renderers don't do this.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5706,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am a medicine student but these videos are making me fall in love with math, i did good on math before and now i want to study it even more",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9812,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:54\nComing back to this after a few weeks, it indeed is a beautiful mental image 😊",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "so from the definition and the whole video i get the idea that we say basis when the vector is independent means can't be on a same plane or limited on a specific area simply.\nbasically basis -> freedom\nfor 2d space, basis -> to move around x and y axis both\nfor 3d space, basis -> to move around x, y and z axis all over",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1393,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Clearly and Beautifully explained. Visualization of such concepts is what I struggled with. \nThank You, sir, for what you do - it helped a lot. 🙏\nI wish you a happy diwali!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9774,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "One of the best explanation with amazing visualization",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9893,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "transforming space looks really cool nice animations! Also to find the span another way thought about it was by extending the vectors you can divide the space into subsections. now the vectors must go to all the points in the line, this means the head will point outward in relation to the corner of the subsection at certain values of a,b then the vectors will have all possible combinations of legnth but their direction will be fixed, the sum of these 2 vectors can never go outside the subsection since they are parrellel to the line and since the size can be anything it will cover all vectors that can exist in the given subspace, then if you do the sam with all subspaces, all real values a,b will be covered, so we covered all the negatives and positives for both as well as 0 since the other vector ranges [0,infinity) same with 3d space 2d will be in 4 subsections and 3d in 8. Im doing a really bad job explaining but its very intuitive 😭😭😭",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8101,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i really loved the visualisation, its easy to undrstand. thankyou soo much honestly for makink our lives easier bud ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro This series are littrarly a whole semester from my college in 1 hour!",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2749,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "An entire week of fuzzy Coursera content was explained in a crystal clear way in a single video wow.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9539,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Great explanation, thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9804,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video and playlist :)",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9852,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your intro and outro music is so calming",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are great and you've walked me through my college linear algebra course, but the way you say I hat and J hat make me want to feed my ears to a tiger",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9103,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Vaya genialidad. El creador de esto es un genio. Puedo ver este contenido de altísima calidad gratuito!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9727,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "very good attempt \nthanking for impart knowledge to the world",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.982,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's always a pleasure to comeback❤️\nI use to come here to not forget my algebra basis",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9836,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is a masterpiece, just perfect.\nMy heartfelt gratitude to you for your",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9912,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you for making these videos!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.973,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Far better than MIT Open courseware..brilliant",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9793,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you, it really helps",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9841,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thanks for the explanation so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.943,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:58 This reminds me of those tricky questions teachers ask about how to get that zero point to a specific number.",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.2332,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I appreciate you so much. Thank you for this.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9811,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You're brilliant. I couldn't thank you enough. You make this world a better place.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "pictorial representation of linear dependency, absolutely brilliant!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.983,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "definitely love your videos, makes everything so easy",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9898,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "A muchos les cuesta la interpretación de espacios y combinaciones lineales, acá queda bastante claro y a lo abstracto se le va dando luz y se logra entender sin dificultad.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9453,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I study engineering in Germany. This synchronization is so cool. Keep going!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9871,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro your vision is out of the box and fabulous thinking about this topics you clear all this very beautiful so nicely and thank you for this❤❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9902,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Came here cramming for a Linear Algebra midterm, and this video made me remember that I actually like math. Thanks!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9629,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is a very good video. I will recommend to any beginner struggling with linear algebra",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9916,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My mind is blown! Thank you! Math is so much more beautiful than can be imagined.♥ I wonder why, lol.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9842,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "great video as always",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9833,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I usually watch these videos gor fun. But this time it actually helped me in my linear algebra class because we have to write proofs involving span.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9505,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "fantastic video. i am watching for mathematical methods for physicist",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9862,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "THIS IS AMAZING. THANK YOU FOR THIS.!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9841,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is crazy !! I understood the concept within seconds. Thanks a lot",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9719,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for such an interesting and clear explanation!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9825,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "that opening line is suprisingly inspiring",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.978,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Great video by the way!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9778,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your videos are invaluable. If aliens happens to watch your videos, they will definitely be shocked, the will be able to understand it completely without even understanding the language you are speaking or listening to the audio. The concepts you teach here, I seriously find it very invaluable and precious. ❤🤗",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9705,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As someone that can't even graph a function without the computer, this is insane, how this guy could teach the intuition behind such a mind-bending concept like this to someone like me is actually impressive.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8432,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow! This video helped alot. Thank you!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9868,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you, sir, for these brilliant videos. I seem to agree with most all commentirs about how these videos are so intuitive. Could that be true because they use visual explanations (pictures/graphs) in addition to \"grammatical\" explanations (language/equations). (Well, duh!) Perhaps we all should be searching for more topics that we can both learn and teach more successfully through visualizations. For 60-odd years, my answer to the old sneer \"Do you want me to draw you a picture?\" has been \"Yes, please.\" Maybe even language could be taught more sussessfully with pictures.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9376,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I thank you very much for these videos, they are genuinely great!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Incredible ! Just Awesome !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9848,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:31 this definition makes sense because linearly independent vectors let you reach any point in their span. When you unite every point that can be reached by this vectors you put the span together. And when you put linearly independent vectors of the span you now have a basis of vector space.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.4188,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you for your work",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9334,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The basis defination makes sense because we are taking basis as scalar which enables us to get every vector on the 2d and 3d plane only but  if  two vector are not on same line or direction taking they are coming from the origin and they are on the origin that doesn't give us whole plane",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0025,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "Your content is amazing... I wish I had discovered this when I was at college and not now hahahaha",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9791,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the soothing voice makes it all better",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9718,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what an amazing explanation and visuals, very well explained, Thankyou",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This man makes math look easy. Teachers like him really knows how to explore the beauty of math.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9309,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "🤝🤝🙌🙌 Wonderful explanation, thanks sir, you're simply an outstanding teacher... keep up the work...🙂🙂",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9907,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "man this is so good!!! thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "chat gpt suggest me to study from you and i am thankful very much to gpt and you",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9747,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "been lost in linear algebra until now! THANK YOU!!!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8858,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What a beautiful explanation!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9765,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "yo u explain so well im in 6th grade making a game for school and u make me understand",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7641,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These videos are so good, i am just 14 and get it you are telling a poem. Thanks Dude !",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9781,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the classical music at the end feels like a reward...",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9055,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this series is genius",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.933,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I cannot believe these videos are free on youtube. Thanks a ton.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8523,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You and Socratica are carrying tertiary maths education on your backs",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5091,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "To people having any doubt at 6:13 that why is it not covering full 3d space and only a plane, that's because, remember we can change the scalars of the two vectors and not the basics so it will never be able to cover the space of third basic (third direction) hence only making up a plane through origin. I tried my best to keep it simple. Hope it helps🥰",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0307,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is so much more informative than reading mathematical proofs out of a textbook. This is how teaching should be done.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9546,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Okay, this is what was needed to understand these very vague concepts.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3133,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Can you please make a visual video on Gram-Schmidt process for obtaining ortho-normal basis given any set of basis?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0736,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video !!!!This really cleared the basics ...\nKeep up the good work 👍",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9893,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The videos are just amazing. I only wish i found this channel years ago.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9819,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel guilty for watching your videos without paying. These really help me study at university!",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8292,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helping me catch up in my class. Thanks for the great videos.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.986,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you so much for this video",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9578,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "finally, after all these years, the terms make sense",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8485,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Linear algebra is so bloody arbitrary. But I understand most of it now, and I am happy that I do.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7706,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been enlightened. I can now pass my Linear Algebra class. Thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9859,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I think I finally understand span more. So basically, if three 3-vectors are linearly independent, non-zero, then all the possible linear combinations of such vectors, or its span, is R3. The reason here is we can use any three 3-vectors in representing EVERY 3-vector.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.502,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Very useful, thankyou.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9869,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "neuroscientist here, so grateful for your content. its been incredibly helpful!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9857,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "great video. The question I have is: how can you have a set of linear independent vectors that DON\"T span the space?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6406,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The technical definition of basis makes sense because the basis vectors, i-hat and j-hat, are linearly independent and can be transformed through linear combination to span all of two-dimensional space, as shown earlier. It seems that they would represent the standard basis of vector space whereas technically all pairs of linearly independent vectors can be treated as a \"basis\".",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.245,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This man just explained in 10 mins what it took my teacher 30 mins to not explain.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5545,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You are a life-saver",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9825,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Me vi originalmente esta saga de vídeos en inglés y detestaba la pista de audio en español (se sentía muy antinatural), pero la nueva pista, la del argentino, es maravillosa, ¡enhorabuena! Casi parece que estoy viendo un vídeo del Traductor de Ingeniería jeje.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9695,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wonder if the YouTube algorithm gets messed up on video's like this? I mean I am watching this second video for the first time. And in another minute I will watch it a second time. I don't see any way where I won't watch it a third time so I can learn more!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.051,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The above statement is total true and basically it says {i,j} i.e. basis of vectors which are independent of each other, allowing them to move in any direction which may create a point in space anywhere , that logically means if i,j move in same direction there would be linear dependency and have limited span in space, while if i,j are linearly independent they can have span anywhere across the space.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2703,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you very much ❤️🥰",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9719,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "finaly, for the first time in my whole life I understand the vectors.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8666,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Finally, I got what a basis is. Its just a set of vectors from each dimension so that they can represent any point in the whole dimension using linear combination.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2375,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dude I love your videos",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9866,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "His videos are extremely outstanding and free as well. He could've restrict it to member ship, Thank you sir. I truely appreciate it. Can somebody explain me that how the equation av + bw + cu = 0 and statement at last make sense.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9725,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "🤕Such a relief I made it to this 2nd chapter! Didn't realize this vid was 7 years old what an amazing feat to create this, so from the eve of 2024... thank you so much!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9847,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:30 to me,I think basis defines the set of vectors compiling those spaces,as that is what it states. Therefore it is,in the example of u,v,and w,it is the mathematical ‘set’ combining all of those vectors and their span,which is the ‘basis’ for any n dimensional space",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2948,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "solid bro angas bai\n\nlove from the PH",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8893,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "BUET undergrad here\nI've just qualified myself into buet in these month by giving admissions test\nNow I'm free for 2 months \nSo I don't want to waste my time\nThat's why I'm learning linear algebra from your channel\n\nThanks for making this video ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9343,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for this amazing lecture. I was wondering, for  n dimensional vectors with up to 5 or more dimensions, do all the basis vectors have to be 90 degrees apart from each other? And does the angle between all the basis vectors have to be equidistant?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9322,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I used to solve all of them back at school but never understanding any of thephar used to just memorize, now I study pharmacy and I decided to follow my love to Physics and mathematics so here I am wish me luck!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9068,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Because vectors are like the lines of points having a certain direction in the space, a vector space can be regarded as the infinite expansion of the lines of points and directions, regardless of how much quantity of the v,w,u it is.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3393,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing, youre are very very good, congrats.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9853,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Lucky to be born in this era ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9702,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "At 6:46, I thought the same thing but then the next second you spoke it😂😂\n\"ISN'T THAT A BEAUTIFUL MENTAL IMAGE\"",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7712,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is a global treasure for the next  generations.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9677,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8206,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you very much😃",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9609,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mathematics is funny [and amazing], but the term SPAN, in the context of vectors and linear algebra, is analogous to the term LOCUS, for all points satisfying a particular equation. It would have been a good overloading of the terms and help with understanding.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.567,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Great video! thanks",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9805,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Appreciate the knowledge",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9505,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The fact that this video is included in Stanford's MATH 51 Linear Algebra course book lol respect!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.86,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Saving my lin alg midterm 🙏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6708,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks a bunch. Please teach entire mathematics for ML. Would be great to learn intuitively.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9606,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "brilliant video!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9559,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am memesmerized after watching these. Now can I request if there are any such collection of videos on Real Analysis? If so pls provide a link.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7656,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This person really just learned programming and important mathematical concepts, then used those concepts to enhance the learning of those concepts themselves.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5075,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You are the best!!! Thanks a lot!!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9888,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's actually shocking how much better I understand this stuff now. Seriously, my professor's got nothing on these videos!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4114,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "omg it's 2025 and really thanks to your channel, it helps me a lot when i'm so struggling about linear algebra at my uni <3333",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9642,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what i infered out from the last question is as follow:\n\naccording to my understanding what i think is ihat jhat and khat are linearly independent if i move ihat from origin to the tip of jhat and move k hat from the origin to the tip of j hat all the three pointing  3 different directions and that also 90degree \n\"so the basis of a vector space is a set of linearly independent vectors that span the full space\" the span here is what i am visualizing as the corner of the cube.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1123,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It makes sense that it is called the basis because the set fully encompasses the necessary 'basis' for the coordinates needed to describe a vector in the space.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.4238,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Okay this is really useful for further maths, thank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9844,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Just finished my linear algebra exam; time to figure out how to do this stuff.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5011,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thankyou so much sir",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9448,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "you are amazing, thank you very much :)",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9822,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank You For this 🤩amazing visual explanation. Bow down to Your work ..👋👋",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9816,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:03 -- The set of all possible vectors that you can reach with a linear combination of a given pair of vectors is called the span of those two vectors\n\n4:17 -- The span of most pairs of 2D vectors is all vectors of 2D space. But when they line up, their span is all vectors whose tip sit on a certain line.\n\n4:32 -- The span of two vectors is basically a way of asking what are all the possible vectors you can reach using only these two fundamental operations: (1) vector addition and (2) scalar multiplication.\n\nThank you 👍",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1613,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Although my teacher is very informative, she just talks and talks, it’s just words and numbers for notes. No graphics. Which makes it difficult to retain any information.\n\nAfter a while, words like span, LI, LD, Basis, Coordinates, Vectors start to blend together in my mind, but by just having VISUAL REFERENCE makes the HUGE difference. \n\nI had to personally search for this video! Why didn’t she provide this for us??????",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3407,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I LOVE your videos!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9906,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow, The Visualization is very ... committed to a illustrate a certain objective",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9515,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks a million !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9448,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who uses a piano as a background for a math video and how is it not boring? I am in awe.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7859,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "learning opengl, watching the first videos, you can see that making graphics fundementally is just linear algebra at its core, making vertices with coordinates, and putting those verts together to make graphics",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3235,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "While watching this, I had this constant thought, \"I don't deserve this free of charge\".",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7199,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "it's a crime how I passed linear algebra without watching this. Where were you 3 years ago!",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.724,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love this guy man",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9872,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "your channel is a goldmine 🙏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9706,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I liked math, now I have fallen in love with it!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9788,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If only school or college teachers taught math with such subtlety. :washhands:",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0776,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "love you, graham",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.965,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "these videos are art...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8108,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Great and beatiful video!!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9703,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bases, subespacio generado y dependencia lineal",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0815,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Loving all the talk about tips",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9871,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Man! Your visualizations are amazing 🤘",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.981,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Brilliant. Simple and really useful. Thanks!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9863,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you 🎉",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9463,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My Linear algebra concepts has never been this clear.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1364,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Best explanation i found so far",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9901,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "love it, vivid",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9852,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.964,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9166,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I finally understand what linear independence means after a whole semester",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.478,
+      "date": "2023-12-24",
+      "is_toxic": false
+    }
+  ]
+}

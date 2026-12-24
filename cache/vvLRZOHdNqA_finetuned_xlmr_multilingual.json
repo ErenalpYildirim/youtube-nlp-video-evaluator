@@ -1,0 +1,1491 @@
+{
+  "video": {
+    "id": "vvLRZOHdNqA",
+    "url": "https://www.youtube.com/watch?v=vvLRZOHdNqA",
+    "title": "The Art of Not Trying",
+    "channel": "Bygone Philosophy",
+    "thumbnail": "https://i.ytimg.com/vi/vvLRZOHdNqA/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "stats": {
+    "total_fetched": 150,
+    "valid_comments": 148,
+    "spam_filtered": 2,
+    "toxic_count": 2
+  },
+  "evaluation": {
+    "overall_score": 68.6,
+    "sentiment_score": 63.7,
+    "community_health_score": 96.0,
+    "polarization_index": 0.432,
+    "confidence_level": "High",
+    "verdict": "Generally Positive",
+    "distribution": {
+      "positive": 46.6,
+      "neutral": 31.8,
+      "negative": 21.6
+    },
+    "summary_bullets": [
+      "Evaluated across 148 valid viewer comments with an overall score of **68.6/100 (Generally Positive)** — 46.6% positive, 31.8% neutral, and 21.6% negative.",
+      "Highest viewer satisfaction observed in **Explanation & Clarity** (90.5/100 across 7 mentions).",
+      "Primary area for improvement: **Content & Accuracy** (28.6/100 across 4 mentions).",
+      "Community Health rated **96.0/100** (2 spam filtered, 2 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 9,
+      "score": 50.0,
+      "avg_sentiment": 0.0,
+      "positive_ratio": 33.3,
+      "negative_ratio": 33.3
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 8,
+      "score": 70.7,
+      "avg_sentiment": 0.414,
+      "positive_ratio": 62.5,
+      "negative_ratio": 25.0
+    },
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 7,
+      "score": 90.5,
+      "avg_sentiment": 0.811,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 4,
+      "score": 28.6,
+      "avg_sentiment": -0.429,
+      "positive_ratio": 0.0,
+      "negative_ratio": 50.0
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 4,
+      "score": 59.8,
+      "avg_sentiment": 0.196,
+      "positive_ratio": 50.0,
+      "negative_ratio": 25.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "try",
+      "count": 10,
+      "avg_sentiment": 0.073,
+      "tfidf_weight": 0.0322
+    },
+    {
+      "term": "hard",
+      "count": 10,
+      "avg_sentiment": 0.066,
+      "tfidf_weight": 0.0258
+    },
+    {
+      "term": "trying",
+      "count": 9,
+      "avg_sentiment": -0.223,
+      "tfidf_weight": 0.0285
+    },
+    {
+      "term": "art",
+      "count": 8,
+      "avg_sentiment": 0.36,
+      "tfidf_weight": 0.0307
+    },
+    {
+      "term": "nothing",
+      "count": 7,
+      "avg_sentiment": -0.144,
+      "tfidf_weight": 0.023
+    },
+    {
+      "term": "wei",
+      "count": 7,
+      "avg_sentiment": 0.506,
+      "tfidf_weight": 0.0217
+    },
+    {
+      "term": "where",
+      "count": 6,
+      "avg_sentiment": 0.192,
+      "tfidf_weight": 0.0242
+    },
+    {
+      "term": "these",
+      "count": 6,
+      "avg_sentiment": 0.194,
+      "tfidf_weight": 0.0207
+    },
+    {
+      "term": "book",
+      "count": 6,
+      "avg_sentiment": 0.468,
+      "tfidf_weight": 0.0192
+    },
+    {
+      "term": "great",
+      "count": 5,
+      "avg_sentiment": 0.874,
+      "tfidf_weight": 0.0218
+    },
+    {
+      "term": "voice",
+      "count": 5,
+      "avg_sentiment": -0.485,
+      "tfidf_weight": 0.0207
+    },
+    {
+      "term": "good",
+      "count": 5,
+      "avg_sentiment": 0.374,
+      "tfidf_weight": 0.0176
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "01:32",
+      "seconds": 92,
+      "mentions": 2,
+      "avg_sentiment": 0.426
+    },
+    {
+      "time": "05:15",
+      "seconds": 315,
+      "mentions": 1,
+      "avg_sentiment": 0.907
+    },
+    {
+      "time": "04:09",
+      "seconds": 249,
+      "mentions": 1,
+      "avg_sentiment": 0.907
+    },
+    {
+      "time": "06:51",
+      "seconds": 411,
+      "mentions": 1,
+      "avg_sentiment": 0.907
+    },
+    {
+      "time": "07:55",
+      "seconds": 475,
+      "mentions": 1,
+      "avg_sentiment": 0.907
+    },
+    {
+      "time": "02:38",
+      "seconds": 158,
+      "mentions": 1,
+      "avg_sentiment": 0.608
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Congratulations 👏 \nThis channel reached 100k subs in under a year. Shoutout to those of us who’ve been here since the early days of this channel 🙏🏾🌞",
+        "likes": 12,
+        "score": 0.9916,
+        "label": "positive",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "Congrats on 100k subs!!!",
+        "likes": 12,
+        "score": 0.9901,
+        "label": "positive",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "Loved this video a lot.",
+        "likes": 1,
+        "score": 0.9901,
+        "label": "positive",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "wonderful video and great lessons",
+        "likes": 0,
+        "score": 0.9895,
+        "label": "positive",
+        "date": "2026-12-03"
+      },
+      {
+        "text": "This was an amazing video. You've earned a new subscriber.",
+        "likes": 1,
+        "score": 0.9885,
+        "label": "positive",
+        "date": "2026-12-21"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "The first 10 seconds of this video is obviously misleading for people that are not stupid",
+        "likes": 0,
+        "score": -0.9699,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "What a load of guff.",
+        "likes": 0,
+        "score": -0.9687,
+        "label": "negative",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "\"4th, and this the part most people miss\" \n\nchat gpt prompt detected. completely ruined this video",
+        "likes": 1,
+        "score": -0.9306,
+        "label": "negative",
+        "date": "2026-12-03"
+      },
+      {
+        "text": "buend ivieo",
+        "likes": 1,
+        "score": -0.9287,
+        "label": "negative",
+        "date": "2026-11-26"
+      },
+      {
+        "text": "Imagine being Alan Watts and having your voice stolen. Sad.",
+        "likes": 0,
+        "score": -0.918,
+        "label": "negative",
+        "date": "2026-11-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "Slow is smooth, smooth is fast",
+        "likes": 578,
+        "score": 0.7874,
+        "label": "positive",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "Wu wei is not laziness or doing nothing—it is refusing to force what does not need forcing. Train hard in private, then act with calm and flexibility when it matters. Effortlessness comes after mastery.",
+        "likes": 522,
+        "score": 0.2394,
+        "label": "neutral",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "The more you force things, the more they seem to slip away. Sometimes the real power is knowing when to stop pushing and let things flow naturally.",
+        "likes": 230,
+        "score": 0.2429,
+        "label": "neutral",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "Fortune Favors The Brave !",
+        "likes": 79,
+        "score": 0.6484,
+        "label": "positive",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "I used to ask the universe for signs constantly. Nadia Marsh archetype quiz helped me realize that I was looking for reassurance because I didn't trust myself. I've been strengthening my intuition instead, and my manifestation practice feels so much more confident now.",
+        "likes": 78,
+        "score": 0.7827,
+        "label": "positive",
+        "date": "2026-11-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "Wu wei is not laziness or doing nothing—it is refusing to force what does not need forcing. Train hard in private, then act with calm and flexibility when it matters. Effortlessness comes after mastery.",
+      "likes": 522,
+      "label": "neutral",
+      "score": 0.2394,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Slow is smooth, smooth is fast",
+      "likes": 578,
+      "label": "positive",
+      "score": 0.7874,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The more you force things, the more they seem to slip away. Sometimes the real power is knowing when to stop pushing and let things flow naturally.",
+      "likes": 230,
+      "label": "neutral",
+      "score": 0.2429,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "So being actual opposite of what you need you tend to get .Not always but also relatable",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0661,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I kept seeing Quiet the Loop by Celine Vale mentioned and finally looked it up. Ended up reading way more than I planned because the overthinking stuff was so familiar lol.",
+      "likes": 64,
+      "label": "neutral",
+      "score": 0.1077,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Who is this guy. Great stuff",
+      "likes": 41,
+      "label": "positive",
+      "score": 0.8692,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yea. I did find this in my life. When I do working hard on a thing to achieve, things get getting away from me. When I do without trying too hard. Things work simply for me.",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.6918,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "I assume it's because when you put in more effort than what's naturally needed you're disconnecting from it, because doing something that's \"not really you\" makes you feel separate from it and therefore the action is done with that energy.That's why confidence and acceptance is key\nI love the fact that I'm seeing life as a videogame and understanding every one of us as a whole universe dressed as human. The thing is that nowadays there's a lot of noise coming from the outside and everyone is full of noisy crap in their minds. Take responsability of your own universe and never ask for advice. just ask yourself what you're doubting about and forget about it, the answer will reveal itself",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.6251,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is wu wei explained with razor-sharp clarity! 🌊✨ Pairing classic Taoist parables with modern psychology makes every point hit home. I loved how you connected the archer losing composure over a gold prize to choking under pressure [01:32], and how effortlessness only comes after real mastery—like Cook Ding’s 19-year knife [05:15] and the swimmer moving with the waterfall’s currents [04:09]. That line about preparation holding the effort while performance holds the ease is unforgettable. Also, treating stillness as quiet strength [06:51] and subtracting rather than constantly adding [07:55] feels like the antidote to modern overdrive. Easily one of the cleanest, most grounding philosophy breakdowns on YouTube—thank you for crafting this! 📜🔥",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9073,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "I've had The Tao De Ching book for ages. Many times I've had to go back and be reminded of these principles. There's a clip of an interview with Bruce Lee. He also said be like water.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5482,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "That opening stayed with me. The harder you try to fall asleep, the more awake you become, and the harder you try to impress someone, the less impressive you are. Wu wei as the art of not forcing is a clear way to say it. Thank you for this one.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.8746,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "This perfectly explains why medieval lords who tried to control everything failed, while the adaptable peasants survived. Great video!",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.725,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Congratulations 👏 \nThis channel reached 100k subs in under a year. Shoutout to those of us who’ve been here since the early days of this channel 🙏🏾🌞",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9916,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "literraly me. my om taught me to be myself authentic orignal and genuine it feels like freedom.",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.8501,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "it doesn't mean go with flow its saying stop forcing things that you can't change give them a way they can pass through",
+      "likes": 16,
+      "label": "neutral",
+      "score": -0.0229,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "I used to ask the universe for signs constantly. Nadia Marsh archetype quiz helped me realize that I was looking for reassurance because I didn't trust myself. I've been strengthening my intuition instead, and my manifestation practice feels so much more confident now.",
+      "likes": 78,
+      "label": "positive",
+      "score": 0.7827,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Fortune Favors The Brave !",
+      "likes": 79,
+      "label": "positive",
+      "score": 0.6484,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ironically I'm watching this because I can't sleep",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.4504,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "Brilliant morning watch",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.9805,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Once we renounce what we do not need, we can see more clearly, what is truly necessary and good.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.73,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:32 made me think of telling an actor to “just act natural.” Suddenly they can’t remember what they usually do with their hands.",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.0552,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "This is one of the hardest things to master but never stop!",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.5579,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Versuchen kommt ja von versuchung, not to be decieved, nicht getäuscht zu werden!, und weist du was, der der sich nicht töuscht den kann niemand täuschen, und viele versuchen zu täuschen und wollen nicht enttäuscht werden!...",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.0787,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Nice to hear Mike Mentzer speaking about another subject",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9421,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’m 24 going on 25 Ina month, but this logic been an ideology to me from elementary school. “Always felt like when ur being intentional, shii doesn’t go ur way. Dgaf and you’ll flourish. I’ve been water before N i lost it. Going into 25 picking up keys for life😅",
+      "likes": 7,
+      "label": "neutral",
+      "score": -0.135,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Non-action\" (*wuwei*) means truly doing nothing—because at certain critical junctures, doing nothing is actually equivalent to doing more. For instance, when taking action only leads to greater losses, refraining from action—and thus avoiding those losses—is effectively a gain. In such moments, it is far better to use that time to rest and recharge.",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0746,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "effort belongs in the preparation . ease belongs in the performance",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8002,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Respect for all the effort behind this.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9251,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is my new favorite video on youtube\n\nThank You",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9884,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "It is called Being there , Peter Sellers did a film about it .",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0066,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I love the way this was composed❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9851,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "He who forces the conversation, kills it. This is how most discussions are. I struggle finding people to sit with anymore",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.6523,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "This was an amazing video. You've earned a new subscriber.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9885,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "If I confuse myself, my enemy won't know what I'm doing either.",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.6322,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Train hard in \"private\" which I have a bit of problem:)  I sometimes like to do creative group projects and learn from it.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.3749,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Where focus goes energie definitely flows",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5515,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Excellent video. Very deep explanation. Thanks",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9839,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Living this way is The Way 🌱 無爲",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.4956,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The title hit me hard 😢",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8232,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You have a real talent.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9775,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Back in Little League I was pitching and my Dad was the coach and he kept yelling at me because I was getting hit and walking people. I got so pissed that I said to myself, \"f this, f him, I quit\", and just started throwing pitches with zero effort. Didnt care how fast it was or even if it was in the strike zone. Two batters later I was out of the inning.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.824,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "These philosophers were sm else",
+      "likes": 3,
+      "label": "neutral",
+      "score": 0.0328,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "deep and meaningful knowledge. thanks.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9839,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The harder you try to force something, the more it tends to drift away. Sometimes true strength lies in knowing when to let go, stop forcing the outcome, and allow things to unfold naturally.",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.3956,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Lao Tzu: Don't be a try hard.",
+      "likes": 7,
+      "label": "neutral",
+      "score": 0.0087,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i play pingpong and strings for 40 years. The harder you try, the harder it is to play proper. The best games and music comes when youre in the \"zone\" or \"Flow\" without thinking and you just sort of go with the current in a way sliding past the resistance and using it for advantage, its hard to explain but this video explains well, Alot of it has to do with micro managing muscles, that is using the minimal amount of unessessary muscles, exspecially with flamenco/classical guitar, the harder you try the worse the playing gets\n Speed and accuracy is all about relaxing all the muscles and not fighting againt momentum and inertia except whats absolutly nessesary",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7891,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for sharing this video",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9442,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wish me luck \nSo I don't give up on my new channel",
+      "likes": 27,
+      "label": "positive",
+      "score": 0.9577,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Loved this video a lot.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9901,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the only jobs I've ever gotten were ones I wasn't even trying or planning to get",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.5357,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "When you want it big you get it small when you want it small you get it big",
+      "likes": 3,
+      "label": "neutral",
+      "score": 0.2784,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "I've never really looked carefully at any of this before (you know, Taoism. Sso thanks, of course) ... BUT... my last and final book is titled 76 Years ADRIFT, Notes on a Carelessly Led Life. So, instinctively I suppose, I've been for it all along. Some people call it lazy, some call it faith... when asked to put a name on it, I called it surrender.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.3862,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "wonderful video and great lessons",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Congrats on 100k subs!!!",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9901,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Well put!",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.6332,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Traders...need this",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5233,
+      "date": "2026-12-15",
+      "is_toxic": false
+    },
+    {
+      "text": "anyone liking these videos should also read the original(some translation) of thao te king",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6687,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "im getting blessed",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9774,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Well made perfect",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9872,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The problem isn't trying. The problem is trying hard.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5937,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Little basket rack 6 pointers i could get in my sleep but when the moster steps out in front of me my brain and body all go completely haywire. It never fails. If i control my mind and body my gun snaps or something crazy like that. Ive had that happen twice. In the same spot. Put another cap on and boom. Its the energy of the universe.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3552,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "its calming",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9485,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sooo beautiful 😻",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9756,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The art of knowing to let it go.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3541,
+      "date": "2026-12-14",
+      "is_toxic": false
+    },
+    {
+      "text": "great video",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.978,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "very helpful.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9588,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bullet \"Looking back a year ago, what's something you stressed over for weeks that doesn't even matter today?",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.3162,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Alysa Liu, Olympic gold medal skater, personifies Wu Wei. Can’t help but think of her absolutely perfecting this in her skating.",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.9631,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is gold",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7139,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "The Book Inner Game of Tennis depicts this concept perfectly",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.7762,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Where can I download the exact pdf?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0577,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Catch 2:22 why did you tell me to think of a white bear ¿`_",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.2651,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Focusing on 'not' is a vacuum and the opposite of Reality, since Reality is always focused on doing something or being something. Accepting that fact feels like suicide to us when we insist on creating something other than Reality.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7164,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "what is the name of book where these great stuff coming",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8066,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Perfect 👌🏻",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9835,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"See my chin\" is frying me 0:39",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1256,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I remember always wanting to appear intelligent, a well-mannered, and, so to speak, brave boy to my father.\nBut now, 18 years later, he thinks completely differently about me.\nFrom my father's perspective, I am clumsy, stupid, and cowardly.",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.516,
+      "date": "2026-11-24",
+      "is_toxic": true
+    },
+    {
+      "text": "Best❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9627,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "In your info theres no credit to Alan Watts  ?  thats him at the beginning",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0758,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Slow is pro, reduce, remove, less is more, some good advice here for everyone in a world  scrambling for attention, were just a speck in time, dont stress and be kind",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6524,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I love your videos.  Its interesting and motivational to see different forms of philosophical thought and the lives of the people who believed it.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9751,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What's the name of the audiobook where this narrator is speaking",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0333,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what is the book name?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0314,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro, be challant!!!!!!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0523,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "Wu wei seems like proactive acceptance",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.4676,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Who’s the speaker?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0225,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Cook Ding fits the mastery section, and Giles keeps a line most retellings skip. Nineteen years into the same chopper, Ding still says, \"when I come upon a hard part where the blade meets with a difficulty, I am all caution. I fix my eye on it. I stay my hand.\" Effortless never meant careless. Where do you still slow down on purpose?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1671,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "😑",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.4015,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Do not try\". _ Charles Buckowski",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2559,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Art 🤍🙏",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.2273,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Do nothing.\n\nWin.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.3382,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Try chasing your shadow and you'll never catch it.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1415,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "buend ivieo",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9287,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "Wunderba.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.428,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "At some point people will say the art of pooping",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.181,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "This should be illegal... it s too good",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5776,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "if you skipped this video youd have won",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0663,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "This thought is for the weak. Those who cannot carry the burden trying gives. Fate favors the bold.",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.1248,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Nothing in existence is inherently impressive or compelling",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.269,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I am master and guru in \"The Art of Not Trying\"",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7541,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "This is it",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5545,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "how do you not try not trying?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.3226,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "my best friends FIANCEE kissed me in the elevator while we were going to pick up his wedding suit. she's 27, im 26, and i've known them both for six years. i started using the Adrian Voss dating method because i was tired of always being the single friend. now she's texting me saying she can't stop thinking about what happened. the wedding is in 12 days and im literally his best man.",
+      "likes": 51,
+      "label": "positive",
+      "score": 0.9609,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "its called nonchalant",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1581,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "ok, now im tryna become broke as hard as I can",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.569,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "amen",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0083,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The problem is when you're not even trying to stay alive and actually are not supported by life. Also there're places where people lose their heads and can do nothing about it, no matter what.\nThe hope and learned helplessness.",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.4668,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "wow",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7013,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "but it's not the man who's so eager to force himself, the world is, the man has no choice but try cuz not tryin = defeat = death, he knows he has to sleep, and so he tries, and so he fail, he shouldn't have \"had\" to sleep, then he wouldn't he wouldn't have interfered with the involuntary, any solution to this will also end up getting the same route, we should comtrol other things that are actually pushing us to force, these are manageable actionable things, that reduce our inclination to try, but this will result in total isolation and Deviation from norms, but that's not even manageable nor affordable to humans in this day and age",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3256,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": ":_Diogenes:",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0045,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "But Only \"Dead Fishes Go With the Flow \".Nothing can be achieved Without Relentless ambition and Chase",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.0288,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The art to not watch this video to no brake whats not broken",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.1184,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "❤❤❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.871,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The voice on this is weird",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9012,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "live and let die, it is what it is. human beings have little power in life why force anything when easy does it",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.276,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "do it or don't do it ur gonna regret either way",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3492,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "is this Allan Watts speaking?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0107,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "👍.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.4947,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Slop",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6126,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "lazy genius",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8869,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "And the morral is?????",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0425,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Gowitdaflow",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0002,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "'Trying' is putting energy into doing nothing!\nIf an employee ever tells me; 'he'll try', I'll fire him on the spot!\nDo it or don't! Keep that mealymouthed 'trying' for the idiots!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8974,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": ":hand-pink-waving:",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1803,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "But why this Fallout 3 voice?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.127,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "😮",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2799,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "noncha",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2997,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"4th, and this the part most people miss\" \n\nchat gpt prompt detected. completely ruined this video",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9306,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "Imagine being Alan Watts and having your voice stolen. Sad.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.918,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is how china beat america",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1477,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Art of nonchalant 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5227,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "What’s with the weird voice?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0301,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Hey fellas it only achievable by avoiding lust and practicing semen retention,,save your seed",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.2721,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "one yt challenge is copying your videos please consider . title is çabalmama sanatı",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3518,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ah yes the cringe philosophy \nGuys, read a book",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2598,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "2:38 I guess l’m gonna have to try desperately to be disliked then 🤷🏽‍♂️… good teaching indeed",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6075,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I cant believe this fraud he tried hard on a video of not trying hard",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.7647,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The first 10 seconds of this video is obviously misleading for people that are not stupid",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9699,
+      "date": "2026-12-23",
+      "is_toxic": true
+    },
+    {
+      "text": "0:33, \"The art of not-\"\n\n\"Giving a f-\"?\n\n\"Not forcing\"",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0878,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As a china man, I approve this message",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.933,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Be careful with this advice, we are not in this time.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0334,
+      "date": "2026-11-26",
+      "is_toxic": false
+    },
+    {
+      "text": "😮😑\nWu Wei 😹😞💔^.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0594,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yes and no. Those who are diligent in their craft can still have a large ego about it. Most of what these talks about is overcompensating with your lack of ability by showing bravado",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5644,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Somebody needs to tell the CCP & Xi about this Wu Wei thing 😉",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0292,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What a load of guff.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9687,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I like the content but dislike the weird voice. I know the esoteric channels like this style but I miss human speech",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.703,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I swear by God that I only speak out because of hunger, poverty, and dire circumstances. My younger siblings and I have gone three days without food. Every hour, our landlord knocks, demanding rent and threatening to throw us out onto the street if we do not pay. O people with compassionate hearts—I swear by the One who raised the heavens and spread out the earth—there is not even a single day’s worth of food in our home; we are suffering immensely, relying only on the occasional help of neighbors. You who love your own sons and daughters—please know that we, too, are someone’s daughters, and we, are suffering in agony, yet no one looks upon us with a merciful eye.... I appeal to you, those who love to do good:,,,.we are orphans with no one to turn to, and we face the threat of being evicted from our home and cast out onto the street if we do not pay the rent.,.,.😊😊🎉😢",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6982,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Are you talking about trump with pride and can't take a loss ever even to the point of self sabotage.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1485,
+      "date": "2026-11-24",
+      "is_toxic": false
+    }
+  ]
+}

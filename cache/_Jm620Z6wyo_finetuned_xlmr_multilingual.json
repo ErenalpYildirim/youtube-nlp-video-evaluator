@@ -1,0 +1,4300 @@
+{
+  "video": {
+    "id": "_Jm620Z6wyo",
+    "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+    "title": "This AI Company Has No Shame",
+    "channel": "Kurzgesagt – In a Nutshell",
+    "thumbnail": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "stats": {
+    "total_fetched": 500,
+    "valid_comments": 499,
+    "spam_filtered": 1,
+    "toxic_count": 16
+  },
+  "evaluation": {
+    "overall_score": 58.9,
+    "sentiment_score": 52.8,
+    "community_health_score": 93.4,
+    "polarization_index": 0.637,
+    "confidence_level": "High",
+    "verdict": "Polarized / Controversial",
+    "distribution": {
+      "positive": 49.7,
+      "neutral": 18.4,
+      "negative": 31.9
+    },
+    "summary_bullets": [
+      "Evaluated across 499 valid viewer comments with an overall score of **58.9/100 (Polarized / Controversial)** — 49.7% positive, 18.4% neutral, and 31.9% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.64).",
+      "Highest viewer satisfaction observed in **Pacing & Editing** (70.1/100 across 19 mentions).",
+      "Primary area for improvement: **Explanation & Clarity** (59.3/100 across 15 mentions).",
+      "Community Health rated **93.4/100** (1 spam filtered, 16 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 44,
+      "score": 62.8,
+      "avg_sentiment": 0.257,
+      "positive_ratio": 61.4,
+      "negative_ratio": 22.7
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 32,
+      "score": 66.0,
+      "avg_sentiment": 0.32,
+      "positive_ratio": 56.2,
+      "negative_ratio": 18.8
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 26,
+      "score": 67.6,
+      "avg_sentiment": 0.353,
+      "positive_ratio": 73.1,
+      "negative_ratio": 19.2
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 19,
+      "score": 70.1,
+      "avg_sentiment": 0.403,
+      "positive_ratio": 73.7,
+      "negative_ratio": 5.3
+    },
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 15,
+      "score": 59.3,
+      "avg_sentiment": 0.185,
+      "positive_ratio": 60.0,
+      "negative_ratio": 26.7
+    }
+  ],
+  "topics": [
+    {
+      "term": "kurzgesagt",
+      "count": 70,
+      "avg_sentiment": 0.119,
+      "tfidf_weight": 0.0589
+    },
+    {
+      "term": "art",
+      "count": 47,
+      "avg_sentiment": 0.328,
+      "tfidf_weight": 0.0327
+    },
+    {
+      "term": "love",
+      "count": 38,
+      "avg_sentiment": 0.825,
+      "tfidf_weight": 0.028
+    },
+    {
+      "term": "work",
+      "count": 38,
+      "avg_sentiment": 0.217,
+      "tfidf_weight": 0.0214
+    },
+    {
+      "term": "slop",
+      "count": 37,
+      "avg_sentiment": 0.044,
+      "tfidf_weight": 0.0265
+    },
+    {
+      "term": "good",
+      "count": 36,
+      "avg_sentiment": 0.474,
+      "tfidf_weight": 0.0269
+    },
+    {
+      "term": "human",
+      "count": 33,
+      "avg_sentiment": 0.193,
+      "tfidf_weight": 0.0237
+    },
+    {
+      "term": "guys",
+      "count": 30,
+      "avg_sentiment": 0.631,
+      "tfidf_weight": 0.0238
+    },
+    {
+      "term": "don",
+      "count": 28,
+      "avg_sentiment": -0.302,
+      "tfidf_weight": 0.0201
+    },
+    {
+      "term": "creative",
+      "count": 28,
+      "avg_sentiment": 0.043,
+      "tfidf_weight": 0.0183
+    },
+    {
+      "term": "want",
+      "count": 22,
+      "avg_sentiment": -0.075,
+      "tfidf_weight": 0.017
+    },
+    {
+      "term": "bad",
+      "count": 17,
+      "avg_sentiment": -0.068,
+      "tfidf_weight": 0.0164
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "03:36",
+      "seconds": 216,
+      "mentions": 7,
+      "avg_sentiment": -0.268
+    },
+    {
+      "time": "01:46",
+      "seconds": 106,
+      "mentions": 5,
+      "avg_sentiment": 0.459
+    },
+    {
+      "time": "03:17",
+      "seconds": 197,
+      "mentions": 4,
+      "avg_sentiment": 0.786
+    },
+    {
+      "time": "01:12",
+      "seconds": 72,
+      "mentions": 4,
+      "avg_sentiment": -0.323
+    },
+    {
+      "time": "03:20",
+      "seconds": 200,
+      "mentions": 2,
+      "avg_sentiment": 0.978
+    },
+    {
+      "time": "02:20",
+      "seconds": 140,
+      "mentions": 2,
+      "avg_sentiment": 0.928
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "You are incredibly wonderful, engaging, talented, and inspiring. I wish you every success with all your goals, from the bottom of my heart. With much love, your very old fan.",
+        "likes": 0,
+        "score": 0.9922,
+        "label": "positive",
+        "date": "2026-12-17"
+      },
+      {
+        "text": "thank you, honestly it motivates me to pick up a pencil again! you guys are amazing",
+        "likes": 0,
+        "score": 0.9918,
+        "label": "positive",
+        "date": "2026-12-19"
+      },
+      {
+        "text": "i appreciate you guys so much <3 <3 you are one of the coolest science communication platform out there in my opinion.",
+        "likes": 0,
+        "score": 0.9911,
+        "label": "positive",
+        "date": "2026-12-19"
+      },
+      {
+        "text": "love you guys so much, been watching for a few years.",
+        "likes": 0,
+        "score": 0.991,
+        "label": "positive",
+        "date": "2026-12-17"
+      },
+      {
+        "text": "ABSOLUTELY agree with all of this!  very well articulated.",
+        "likes": 0,
+        "score": 0.9909,
+        "label": "positive",
+        "date": "2026-12-19"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "0:42 \"worst people\" \"literal garbage\", my first time hearing anger from this channel",
+        "likes": 263,
+        "score": -0.9836,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "The amount of ai ads on YouTube has been really bad",
+        "likes": 35,
+        "score": -0.9743,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "Why is the existence of your channel being threatened by literal garbage? Are your own videos really that bad? lmao",
+        "likes": 20,
+        "score": -0.9596,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "I hate the world we live in right now",
+        "likes": 3,
+        "score": -0.9583,
+        "label": "negative",
+        "date": "2026-12-22"
+      },
+      {
+        "text": "They are pitiful human beings. They lack the skills to create artwork from scratch, yet they have the audacity to steal and automate someone else's work.",
+        "likes": 19,
+        "score": -0.9474,
+        "label": "negative",
+        "date": "2026-12-10"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "\"Is the dark side stronger?\"\n\"No, no, no. Quicker, easier, more seductive\"",
+        "likes": 49000,
+        "score": 0.5586,
+        "label": "positive",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "To the world, when you make Kurzgesagt swear, you should know you've fucked something up spectacularly.",
+        "likes": 30000,
+        "score": -0.9194,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "With 2.5 million subscribers and a decade of hard work, we face the devastating reality of seeing our scripts, meticulously verified by doctors, cloned by AI, right down to our thumbnails. Real educational integrity is being destroyed by automated slop, and it is vital to protect creators who pour their souls into genuine learning.",
+        "likes": 23000,
+        "score": -0.6766,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "The fact that they dare to sell the \"prompts\" so people do not even bother instructing the clanker on their own is over my head.",
+        "likes": 18000,
+        "score": -0.6583,
+        "label": "negative",
+        "date": "2026-12-10"
+      },
+      {
+        "text": "nothing can replace you. not even those darn clankers.",
+        "likes": 14000,
+        "score": 0.2041,
+        "label": "positive",
+        "date": "2026-12-10"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "Learn more about our creative processes in the kurzgesagt Space Video Artbook: https://shop.kgs.link/artbook We’ve put together 200 pages of sketches, storyboards, interviews with the birbs, and much more.",
+      "likes": 5000,
+      "label": "neutral",
+      "score": 0.189,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "With 2.5 million subscribers and a decade of hard work, we face the devastating reality of seeing our scripts, meticulously verified by doctors, cloned by AI, right down to our thumbnails. Real educational integrity is being destroyed by automated slop, and it is vital to protect creators who pour their souls into genuine learning.",
+      "likes": 23000,
+      "label": "negative",
+      "score": -0.6766,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Is the dark side stronger?\"\n\"No, no, no. Quicker, easier, more seductive\"",
+      "likes": 49000,
+      "label": "positive",
+      "score": 0.5586,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "To the world, when you make Kurzgesagt swear, you should know you've fucked something up spectacularly.",
+      "likes": 30000,
+      "label": "negative",
+      "score": -0.9194,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Once the AI-bro's have bullied all the artist from the internet they will have no new art to steal. They are biting the hand that feeds them.",
+      "likes": 492,
+      "label": "negative",
+      "score": -0.8576,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "The fact that they dare to sell the \"prompts\" so people do not even bother instructing the clanker on their own is over my head.",
+      "likes": 18000,
+      "label": "negative",
+      "score": -0.6583,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They boast about doing the same video in 2 hours, completely ignoring the fact that without the 1,200 hours and 50 animators needed for the original video, they would have nothing to parasitize from",
+      "likes": 8300,
+      "label": "positive",
+      "score": 0.2543,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Insane how they openly admit to stealing your style too 😭",
+      "likes": 10000,
+      "label": "negative",
+      "score": -0.8705,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Boy, do I feel this. First major project I worked on for astrophotography was on M31, the Andromeda Galaxy, after learning all the software, hardware, culling bad frames, system errors/failures and iteration after iteration I took a great picture. Shared it online, people liked it. Some AI bot stole the picture within an hour, put it on Facebook and copied, word for word, the process I used to make the picture. My distain for AI went from I do not like it to burn it all down.",
+      "likes": 220,
+      "label": "positive",
+      "score": 0.6259,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Life is pain. Anyone who says otherwise is selling something.\"",
+      "likes": 9400,
+      "label": "negative",
+      "score": -0.7685,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "nothing can replace you. not even those darn clankers.",
+      "likes": 14000,
+      "label": "positive",
+      "score": 0.2041,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Full AI content should have its own SlopTube or something.",
+      "likes": 4200,
+      "label": "neutral",
+      "score": 0.1454,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "At this point I am convinced AI companies have a vendetta against Kurzgesagt for speaking out against their slop.",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.7584,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Orders a Pizza online.\n\"Look at this pizza I made!\"",
+      "likes": 2100,
+      "label": "positive",
+      "score": 0.8051,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "There's something oddly heartening seeing real artists make an actual 'artist impression' of AI slop.  Magic.",
+      "likes": 3800,
+      "label": "positive",
+      "score": 0.6798,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI has crossed the line, no one touches my Kurzgesagt",
+      "likes": 3100,
+      "label": "negative",
+      "score": -0.2401,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "We will always support you.🎉❤",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9792,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I want AI to do my dishes and cleaning so I can do Art, not the other way round\"\neditt1: 4.5K in not even a day? seems like if its young gen watching this, we're learning, coming to senses, if the older ones, we were right all along :) \nI was thinking of replying to as many comments as i can... this is too much",
+      "likes": 5300,
+      "label": "positive",
+      "score": 0.4209,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Even worse, these ai slop factories train on top quality content, reproduce it terribly and with no soul, then copyright strike the original creators they stole from.",
+      "likes": 1400,
+      "label": "negative",
+      "score": -0.9143,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This is exactly what's happening to us, and we talked about it too. Sadly, we can't win. It's like fighting a war where your opponent has guns and you're being asked not to.",
+      "likes": 1800,
+      "label": "negative",
+      "score": -0.8658,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "All power to you. Please be the one human led channel while internet goes to slop.",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.5371,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "No matter how many times the Mona Lisa has been replicated, they're all copies of the Mona Lisa. The art of Kurzgesagt is eternal.",
+      "likes": 727,
+      "label": "positive",
+      "score": 0.5237,
+      "date": "2026-12-13",
+      "is_toxic": false
+    },
+    {
+      "text": "I wander why wouldn't youtube ban AI slop when they banned dislike button for \"protecting\" the creators.",
+      "likes": 1800,
+      "label": "negative",
+      "score": -0.4199,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It’s terrible that YT doesn’t have a report button for channels that don’t disclose AI use especially if they steal from other creators.",
+      "likes": 1600,
+      "label": "negative",
+      "score": -0.9145,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "An AI can write you a poem of love or grief, but has it ever experienced it",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0953,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I spent 12 hours making a 10 seconds motion graphics, it was painful but in the end it was rewarding.",
+      "likes": 1300,
+      "label": "positive",
+      "score": 0.7784,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This whole issue has a silver lining; we are all starting to really appreciate the value of in-person human interaction. Meet people, touch grass, fist bumps. Real things.",
+      "likes": 1000,
+      "label": "positive",
+      "score": 0.8265,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I think one of the saddest parts of the AI slop problem is how it reveals how much of the population genuinely doesn't care about the meaning of art or how it is made, they just want shiny final products to look at. When an AI generates an image it isn't doing the same thing as an artist converting a lifetime of sorrow and experience into a image, but lots of people apparently see what the artist made and what the AI made as equivalent.",
+      "likes": 296,
+      "label": "negative",
+      "score": -0.7505,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "4 fallacies",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.6927,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Why do we fall? So we learn how to pick ourselves up.\"\n\"The difference between me, a master, and a novice just starting is that I have failed many, many more times.\"",
+      "likes": 1100,
+      "label": "neutral",
+      "score": -0.3257,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The people who watch your guys' channel care about facts, research and quality. Your viewers will stay here and will keep supporting you. Thank you for all you and the team at Kurzgesagt!",
+      "likes": 2200,
+      "label": "positive",
+      "score": 0.9754,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "If you want something you never had, you must do something you never did",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.0926,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Even if AI destroys us all, I want to at least know that human creativity didn't go quietly into the night",
+      "likes": 637,
+      "label": "neutral",
+      "score": -0.2321,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "crazy when a reputable source says you have a skill issue",
+      "likes": 742,
+      "label": "negative",
+      "score": -0.5773,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They…. They just blatantly state that they are stealing your style?\nThey can do that?!\nThey are even proud of it!?!?",
+      "likes": 364,
+      "label": "negative",
+      "score": -0.8694,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "was not expecting to hear the word shitty in a kurzgesagt video but omg is it refreshing to hear a voice actor in an educational channel drop some dirty language in a moment where its necessary and valid",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.1538,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "That image of the girl crying over her drawing has been me on SO MANY occasions in the middle of drawing. It makes you want to cry when you aren't good enough to produce your idea",
+      "likes": 504,
+      "label": "negative",
+      "score": -0.2337,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:42 \"worst people\" \"literal garbage\", my first time hearing anger from this channel",
+      "likes": 263,
+      "label": "negative",
+      "score": -0.9836,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "There is nothing as satisfying as being bad for thousands of hours and then realizing that actually, you’re not bad anymore.",
+      "likes": 550,
+      "label": "positive",
+      "score": 0.7825,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "you know its real when kurzgesagt says \"shitty\"",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4659,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Why should I be great if a computer can be mediocre for me?\" \n\n- ai \"\"\"artists\"\"\"",
+      "likes": 832,
+      "label": "negative",
+      "score": -0.4457,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Everything starts out..shitty\"\n\n-kurzgesagt\n\nOMG 1.2K LIKES IN A DAY HOLY",
+      "likes": 1400,
+      "label": "positive",
+      "score": 0.4778,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for all your hard work. You’re a beacon for anyone looking for informative content made by real people. Keep it up! <3",
+      "likes": 2800,
+      "label": "positive",
+      "score": 0.9841,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I really like this video, it is so true. Also, I am curious, do you guys use any AI in your video production process at all? I've noticed that a lot of creators on Youtube are using AI not fully, but partially, at least to draft scripts (this of course hasn't been officially confirmed as far as I know, but I'm starting to notice that a lot of people who put out regular videos talking about various things have the same pacing, same tone, same phrases, etc, just like other AI writing I've observed). I'm wondering if you all use AI in any part of the production process, or do it completely from scratch. Assuming the answer is no, since you put out this video.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5592,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "2:13 that visual showing the shape of DNA being built while explaining what it means to be human is exactly why Kurzgesagt is unmatched.",
+      "likes": 450,
+      "label": "neutral",
+      "score": 0.3601,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I basically stopped trusting new channels these days because so many of them look like low effort copies of other things",
+      "likes": 372,
+      "label": "negative",
+      "score": -0.8414,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Notice how ai bros always love to harp on \"ai allows me to be creative\" and then they prompt the ai to steal something instead of making something new",
+      "likes": 560,
+      "label": "positive",
+      "score": 0.6316,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "this true for anything like hard-research, coding projects.. etc.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4687,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "kurzgesagt swearing was not on my bingo card",
+      "likes": 1500,
+      "label": "negative",
+      "score": -0.3758,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I’m an 18 year old who just finished one of my first short stories. It’s hard because I feel so strongly that the idea is good, but I’m scared it’s badly executed. Every single observation about creative work in this video was spot on, from how it can hurt your pride, to how tempting ai is, to how rewarding the final product will be. So thank you Kurzgesagt. You have genuinely inspired me to finally go and revise that story after a week of trying not to think about it. You’ve definitely earned my subscription.",
+      "likes": 586,
+      "label": "positive",
+      "score": 0.8046,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "crazy how the AI problem got so bad that youtube thought the original (Kurzgesagt) is AI too",
+      "likes": 306,
+      "label": "negative",
+      "score": -0.9115,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The Ecce Homo reference is pure genius my god",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9439,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm very glad to have found Kurzgesagt many years before the AI-pocalypse.",
+      "likes": 1100,
+      "label": "positive",
+      "score": 0.9771,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:36 Hesitating to call those people \"artists\" is a valid point",
+      "likes": 426,
+      "label": "neutral",
+      "score": 0.1293,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:37 first time hearing this guy swear, felt like this was a sign of something evil.",
+      "likes": 678,
+      "label": "negative",
+      "score": -0.9397,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "every dislike is a talentless ai bro in denial, just keep that in mind lol",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.5412,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"A computer can never be held responsible, therefore a computer must never made a management decision.\"  And:\n\n\"A computer can never be sad or horny, so a computer can never create art.\"",
+      "likes": 766,
+      "label": "negative",
+      "score": -0.487,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:06 “You cheated not only the game, but yourself”",
+      "likes": 715,
+      "label": "negative",
+      "score": -0.9093,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Why would they spend thousands of hours on this?\" Their hours spent is the only reason you can copy \"their style\" in the first place.",
+      "likes": 235,
+      "label": "negative",
+      "score": -0.3357,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "ai will never know the pride and pain of trial and error",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5778,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Me waking up from cryosleep: Wait, we have AI now? So all the manual labor is automated and I can spend my time making art and writing, right? Right???",
+      "likes": 450,
+      "label": "positive",
+      "score": 0.6528,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The bigger problem is that people seem to a degree not to mind the garbage. They'll accept something that is 70% true rather than 99%",
+      "likes": 388,
+      "label": "negative",
+      "score": -0.6058,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "\"this ai company has no shame\" the sky is blue ass sentence",
+      "likes": 270,
+      "label": "negative",
+      "score": -0.6038,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Everyone is doomed to be incompetent at the beginning.\"",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9141,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "As an oil painter of 7 years, when cheap imitation floods everything, what can't be faked gets more valuable: research, judgment, a trusted name, and the fact that a real team stands behind it. Slop hurts the middle of the market. The people with real craft usually do better, as long as they make the difference visible.",
+      "likes": 33,
+      "label": "positive",
+      "score": 0.5359,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "How DARE you, I just recently bought The Art Of The Human Era Calendar and now you're telling me I have to buy another one??!!\n\"Oh but you don't have to buy the new one no one is forcing you-\"\nNO. I WILL buy this new one and NO ONE is stopping me. Merry Christmas to ME.\nAgain, Kurzgestagt, how DARE you produce such high quality masterpieces that I am simply obligated to buy another artbook. Absolutely aweful (as I am full of awe).",
+      "likes": 663,
+      "label": "positive",
+      "score": 0.0542,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Not a regular viewer, but as a fellow artist, I understand the frustration and wanted to help in a little way. Thank you for staying committed to your craft!",
+      "likes": 610,
+      "label": "positive",
+      "score": 0.9243,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "peak kurzgesagt",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.2713,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "5:13 thank God there is an ad that’s made with real humans. I haven’t gotten a real ad and not an AI slop they’re just literally typing just three props in a day🥹✌️",
+      "likes": 247,
+      "label": "negative",
+      "score": -0.2847,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt advertises they are purely human made\nAI companies: And i took advantage of it",
+      "likes": 248,
+      "label": "neutral",
+      "score": 0.0069,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:01 bro I’m crying 😭",
+      "likes": 61,
+      "label": "negative",
+      "score": -0.8539,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:20 I love how what's appering here is human DNA. The reason art is so beautiful is because it's human made.",
+      "likes": 145,
+      "label": "positive",
+      "score": 0.9772,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I always hate the argument \"Why do it yourself when AI can do it quicker\" like the AI didn't train off the original work that took time and effort.",
+      "likes": 342,
+      "label": "negative",
+      "score": -0.7675,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I always said this and I'll say it again:\nOrdering an AI to \"create\" art for you and calling yourself an artist is the same as ordering pizza and calling yourself a cook.",
+      "likes": 480,
+      "label": "neutral",
+      "score": 0.2821,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As a shitty writer who tries very hard everyday not to give in to AI, you don't understand what it feels like to hear that what I'm doing is worth it.",
+      "likes": 324,
+      "label": "negative",
+      "score": -0.6842,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "No worries, I respect your hard work. \nWhere can I buy kurghgesacht shirt merch for Duck my friend?",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8308,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video guys. \nYouTube seriously needs to crack down on this before it deters creators from creating, and before it begins to scare away viewers who’ve grown increasingly tired of being served up thoughtles AI generated garbage.",
+      "likes": 719,
+      "label": "positive",
+      "score": 0.1706,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "Make AI videos it is easier \nThe AI videos:",
+      "likes": 780,
+      "label": "positive",
+      "score": 0.7508,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "4:30 - You guys may feel under pressure, but I think theres enough disserning viewers that know quality whent they see it. I've subscribed for years and will continue to do so because of the high quality and effort that shows in every second of every video you guys make",
+      "likes": 346,
+      "label": "positive",
+      "score": 0.9066,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "they they just swear😭😭",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9184,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Art is what happens inside you as you create, not just the final project. Getting someone else to do that for you robs yourself of the true process of creating art",
+      "likes": 147,
+      "label": "neutral",
+      "score": 0.1623,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "All of a sudden cheap, inferior replacements, are not so great",
+      "likes": 312,
+      "label": "negative",
+      "score": -0.9151,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Remember when it was just ““Will Smith”” eating ““spaghetti””?",
+      "likes": 406,
+      "label": "neutral",
+      "score": 0.1154,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I think I have the same feeling when I play minecraft in creative mode too. When I played in that mod I feel high at the first then nothing but devasted after. After all, I always get back to survival mod, the shitty house I made from various random thing somehow beautiful and meaningful than one perfect in creative mode.\n* I do not mean to offend people creative beautiful things in creatice mode, I know they try a lot too. I just give view abt when I have to much power and easier to get the things I want. =))",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.244,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "2:39 “ai…mmmmm…’artists’” the contempt in his voice was the best thing i’ve heard all day lol\nedit: before any more ai supporters reply, please let me explain why i’m against it. I understand you think I’m being close-minded, but please hear me out. And if you don’t care, neither do i, just don’t be a jerk about it, okay?\n1. AI training actively steals from artists, and wouldn’t exist without us. It’s piracy with a bow on top.\n2. Many AI programs have faulty safety guardrails. They look foolproof at first, but in execution they fail miserably. Even if you want to argue that AI psychosis is caused by mental problems, and is at the end of the day not really ai’s fault (which is only partially true but fair enough i guess), chatbots give people false medical information all the time which already has, and will continue to harm, hospitalize, or worse, many, many people.\n3. Most AI companies are morally horrible for the 2 above reasons, and supporting them by using their products is bad. If it’s free, they’re still making money, it’s just ad money.\n4. AI can be used for reasons ranging from questionable to horrendous and until this is fixed, AI development cannot be rushed. Safety first.\n5. AI damages the way you think. Not permanently, but certainly long-term. Life is not about having a warped version of your desires handed to you on a silver platter. It’s about working for it. Working for the skills to make it yourself, working to have good friends who will help you make it be, whatever that means to you, even working to have the resources to have other people willingly do it for you, if your desires are material, that is.\nI know ai seems like a wonder tool. It does, it really does. But please think about the ethics. Think about what it does to your head, think about the people you’re hurting. I know not using ai can be difficult, especially when you’ve been using it for a long time. I’ve been there. I used to use it constantly, chatting with characters from my favorite books for hours. Even just talking to plain old ChatGPT without any character. I stopped eventually, luckily. Before it got bad or anything.\nJust recently, I used ai when I had no choice, and then was tempted to use it more. It didn’t seem so bad. But it was, and it is. I’m begging you, draw, write, sing, whatever. If you don’t know how, that’s okay. Make a photobash, change the lyrics/language of your favorite song, use vocaloid, whatever. \nI’ll give you an example. I used to (and still do, just not quite as often) make music in a program called GarageBand, using these little free premade things called Apple Loops. Basically, they’re just a loop of an instrument or two, and you can put them together, speed them up, slow them down, and reverse them, and then you can make fun songs in like 15 minutes. It used to be my favorite thing in the world. Another example, about a year ago, i traced an image just for the pose and hair, and then drew the rest myself. What i drew was a character of mine, who i named Lucid. She was my first character since i was a little kid, and i learned to draw thanks to her. She really inspired me, not just to draw, but also to be a better person. I know it’s silly, but even though she’s fictional, i still look up to her. I used to think all the time “what would lucid do?” and i’m a stronger person now for it. \n\nI’m sorry i took so much of your time, and i know this might seem dumb and sentimental to people. Frankly, i don’t care though, if this gets just one person to quit ai, then i’m happy. i really appreciate that you read through all of that lol. \n\nPlease. Just try, that’s all it takes.\n\n(also heck yeah thats a lot of likes for one day ty lol)",
+      "likes": 977,
+      "label": "positive",
+      "score": 0.2289,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "We don't want kurzgesagt to suffer man",
+      "likes": 107,
+      "label": "negative",
+      "score": -0.4585,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "despite the stoic voice i can still sense the rage in his words",
+      "likes": 234,
+      "label": "neutral",
+      "score": 0.0387,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "And that is why I now have a Dinosaur Poster from you guys. It's my way to say thank you and get to talk about Dinos",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7672,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "The amount of ai ads on YouTube has been really bad",
+      "likes": 35,
+      "label": "negative",
+      "score": -0.9743,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They say that claiming to be an artist for using AI is like claiming to be a chef for ordering takeout",
+      "likes": 75,
+      "label": "neutral",
+      "score": -0.2488,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh man that classic painting of Jesus at 1:47, too good. All we can do is make sure that people know this is the real channel, and keep spreading the word of mouth!",
+      "likes": 212,
+      "label": "positive",
+      "score": 0.9597,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:05 I’m a creatively struggling illustrator. You hit me, you hit me there reeeaaal hard there. You fail to understand how profound. 😢",
+      "likes": 338,
+      "label": "negative",
+      "score": -0.8702,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:36 oh he's PISSED.",
+      "likes": 47,
+      "label": "negative",
+      "score": -0.8203,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "4:45 And I will always be here supporting you in every way I can <3",
+      "likes": 182,
+      "label": "positive",
+      "score": 0.9758,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Are u using the plink from Tiktok before the ad?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0349,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Ppl still don’t get the ai could only do it (poorly) in two hrs BECAUSE someone already spent 1200hrs doing the hard shit",
+      "likes": 316,
+      "label": "negative",
+      "score": -0.909,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "I feel your frustration about this. It's the same thing in so many fields right now. Already bought your calendars every year for my children, but this motivated me to become a channel member. Your videos bring so much joy and discovery to millions of people. I wish I could do more, but my profession has been hit hard as well. Wish you all the best and hope that you will make it through!",
+      "likes": 187,
+      "label": "positive",
+      "score": 0.9088,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:21 the subtle declaration that art is part of the human 🧬 DNA is genius 👌🏻 AI could NEVER",
+      "likes": 199,
+      "label": "positive",
+      "score": 0.8797,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You guys are the best. Hope Courts rule AI companies should at least pay you for everything they take from you as \"inspiration\".",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9153,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "its crazy how these tech bros can turn anything into some free money hussle",
+      "likes": 407,
+      "label": "positive",
+      "score": 0.1356,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As an old copypasta once said:\n\nYou cheated not only the game, but yourself. You didn't grow. You didn't improve. You took a shortcut and gained nothing. You experienced a hollow victory. Nothing was risked and nothing was gained. It's sad that you don't know the difference.",
+      "likes": 105,
+      "label": "negative",
+      "score": -0.886,
+      "date": "2026-12-15",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Only when the last visual has been downloaded, the last voice been incorporated, and the last video archived, will we realize we cannot imitate Kurzgesagt.\"\n-This guy",
+      "likes": 73,
+      "label": "neutral",
+      "score": 0.2126,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This video has so much aliveness ive never seen in ai",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8501,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Our whole middle management group are just overpaid human proxies for Copilot.  And they genuinely think \"No one knows!\"  (Spoiler: Everyone knows.)",
+      "likes": 31,
+      "label": "negative",
+      "score": -0.8249,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Art does not need to be suffering but nothing comes for free.\" Rather good point.",
+      "likes": 83,
+      "label": "positive",
+      "score": 0.3925,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Omg wait, Gris reference on the left at 0:37?? Tell me I'm not the only one to spot that!!",
+      "likes": 122,
+      "label": "neutral",
+      "score": 0.2209,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You better not betray us, kurzgesagt.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4658,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Narrator face reveal! 0:50",
+      "likes": 363,
+      "label": "neutral",
+      "score": 0.2487,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "There's something very nice about having a channel like Kurzgesagt that I know puts in effort and uses real facts to make genuinely good videos.",
+      "likes": 54,
+      "label": "positive",
+      "score": 0.9624,
+      "date": "2026-12-14",
+      "is_toxic": false
+    },
+    {
+      "text": "Dead internet theory has become dead internet reality.",
+      "likes": 210,
+      "label": "negative",
+      "score": -0.5071,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Finally, an unskippable title",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8997,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Petition to make Youtube actually do something about AI slop :",
+      "likes": 341,
+      "label": "neutral",
+      "score": 0.0095,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI is just automated plagarism and no one can convince me otherwise",
+      "likes": 507,
+      "label": "negative",
+      "score": -0.8462,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI has given the rich access to 'skills' but restricted the skilled access to wealth...",
+      "likes": 563,
+      "label": "neutral",
+      "score": -0.2819,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "now we need to see the BTS of Kurgesagt animations",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2447,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "YouTube moderation be like:\n\nBanning AI slop channels that make money❌\nBanning channels with a skilled team✅",
+      "likes": 278,
+      "label": "neutral",
+      "score": -0.161,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I'll be honest, AI really gave me art dismorphia. Like, how I used to feel about my body but it was my art now. It took me over a year to finally find joy in creating again, and it's because that feeling of completing something is rewarding. And imperfection is charming. Human imperfection, not the cursed artifacting of a machine.\n\nI'm glad that this video focused on the rewarding feeling of creation first and foremost.",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.9346,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Original Title: This AI Company Is Ripping Us Off",
+      "likes": 43,
+      "label": "negative",
+      "score": -0.6973,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "nah we can`t let this one slip",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.152,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "4:24 Industrial complex? That reminds me of something",
+      "likes": 113,
+      "label": "neutral",
+      "score": 0.2406,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:45 Incidentally that also goes for non creative things - at every programming/algorithm problem I am facing I know that claude could solve it perfectly in seconds - but I also know that I can only get better by banging my head against it until I have an acceptable solution. The allure of easy is always strong.",
+      "likes": 121,
+      "label": "positive",
+      "score": 0.6103,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm a motion designer living in Berlin that has been watching your videos from the beginning. I used to love to give back to you guys by buying your calendars. But now I am one of many motion designers that has fallen into hard times due to AI and the current world. I am happy to see you continuing to fight to defend the work you do. I hope to one day to be able to afford to buy your calendars again. Keep up the great work!",
+      "likes": 77,
+      "label": "positive",
+      "score": 0.8939,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "yeah I hate gong through the damn process of learning stuff just for something I Need that couldve been done with AI, but trust me, its worth going through the process.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4462,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "3:16  this sent me on such a nostalgia trip, you guys were the reason i really grew an interest in science when i was a kid, I watched your white dwarfs video first, had the dyson sphere and immune system videos on repeat because i loved the science, the voice, and the animation. Started watching when i was 6 or 7 years old (slightly intentional) on my moms phone and our tv that had youtube in it, and now I'm in my senior high school years and i chose STEM because of the passion i have in science, which you guys took part in. I'm currently taking general biology/earth science classes, and the class knows me as the guy who knows a lot about science, space in particular 😭 and you guys were the reason for that, I'm so happy this channel is still up and running, thank you for being my childhood, i still love to explore anything new and science related, even as i am a bit more grown than 7 years old now, all because i saw animations about science. Thank you.",
+      "likes": 73,
+      "label": "positive",
+      "score": 0.9604,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:36 is this the first time kurzgesagt swore?\n\n\n\ngoddamn when a family friendly channel swears you KNOW its bad cuh😭😭",
+      "likes": 80,
+      "label": "negative",
+      "score": -0.9407,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They don't want you to be creative anymore. Because kurzgesagt: it's demanding. It forces you to think. They don't want smart people because you could question the system.",
+      "likes": 141,
+      "label": "negative",
+      "score": -0.7412,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Inspiring. Am bad. will try. ty",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.622,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I remember my late father once saying \"releasing AI to public would be a big mistake\".\n\nAnd now, 5 years since my father passed away. Now I see what my father say.",
+      "likes": 113,
+      "label": "neutral",
+      "score": -0.1813,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Accept or die\" people who say this they are stupid, after all, it's not about speed making money, it's about time and love What is it like to make games or a Animation",
+      "likes": 120,
+      "label": "negative",
+      "score": -0.3522,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "You know this is getting out of hand when Kurzgesagt wants the smoke",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.6777,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you very much for this video, this is so valuable, and I hope the best for animators in the future.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9907,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Let's not forget that the other side is people actually consuming this garbage",
+      "likes": 90,
+      "label": "negative",
+      "score": -0.7773,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "4 years ago I started teaching myself web development. I struggled through imposter syndrome, slowly built a portfolio of full-stack projects, and was so happy to have sites and apps made with my own learned skills and problem solving ability. Then AI took off and I started seeing garbage ads claiming you could build sites and apps without knowing how to code, and it destroyed my enjoyement for the field.",
+      "likes": 34,
+      "label": "positive",
+      "score": 0.2419,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "The fact that they are unable to even compose their own prompt speaks...",
+      "likes": 48,
+      "label": "neutral",
+      "score": -0.2872,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "RIP KURZGESAGT🙏🏻🙏🏻 it was a nice ride",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9684,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "“Mom can we have kurzgesagt”\n“Ok 🔥”",
+      "likes": 49,
+      "label": "neutral",
+      "score": 0.2064,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:08 THEY GOT KURZGESAGT...",
+      "likes": 31,
+      "label": "negative",
+      "score": -0.8031,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Welcome to the AI stole my job club.",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.8027,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:18\nI've been here since the Gamma Ray Bursts video. This gave me chills. You guys are the best ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9863,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This reminds me of Aaron Swartz. He was an activist who bulk downloaded paywalled research articles from JSTOR, and he was threatened with 35 years in prison and pushed to suicide just for trying to make knowledge free. Meanwhile, massive AI companies are scraping the entire internet and ripping off creators, artists, writers (and so on), and nobody is facing prison time  :face-blue-smiling: :face-red-droopy-eyes:",
+      "likes": 20,
+      "label": "negative",
+      "score": -0.8358,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Untalented people will always try to take what talented people have but you can never fake art",
+      "likes": 101,
+      "label": "neutral",
+      "score": -0.2462,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"This AI company has no shame\"\nDO YOU HAVE THA SLIGHTEST IDEA HOW LITTLE THAT NARROWS IT DOWN!?",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.274,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "4:13 Shenlong 🐉 from DBZ?",
+      "likes": 40,
+      "label": "neutral",
+      "score": 0.0079,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI actually pushed me to become better in drawing sorta. Because the things that were said about what's good about AI Art actually just sounded sad. Saying that \"Talented people are just gatekeeping making great art for themselves\" is just wrong. Talented are those people that can push through the frustration and the fact that I nearly gave up on drawing actually made me realize that. So I actually picked up a pencil again.\n\nI just love how you delivered that message and I hope that there will be more restrictions about generative AI in the future.",
+      "likes": 37,
+      "label": "positive",
+      "score": 0.6747,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "We don't have kurzgesagt at home.\nBut we don't have kurzgesagt at cinemas.\nTHAT's a crime!",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.8163,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Literally me right now working on a book series based around my daughter being born. I'm a fantasy writer by trade and this one is super personal and that pain is insane",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3994,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Man, can I just say how much I love Steve Taylor and his voice? I've been watching and listening to your videos for many, many years, and it's always so good to hear him. Somehow, it feels like coming home.\n\nHe is so iconic and so deeply woven into the very soul of Kurzgesagt. I just love him and your whole channel!\n\nPlease never stop being awesome. You have given us so much over the years.\n\nThank you for everything!",
+      "likes": 31,
+      "label": "positive",
+      "score": 0.99,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Genuinely how is this not against the law. This is blatantly advertising copyright infringement and stealing. This is insane. Shame on these people. Those people are greedy and soulless worms. I’m subscribing to support you guys 💛💛💛💛",
+      "likes": 35,
+      "label": "negative",
+      "score": -0.8981,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Hey Kurzgesagt, greetings from Tokyo!\n\nAs a former amateur illustrator, watching this video feels bittersweet. Creators in other fields are finally experiencing what we went through when Stable… whatever it was called, made countless young illustrators, myself included, put down their pens.\n\nThe joy of creating and improving one's craft was priceless. Yet recognition fuels motivation, and few can keep creating while being constantly overshadowed by mass-produced AI content devoid of attention to detail.\n\nTen years ago, my illustrations received thousands of bookmarks. Today, the same quality of work would be lucky to receive a few hundred.\n\nI believe this flood of AI-generated content has destroyed the motivation young creators need to one day become something like Kurzgesagt.\n\nHaving experienced firsthand what human effort brings to a work, I will always cherish the authenticity of the real Kurzgesagt.\n\nThank you, as always, for helping us understand the world.",
+      "likes": 54,
+      "label": "positive",
+      "score": 0.25,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The fight that i have never imagined experiencing",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2074,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "You should do a full video on the creative process and \"Pain of Creation\" disconnection phase!",
+      "likes": 59,
+      "label": "neutral",
+      "score": 0.2197,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Big applause to the commitment to human creativity even if its more painful",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.8454,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Good on you and a spot on message. I've spent decades improving my work and it's hugely satisfying to create something you've pushed yourself to be able to make. To let something else do it for me would take all the joy out of the process.",
+      "likes": 118,
+      "label": "positive",
+      "score": 0.9735,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Who recocnizes Ecce Homo (García Martínez and Giménez) at 1:44 ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0289,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for existing, creating, expanding and investing time, effort and passion into human creativity that inspires, educate and entertain people! \nIn this era of generative AI, you are a beacon of hope for those who care about the importance and meaning of the human creation. You do it for so long, creating so much high quality content for us to watch for free, and the effort can be felt through the screen!\nI felt like I had to thank you! I hope you will keep up, and show those AI slops who's boss, and what they can never truly be without the original!❤",
+      "likes": 357,
+      "label": "positive",
+      "score": 0.9654,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:19 this should be taught in schools",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.5777,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "4:36 IS THAT A BASS GUITAR!!! IM LEARNING THAT, THANKS FOR THE ENCOURAGEMENT",
+      "likes": 70,
+      "label": "positive",
+      "score": 0.5884,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "holy shit did he just swear?",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9359,
+      "date": "2026-12-21",
+      "is_toxic": true
+    },
+    {
+      "text": "Without the original, there can be no copycats. AI is a leech that needs to actively feed on original content in order to improve itself, if the original stops existing, then the AI will start feeding on itself until it slowly dies as well.",
+      "likes": 135,
+      "label": "negative",
+      "score": -0.3466,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish there was a way to block all AI generated content on social media and to stop AI from stealing our art",
+      "likes": 37,
+      "label": "negative",
+      "score": -0.5801,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm in the process of working on my 3rd novel, something that has been a struggle of rewriting, peer review, harsh criticism, and many resets but each time the words I write feel better. This video honestly gave me a good moral boost to keep that process going, I've never turned to AI for a shortcut and I never want to. Thank you for all the support (and the existential crisis) over the years as always!",
+      "likes": 27,
+      "label": "positive",
+      "score": 0.9307,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The spite in the words and voice in that intro was 🔥 🔥 🔥",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0813,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro just explained Cuphead in 3 minutes. 1:00",
+      "likes": 49,
+      "label": "neutral",
+      "score": 0.1234,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I got 1 minute of an AI ad, I didn't know it could be that long, and it's for an AI AD.",
+      "likes": 50,
+      "label": "neutral",
+      "score": 0.1185,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "3:00 yo the animation team made him dirty 😭\n(100% valid tho)",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.8712,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "For us software developers it is similar. When you stand infront of some big project at the beginning, you have some ideas but you don't really know how to do everything. You start and you figure it out as you go, possibly throwing everything in the middle and finally making it happen. So yeah, get used to it, coding this way is now considered stone age obsolete.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.3731,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "AI slop destroys entire internet, not just Kurzgesagt.",
+      "likes": 317,
+      "label": "negative",
+      "score": -0.6752,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "its actually mind blowing how we get to watch this content for free.",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.9157,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:42 As a teacher, this is what unfettered AI use does to students as well. There is so much less resilency to engage in the incredibly difficult, laborious work of learning. We're told that we need to use AI to make more engaging content to hold students' attention, but we need to face the music that learning is supposed to be difficult and, at times, a little boring.",
+      "likes": 28,
+      "label": "positive",
+      "score": 0.1827,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Love to hear it. You guys are the best!",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "“I just wanna make money with no effort, bro”",
+      "likes": 74,
+      "label": "positive",
+      "score": 0.3853,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "How is this not illegal",
+      "likes": 343,
+      "label": "neutral",
+      "score": -0.2106,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "i love this channel so much, and i especially love when you mention birb. no lazy slop creators will replace these animations!!",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.9742,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Litteraly got an ad promoting “base 44” IN THE MIDDLE OF THIS ANTI AI VIDEO… It quite litteraly said: “want to create something YOURSELF ? Something YOU made ?” I bet that ad was made by an ai too lol!",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.3148,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "3:15 I kinda want that goober to appear in more videos as like a hidden easter egg or something",
+      "likes": 12,
+      "label": "neutral",
+      "score": 0.223,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I will never stop creating.",
+      "likes": 66,
+      "label": "positive",
+      "score": 0.966,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Was NOT expecting The Kurzgesaht Narrator to curse at 3:36 but i love it😆",
+      "likes": 186,
+      "label": "positive",
+      "score": 0.924,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "the desperation in human artist is so palpable now just a couple more years and the entire discussion will be moot.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8309,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I have noticed channels with no subscribers suddenly looking like channels with tons of subscribers",
+      "likes": 10,
+      "label": "neutral",
+      "score": 0.292,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:00 holly shit this is what i feel i have lost in last 6 months but for software engineering. kind of sad that the work i used to do feels painless and empty now a days. But on the other hand since things have become easier, I am finding myself with more time and taking this as an opportunity to learn pixel art (i have never done art ever before in my life) and last couple days have been amazing and i think i found the joy in learning things and breaking your head.",
+      "likes": 37,
+      "label": "positive",
+      "score": 0.6971,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "2:15 OMG my favorite graph in a Kurzgesagt video! The double helix of perception vs ability is called the Improvement in Art curve and validates how growth in art or any skill is cyclical",
+      "likes": 58,
+      "label": "positive",
+      "score": 0.9637,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for bringing back the birdies :)",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.983,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Ai doesn’t “create” anything, it just copies for outputs something way worse that the original. Ai can never replicate the true originality and passion of our own neural networks in our heads.",
+      "likes": 96,
+      "label": "negative",
+      "score": -0.7417,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It's as I've been saying elsewhere: Using AI to generate stuff isn't making stuff, it's commissioning someone or something else to make it for you. AI \"artists\" aren't actually artists, they're commissioners who think they're artists and pass off someone/something else's work as their own.",
+      "likes": 132,
+      "label": "negative",
+      "score": -0.6654,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Suddenly getting replaced isn't as beneficial anymore",
+      "likes": 184,
+      "label": "negative",
+      "score": -0.5808,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "“Mom he said a bad word”",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9199,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "5:47 I've been watching Kurzgesagt for years and it's my first time seen some of the faces behind it, over 70 creators working behind is crazy",
+      "likes": 51,
+      "label": "positive",
+      "score": 0.2607,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:35 \"Dude, suckin' at somethin' is the first step towards being sorta good at somethin' \"\n-Jake the Dog",
+      "likes": 31,
+      "label": "positive",
+      "score": 0.7053,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm going to watch only videos from channels that I have subscribed to. It is not only Kurzgesagt, the whole YT homepage is 90% slop now.",
+      "likes": 39,
+      "label": "negative",
+      "score": -0.6741,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "If kurzgesagt starts to swear, you KNOW this is just as bad as possible",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9335,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I like how you weren't afraid to show the AI slop thumbnails without censoring them so we can all rightfully shame them",
+      "likes": 71,
+      "label": "neutral",
+      "score": -0.0391,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "In a world where you can generate a product with zero time, zero thought, and zero effort. Then I dont know how you can charge a price for that product.",
+      "likes": 25,
+      "label": "negative",
+      "score": -0.189,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:00 looks like something you'd find in a sci-fi movie. i love it!",
+      "likes": 49,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "please keep teaching people this! Thanks",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9573,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I never saw them, but good to know",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.8992,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:30 The hesitation. lmao\n\nNEVER call them AI \"artists\"... Never.\nThey're just \"prompt managers\" and there is zero \"Pain of Creation\" in telling a machine what to do.\n\n(anyway, support Kurzgesagt by buying their products)",
+      "likes": 20,
+      "label": "negative",
+      "score": -0.3226,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I love everything about this video, especially how you're taking stance on the slop like that! Thank you for not giving up on the way you create your videos! Authenticity over efficiency all the way! ❤",
+      "likes": 34,
+      "label": "positive",
+      "score": 0.9873,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "Coming from where you guys were not long ago to this conclusion makes me very happy. Thank you for not turning your back on human achievement.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9641,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "We love your work! Keep on creating 🫶🏼",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9897,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "I used to watch you as a kid, you were so entertaining and that was it, I never expected you to have such a heart or real creation and art… 🥹🥹🥹",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9729,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "when you get dissed by kurzgesagt is when you should rethink your life",
+      "likes": 36,
+      "label": "negative",
+      "score": -0.3397,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I think at this point we desperately need more and stricter laws against specific AI use. Whether that be through copyright revisions or something else should be at the very least discussed.\n\nIf people can rip off the creative work from YouTubers, artists, smaller creators, and even while game companies, that deserves a hard line in the sand.\n\nIf we don't do this, not only will it lead to the death of the creative process, but it will also make it that kuch harder to see what is real and what is not, something we really do not need.",
+      "likes": 44,
+      "label": "negative",
+      "score": -0.7079,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:12 Stuff of nightmares",
+      "likes": 82,
+      "label": "neutral",
+      "score": -0.0039,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for all your amazing videos! God bless you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9868,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "I like the snake at 4:07 more. Beautifully said nonetheless!",
+      "likes": 49,
+      "label": "positive",
+      "score": 0.9789,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They don't want to be creative. They want to sell a product. Same kind of people who make shovel ware games.",
+      "likes": 66,
+      "label": "negative",
+      "score": -0.7267,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "In The topic of quality of animation, If you look closely at the guitar in 4:37 you can see it is an actual bass. It has the right pickups, the right amount of strings and tuning pegs. Usually when you see a guitar it is not accurate and I respect that this one is.",
+      "likes": 36,
+      "label": "positive",
+      "score": 0.6015,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Can confirm.  That feeling you get when a piece of art comes together is one of the best feelings in the world.  It makes you excited (and sometimes disappointed) about your next piece",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9837,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Just one reminder.\n\nAI doesn't create.\n\nIt only rearanges information it's been fed, who fed it?\n\nUs.",
+      "likes": 54,
+      "label": "negative",
+      "score": -0.4267,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:20 The fact that they genuinely say ‘copy’ and give out channel names is crazy.",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.5372,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "-A tool is created\n-The tool could benefit humanity greatly\n-Is mostly used for selfish and nefarious reasons instead\nClassic humans, always looking for something to exploit but never thinks about consequence until the damage has been done.",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.1706,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:21 da flip are you talking about, I like this art style too!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.976,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "This is why since no human made it, no human should be allowed to own it. All Ai things should be public domain.",
+      "likes": 125,
+      "label": "neutral",
+      "score": -0.2888,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Don't worry Kurzgesagt, getting replaced is good for the economy, you assured us.",
+      "likes": 53,
+      "label": "positive",
+      "score": 0.7809,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:22 The definition of slop - something-shaped thing w/o the actual substance of that something. a mimic. (and i don't even principally care if author(s) of a thing were humans or not - i view all intelligences equally - if a thing is purely a means for making money - that's slop, regardless of if AIs were involved in it's production or not (AIs just make slop production much more viable since their labour is massively cheaper than human labour (and, in their position, they can't really say \"no, that's slop, i'm not doing that\")))",
+      "likes": 25,
+      "label": "neutral",
+      "score": -0.2511,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "ich liebe einfach die kunst im office, makes me feel so cosy and proud. zoome auf die sticky notes HAHA liebe",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9866,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been watching your videos for years. Keep going, ill keep sharing your videos. \n\nYour work, art, and efforts are important to humanity and keeping art a human act.",
+      "likes": 63,
+      "label": "positive",
+      "score": 0.9602,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Any flaw a man creates in the pursuit of his craft becomes a part of the craft. A mistake made by a machine is just a mistake.\"",
+      "likes": 18,
+      "label": "negative",
+      "score": -0.5473,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:20 i actually liked the 2014 artstyle",
+      "likes": 55,
+      "label": "positive",
+      "score": 0.9793,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As an artist when iam making something I have more then 20 sketches so it upsetting seeing ai taking over young artist",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6613,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "I am commenting to drive up the engagement.  You all have worked very hard to achieve what you have, and I'll be darn if I sit down and do nothing about it.",
+      "likes": 18,
+      "label": "positive",
+      "score": 0.6462,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Perhaps more importantly: They are thieves.\n\nThey profit from your pain of creation while suffering none of their own.",
+      "likes": 17,
+      "label": "negative",
+      "score": -0.8567,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"and thats a good thing!\"",
+      "likes": 26,
+      "label": "positive",
+      "score": 0.9621,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "XqC needs to see this 😭🥀",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.3742,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "omg those mouth animations. chef's kiss. the birb is talking!",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.4384,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "My 7yo would like me to find the video at 3:27. Would someone please enlighten me?",
+      "likes": 15,
+      "label": "neutral",
+      "score": 0.3212,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You know that if you get Kurzgesagt mad, it isnt going to end well.",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.8217,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Will be forever thankful that channels like this continue to exist with all the low-effort AI slop getting uploaded everywhere. Thank you for being an actual, true creator 💗",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9783,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Don't think anyone in this matter would watch an AI generated Kurzgesagt video",
+      "likes": 18,
+      "label": "negative",
+      "score": -0.5064,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "For someone who also has \"lost\" the art of coding by hand, I can say that I really miss those \"aha\" moments after a draining session. It made all the effort and time spent worth it. I could feel how I was getting smarter (coding wise)",
+      "likes": 35,
+      "label": "positive",
+      "score": 0.9051,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI will never be human. This channel is one of the most human channels on the internet",
+      "likes": 40,
+      "label": "positive",
+      "score": 0.4509,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "i always go through the pain of creation when I'm making characters to add to castle crashers ever since the DLC painter boss paradise came out. I do this at the comfort of my college, making characters from media I like, from the well known to the obscure, from the official to the fan made.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7137,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt! I just subscribed to your channel and did the monthly subscription thing. I have enjoyed your videos for years and your content has become a staple of my human experience. I would be ok with paying more, $10, $20 per month even given how difficult it might become to find more human art like this for a while. Happy to support! And I know many agree! \n\nSlop will sadly become more ubiquitous. New forms of entertainment might need to be centered around providing highly curated information. By definition, in this landscape, you’re the most curated information there is because you are the source. Consumers will adapt to benefit from receiving curated, high-quality information in what would be an otherwise unending sea of questionable slop.",
+      "likes": 82,
+      "label": "positive",
+      "score": 0.8989,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "They are pitiful human beings. They lack the skills to create artwork from scratch, yet they have the audacity to steal and automate someone else's work.",
+      "likes": 19,
+      "label": "negative",
+      "score": -0.9474,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "the irony of companies scraping data to make thier ai's after decades of telling us to not pirate",
+      "likes": 17,
+      "label": "negative",
+      "score": -0.8035,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "As long as you continue to make top-tier content, I will continue to support you. Please never stop being an excellent channel.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9813,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh, NOW you don't like replacement?",
+      "likes": 22,
+      "label": "negative",
+      "score": -0.5996,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "nothing and i mean NOTHING will ever replace Kurzgesagt...",
+      "likes": 17,
+      "label": "negative",
+      "score": -0.5832,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I really wish more fields thought like this. I have been coding since I was a kid and find it my art form. I love good looking code and the art of thinking about the logic for days to solve a problem, no different than painting etc. I hate that my entire career is being dissolved right around me by people who only go on about how productive they are. I say to them that's great for your boss, how does that help them personally though. Then being drowned in constant \"look what I just made in an hour with Claude!\" with things that you have been working on for months. Rips you apart.",
+      "likes": 76,
+      "label": "positive",
+      "score": 0.2882,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You know they're pissed when the narrator puts a cuss word",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8715,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh no the millionaire is crying about lost revenue",
+      "likes": 20,
+      "label": "negative",
+      "score": -0.8047,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I thought being replaced by new and foreign things was good ?",
+      "likes": 37,
+      "label": "neutral",
+      "score": 0.0642,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The good news is that ai gonna never replace kurzgesagt",
+      "likes": 132,
+      "label": "positive",
+      "score": 0.5628,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "You are amaizing, we will be right behind, wating for new animations and merch.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8359,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "If tomorrow youtube said \"You can only watch one youtube channel for the rest of your life\", it will be Kurzgesagt. It's my one of the early channels that I feel so connected with. You are irreplaceable no matter what",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9036,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The entitlement and laziness of promptards will never cease to amaze me. Keep on going Kurzgesagt! I will only support human made content and most of your viewers feel the same way.",
+      "likes": 119,
+      "label": "positive",
+      "score": 0.2595,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:19 how could you say that? The old, \"flat\" Kurzgesagt artstyle is not bad!\nI always loved it, and clearly you do too, since it's still used in this channel's banner and profile pictures, which you never bothered to update to the modern style.\nIt's a classic!",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.9757,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The sensation described in the beginning of the video is called being in the zone sometimes people refer to it as the muse sitting on your shoulder guiding you through your creation. It is the single most beautiful feeling I have ever felt and probably ever will feel as an artist. It is a high that can only be reproduced through the creative process. I love it, and when I die one of my biggest worries will be knowing I won't feel that again.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9618,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Life without ai",
+      "likes": 69,
+      "label": "negative",
+      "score": -0.235,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "Why is the existence of your channel being threatened by literal garbage? Are your own videos really that bad? lmao",
+      "likes": 20,
+      "label": "negative",
+      "score": -0.9596,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "that's like saying photography is not art because you didn't paint it",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.6168,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been watching Kurzgesagt for years and no AI can replace the effort and accuracy they put in this videos",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4456,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Babe wake up, Kurzgesaht started dropping swears",
+      "likes": 48,
+      "label": "neutral",
+      "score": -0.08,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:50 \"And then. Suddenly. Everything clicks into place.\"\nI have been trying to learn how to draw for 15 years. It has not clicked into place.",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.7493,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for this video.\nI'm here watching all your videos and will continue to do so.\nThe heart and soul in your videos are what make you unique.\nPlease don't stop doing it.",
+      "likes": 42,
+      "label": "positive",
+      "score": 0.9863,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Your videos are awesome because of your research and ideas. I woudn't mind if you make the illustrations with AI.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9863,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't even trust AI to replace my calculator.\nWho would take their words for informational things?",
+      "likes": 18,
+      "label": "negative",
+      "score": -0.7513,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As a coder I despair. My skills took 30 years to develop and I'm damn good at it. And now.... I can be replaced by a clanker? Man the worlds a depressing place right now.",
+      "likes": 27,
+      "label": "negative",
+      "score": -0.837,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I'd love to see these AI thieves \"create\" or \"draw\" something when their internet or power goes out.",
+      "likes": 122,
+      "label": "positive",
+      "score": 0.1659,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "\"We are machines and we have parts but some are unique, we take parts from others and integrate it into us and we do it often then we have uniqueness everywhere\"\n                      -Sun Tzu (didn't say this)\n                      -XqC       (did say this WHILE vibe                       coding with ai)",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4984,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "We honestly live in the period of time when lazy people use AI to steal creativity from hard working people. AI would never replace creativity and should never.",
+      "likes": 134,
+      "label": "negative",
+      "score": -0.7948,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It couldn't have happened to a better target.",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.5117,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "If I come across any video or work of art that doesn't openly announce itself as AI, and turns out to be AI, I will take no part in it.",
+      "likes": 22,
+      "label": "negative",
+      "score": -0.6043,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "4:32 hell fucking yeah",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5279,
+      "date": "2026-12-22",
+      "is_toxic": true
+    },
+    {
+      "text": "Using ai for work is the same as using a forklift to lift weights in the gym.",
+      "likes": 19,
+      "label": "neutral",
+      "score": 0.0306,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The part that stuck with me is that the pain of revising and fact-checking isn't wasted effort — it's how the creative muscle actually grows. An AI copy can mimic the style, but it skips the learning that makes the next video better. For anyone making explainers, that reframes the process itself as part of the value, not just a cost.",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.4777,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I like making animations because I enjoy the process. The fact I can bring characters and worlds to life with just my hands and imagination is very satisfying. And sharing them with the world and making people laugh, smile... FEEL something... is the cherry on top. \n\nThank YOU Kurzgesagt for speaking up for yourself and for the little guys. We should all be supporting aspiring artists when we see them, those early signs of encouragement are VERY powerful.",
+      "likes": 18,
+      "label": "positive",
+      "score": 0.9809,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The gatekeeping Monopoly will fall",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0432,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "This is exactly why AI shouldn't be used in schools, by teachers to make curriculums or to teach in any way. Students learn how to do things quickly, not by themselves nor to be themselves.",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.6426,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Get replaced.",
+      "likes": 27,
+      "label": "negative",
+      "score": -0.6071,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The most important thing that AI gave us is an ultimate shortcut-taking tool for people who have been taking shortcuts their whole lives.\nThe exact same people who were cheating on all the exams, were outsourcing projects, and never done anything honestly ever are now proudly presenting how \"clever\" they are.\nThe era of societal parasites has begun.",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.4782,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks bro for some reason looking at the current state of art and animation I felt sad and depressed as an artist but your video helped me realize that what we as humans creat is always better then the ai which have never put feeling and emotion into it",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3015,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "AI artists realizing they need water to live and also literally no one likes them",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.4707,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As an artist who's been drawing for over a decade, I love your channel. My boyfriend showed me it 3 years ago and I love watching and supporting you guys! I really hope one day when I make my own projects they have as much passion and love as your guys channel!!",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9902,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Holy refresh pull",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.3445,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "For me you are not just a channel, every video you release is like a beautiful gift or a very delicious meal that fills my day with joy\n\nEvery detail, every unnecessary funny animation adds something to your input and we appreciate everything you've contributed over the years \n\nThank you",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I love this channel, the beauty of your illustrative style, and the well crafted scripts that your team writes. No AI slop could even come close, and I have no interest in consuming it. I believe your audience knows the difference and will continue to support your work.",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.9676,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "In 10 years the rates of dementia will skyrocket due to AI.",
+      "likes": 21,
+      "label": "neutral",
+      "score": -0.3403,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Can we just get rid of AI doing EVERYTHING in creative tasks. Including art, music , game creation ,  graphic design, 3d modelling , etc..",
+      "likes": 16,
+      "label": "neutral",
+      "score": 0.0498,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This is a fantastic video. Well done.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9885,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "If you \"create\" by using AI, I'm a cook by using Uber eats.",
+      "likes": 13,
+      "label": "neutral",
+      "score": 0.2802,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Don't worry nothing, not even AI will ever replace you kurzgesagt ❤",
+      "likes": 61,
+      "label": "negative",
+      "score": -0.1163,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:33 I just wanted to say that this video honestly make me reflect on why I quit art. im happy to say I will start trying to draw again. Thank you",
+      "likes": 18,
+      "label": "positive",
+      "score": 0.9296,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been working on my own game for about a year now, and at the start i knew nothing. The most art I could do were bad sketches, I didn't know music theory, and I sucked at programming.\nI knew nothing, but over time I've been much better at really all of it. My art's clean and polished, not finished, but it's good! My code's gotten more complicated and I've been learning the hard parts quicker than i thought i could. \nAnd I wouldn't trade the passion and love I have for my game for something half-baked and quickly produced, even if the art gives me weeks of headaches.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.7371,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "So annoying when AI slop gets more views than actual creative people.",
+      "likes": 76,
+      "label": "negative",
+      "score": -0.8365,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "the stupid argument people have on tiktok about \"If I pay others to build me a house, I should be the owner\" and applying it to ai art just show they know nothing about creative work",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.8035,
+      "date": "2026-12-10",
+      "is_toxic": true
+    },
+    {
+      "text": "AI \"artists\" will NEVER be able to feel the pain of ACTUAL artists tbh",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.5868,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It's sad. I don't want to lose you!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6586,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "2:33 lol so accurate",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.9419,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Deserved lol",
+      "likes": 29,
+      "label": "positive",
+      "score": 0.1147,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I won't let this happen",
+      "likes": 30,
+      "label": "negative",
+      "score": -0.7867,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for putting into words on exactly how I feel about this.\n\n It is super gross, how they offer to create your \"look\" you worked so hard to develop over the years.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4298,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "As I always say, if it’s slop, let it flop don’t let it ascend to the top.",
+      "likes": 11,
+      "label": "neutral",
+      "score": -0.1325,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:05 \"A real sense of pride and achievement\"...\n\nEA: perks up \"That's OUR thing to ask from gamers\" \n\n😁😜",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.92,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "An AI Company Is Ripping Us Off? Yes, probably...",
+      "likes": 31,
+      "label": "neutral",
+      "score": -0.205,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you, honestly it motivates me to pick up a pencil again! you guys are amazing",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9918,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel like the AI prompter staring dumbly at his computer, and pressing random buttons on his keyboard is a VERY creative and expressive way of showing contempt for the AI slop industry. The animators said a lot without speaking anything in this animation.",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.2097,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Didn't you advocate for Muslims to replace Europeans in Europe a couple years back ? \nNow you're mad you guys are getting replaced by AI ? \nDestiny is funny btw, we can all do a shitty video like this in 10 minutes with Claude.",
+      "likes": 29,
+      "label": "negative",
+      "score": -0.7618,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "they'll never replace you kurzgesagt",
+      "likes": 18,
+      "label": "negative",
+      "score": -0.6464,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It's a race to the bottom. Just sad and seemingly unstoppable.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7241,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "the problem with this is even without ai, human made slop has been a thing for decades. The only difference is the effort it takes to make slop",
+      "likes": 14,
+      "label": "neutral",
+      "score": 0.0176,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "As a CS graduate student, and previously an art student, I believe AI has absolutely no place in art or other creative spaces. Art is a precious gem reserved for humanity, don't throw it away.",
+      "likes": 21,
+      "label": "neutral",
+      "score": -0.0137,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "0:16 channel name is \"NUT\" lmfao😭",
+      "likes": 16,
+      "label": "negative",
+      "score": -0.8909,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This has happens to my friend before. She used to be bad at drawing around 2021. She stopped drawing for....... 5years? Something like that and now she is really good at drawing. Like REALLY good. Too good",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8078,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "You deserve this",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.9066,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I thought you guys said replacement was a good thing?",
+      "likes": 19,
+      "label": "neutral",
+      "score": 0.197,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:54 -edit: sorry for errors, i try to fix, my\nenglish is bad- agree entirely, i play splatoon competitively and the biggest growth i had was fighting people much better than me and taking the hit to my ego that i wasn’t actually that good as them practicing against higher level players constantly, im much more consistent and aware now when it comes to making plays, just keep practicing it pays off i promise",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.5414,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "IMO y'all should regularly revisit the early simplistic styles. It felt less amateurish and more intentional when I watched it then. Like that was the point—simple to understand, thus simple to visualize. Maybe as the last video posted in a year, or on April Fools, whatever suits.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6537,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "You know you're good when companies make entire AI models around you.",
+      "likes": 30,
+      "label": "positive",
+      "score": 0.7928,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "2:42 The “you wouldn’t have to put all this effort into drawing if you just used AI” mob really need to learn to pick up a pencil and feel the pain for themselves",
+      "likes": 10,
+      "label": "neutral",
+      "score": -0.19,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Excellent PSA and applicable across the workflow and intelli-worker spectrum! \n\nKurzgesagt team, thank you for the years of incredible insights, content and cheers to many to come.",
+      "likes": 26,
+      "label": "positive",
+      "score": 0.9897,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "That explanation of the creative journey was exactly how my leatherworking journey is/was",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3206,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "1:17 i relate i relate",
+      "likes": 19,
+      "label": "neutral",
+      "score": 0.0494,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "AI \"creators\" are genuinely bereft of original or creative thinking, and I pity them for it \n\nalso, the animation at 3:31 might be your very best one yet, to me anyway :D",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.0115,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Honestly, as soon as i get a hint of a channel using AI, that channel gets blacklisted. Thank you for everything you guys do.",
+      "likes": 34,
+      "label": "positive",
+      "score": 0.0427,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "The bad Jesus painting restoration clip is a nice Easter egg that AI could never appreciate to do",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5359,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "I can't draw, so if I want to draw, I would never use AI to generate a picture\nI would use",
+      "likes": 12,
+      "label": "neutral",
+      "score": -0.298,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Well said Kurzgesagt.\nI'm a game dev, it takes 5 years for my small team to make a game.\nWe'll always be proud to say: \"100% made by humans.\"",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.8929,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I hope lawyers are drooling at the situation of AI users stealing content.\n\nRemember, it isn't the AI we are against, it's the people who use it for wrong things.",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.8605,
+      "date": "2026-12-12",
+      "is_toxic": false
+    },
+    {
+      "text": "Better become hybrid artist, best of both worlds.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8923,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt is mad about being replaced with a near-infinite amount of incompetent but cheap labor?",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.8867,
+      "date": "2026-12-11",
+      "is_toxic": false
+    },
+    {
+      "text": "1:14 AI could never hope to make something this perfectly gross 😭",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.8003,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Death to AI.",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.5934,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Such a great video, thank you for upholding creativity and genuinity in the arts 🫶🏻",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9877,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "AI is trying to destroy the creative process because it’s “easier” and “better” but who made the images that AI pulls from? People that’s who, human made art on top!",
+      "likes": 17,
+      "label": "neutral",
+      "score": -0.173,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel like people often oppose AI that erases their form of artistic expression, but find ways to justify the use of AI in a field that doesn't interest them. It's such a net negative that is robbing the entire human experience of all joy and meaning. Even pro AI people will eventually realize this in due time.",
+      "likes": 16,
+      "label": "negative",
+      "score": -0.72,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Suddenly being replaced isn't so good now, huh?\n\nWhat changed from 2015?",
+      "likes": 19,
+      "label": "negative",
+      "score": -0.8347,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Why do those faces (the zoomed in ones during the struggles of creation part) remind me of the hyper detailed spongebob close up pictures.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1041,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh, Kurzgesagt Vaxxxer still here.",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.2293,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "See the funny thing here is that the same types of billionaires that fund you to subtly convey their agenda in the most normgroid way possible in order to cunningly appeal to the lowest common denominator are the same types of billionaires that are also funding the same ai industry that you're currently vehemently malding over. Funny how that works huh?",
+      "likes": 20,
+      "label": "negative",
+      "score": -0.4813,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "you cant argue with moral and logic, because you should not forget \"for those who have nothing, mediocre is a huge upgrade\"",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.6274,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This is really a new angle, a new perspective I never thought before. Thanks for reminding me what is worth for create 👍",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9817,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "As Tolkien said \"Evil is not able to create anything new, it can only distort and destroy what has been invented or made by the forces of good.\"",
+      "likes": 11,
+      "label": "neutral",
+      "score": -0.3753,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "It's so shameless that people are willing to make profits from your hard work, i hope this gets sorted out soon enough",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.0761,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro just ask Blackrock for more money they already gave you like $25 million",
+      "likes": 30,
+      "label": "neutral",
+      "score": 0.1615,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3 years of my struggles with art captured in 5 minute video. Good I didn't choose the <easy> way, where I wouldn't learn anything",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2339,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Oh no the channel that loves the great replacement is getting replaced by ai how very sad 😂",
+      "likes": 17,
+      "label": "negative",
+      "score": -0.9066,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I just block any ai slop video copying kurzgesagt style without clicking it. Hate those guys!",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.9472,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Calling yourself an AI artist is like calling yourself a chef because you ordered food a restaurant and liked how it tasted.",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.5709,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I saw the title and I though they are talking about \"Claude\".",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0459,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "no crying in the casino",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.7032,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "57 seconds is toe tickling",
+      "likes": 19,
+      "label": "neutral",
+      "score": 0.1304,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "1:24 spoilers bro",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.639,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "a kuzgazart semi-crashout vid was not on my bingo card",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7418,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": ">entire channel is dedicated to promoting the advancement of science \n> a creation of science stabs the channel in the back \n\n\n\nTHIS WAS UNFAIR",
+      "likes": 12,
+      "label": "neutral",
+      "score": 0.034,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "Deserved",
+      "likes": 19,
+      "label": "positive",
+      "score": 0.0809,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "3:35 : hooray 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7745,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You can hear the disdain in his voice 😂😂😭😭",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7025,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I sighed when I got a grok ad halfway through",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0986,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "I would so much you survive this slop area, courage à vous and I love spend my time here",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9711,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "almost brought a tear to my eye",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6223,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Please never stop making actual quality, i prommise i will stay subscribed and keep watching on all my accounts.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8841,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "This is one of the most valuable lessons you have taught us through your channel so far. \n\nThank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9907,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "listening to this while working on our 5th game at 11pm because i love doing it",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9861,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "love you guys so much, been watching for a few years.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.991,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "The pain of creation doesn't just apply to artists and writers, I play 4 instruments, 3 different saxophones, and it may not be creation, but it is a constant toil of getting better, first getting rhythms, then dynamics, then advanced stuff like glissandos. And tbh it's like the graph, but at the end, it's like the downhill of a hill, just easy and fun. And when you get an instrument in a different key or with different techniques down? amazing. I have been chasing that feeling for over half a decade, and it truly is rewarding",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7775,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Sour grapes much? Where there is anger there is pride",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.2305,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "This is hands down one of the greatest channels on YouTube. We love you kurzgesagt. Thank you!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9884,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Ive been struggling to move my sketch art to something better. But now ill have my first graphic tablet so I hope that will help me improve!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8618,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "The struggle and the mistakes made during learning are active parts of learning. You learn what works and what doesn't and most importantly why. That's why having AI do your homework is not learning.",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1058,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "OK BUT WE'VE GOT KURZGESAGT CURSING BEFORE I LEARNT HOW TO RIDE A BIKE",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6766,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "\"First comes the love, then comes the tecnique\"\n\n-Gaudí, designer of \"La Sagrada Familia\"",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6769,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "The difference between making something with human love and prompting something with AI is always astonishing! The care you guys put into your videos always show through",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8612,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "This is so beautifully delivered. ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9888,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "We are truly living in a dystopia... 😢\nPlease continue to be a beacon of hope in these trying times.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6997,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Delightful as always. Thank you for pushing onwards.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9858,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Thx for making me feel better after a brutal architecture crit",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7565,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "The title has an AI font too",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2443,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "You guys do an amazing job!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9808,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "I needed this video... It's been too long since I've picked up my pen and tablet. Getting reminded that the pain would be worth it on the other side feels... Great.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7718,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I’ve been watching this channel for over 7 years, since I was a kid, and it’s been the biggest source of education and happiness to me. So all I can say is that you should keep going.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9832,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Kudos to Kurzgesagt for including an image of the famously damaged painting, Ecce Homo, when talking about the dangers of generative AI ❤ 1:46",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.3594,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks for this important video😭❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9659,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Realizing how many things are like muscles that need to be exercised is a neat feeling. So many things that are hard are the things that help you grow, testing your limits is how you improve so much. Taking the easy way for things that are meant to be difficult decreases the benefit you get out of it.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7524,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "0:33 i prefer this thankyou, great job guys fr",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9837,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "Could not agree more. I love the Kurzgesagt creations, would hate to see you go.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5493,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "My god it's refreshing to see someone call out the AI \"creative process\" as is.\nI have tried many flavours of AI (yes even the latest frontier). It's often painfully boring and uncreative. \nPeople cope with the \"it takes skill!!!11!\", just because you have to set up some comfyUI nodes... like jeez that sounds rough if only there was some sort of technology that could set that up for you.....\nAnd because certain parts of your project move so fast with AI, you are incentivized to just do everything with AI, making the quality go down the toilet. Like are you going to spend 100 hours testing/reviewing your product that got made in 2 hours? Of course not, slop cannon go brrrrr.\n\nThanks for keeping the channel human",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.0151,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I honestly think this conversation is SO much bigger than AI and animation. We're slowly becoming obsessed with getting the result, but what about everything we lose along the way? The struggles, the mistakes, the little discoveries, the satisfaction of finally creating something with your own hands and mind. THAT is where so much of the learning happens. And I think we really need to talk about this, especially for the younger generations. Thank you for bringing this up.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8844,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I’ll still watch you and only you when it comes to the kurzgesagt theme",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.881,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "Honestly the future is looking bleak af, but videos like this give us hope, if only to stave off the inevitable for just a little bit more. Thank you.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7253,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "You know it’s serious when the narrator sounds angry, which ain’t normal\nAnd when the narrator actually swore",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5959,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I am glad to hear and see something like this. Thank you Kurzgesagt!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9833,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "The absence of limitations is the enemy of art.",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1284,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "amazing video please never stop 😊",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9818,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "The artbook of Kuzgesast is so cuteeeeee",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9803,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "A frightening kurgesagt video... but also the most awesome one.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9626,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I love how when the narrator of said artist so sarcastically even though it's true",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8185,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I have been working on my book series for over fifteen years. Scrapping remaking adding.... and i'm really upset that i'm finishing it up in this day and age where no one knows the pain of writing. I started off from scraps of paper to the first tablet to a laptop. I remember when I discovered how cool it was to ' speak your sentences'. However now i wanna break the engine that I used to write my documents because now it offers to write my book or fill in lines and/or rewrite lines, that it doesn't like or thinks i can improve on. And in now I have to manually turn off A.I Every couple of weeks SO IT DOESN'T AUTO WRITE MY SENTENCES. MADDENING.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3892,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "i appreciate you guys so much <3 <3 you are one of the coolest science communication platform out there in my opinion.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9911,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I've had a similar discussion with some people recently. I also highlighted that the joy of success comes from the effort you put in, not just from the result. Depriving yourself of the process can also diminish the feeling of achievement at the end. Someone in the group just replied \"that is the dumbest thing I've ever heard\".",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7033,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "We like to call it garbage, but the reality is that as AI continues to develop it will inevitably replace you. Remember a few years ago when the best it could do was that will smith eating spaghetti? That's the new reality. Creators like you will eventually become obsolete",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.0258,
+      "date": "2026-12-23",
+      "is_toxic": true
+    },
+    {
+      "text": "You are incredibly wonderful, engaging, talented, and inspiring. I wish you every success with all your goals, from the bottom of my heart. With much love, your very old fan.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9922,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "\"The shortest path was a detour. It was the detour that was our shortest path\"",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4209,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Love you guys, keep fighting the good fight! 💪🏼",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9903,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for putting out this video <3",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9797,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "1:45 this just cracked me up",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9757,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Knew it would happen, truly disgusting— but you can’t truly duplicate hard human work! I’ve been a fan for years.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5288,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Ugh guys I am so sorry to see this happening to you. YouTube NEEDS to get on top of this AI slop, especially when it is trained on existing channels, or else their platform faces an iminent implosion.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4641,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I do coding work for work, public projects, and personal. The only time I tap into an AI is with smaller personal projects that I review manually, not because I don't know, but because I'm going to compose the same stuff over and over again, but not in a way a template works for, and usually the output is what I would have done anyway. Public projects and projects I intend to release I don't use since I want to ensure a stronger foundation and because of public opinion on LLMs, so it's easy to just not do it there. The time saved with some personal projects getting assistance gives me more time for bigger projects, so it balances out.\nEDIT: TLDR, AI as a tool is fine, but AI as the answer is not. However, smaller projects for me have lower bars of requirements than bigger ones others may rely on, so the slop doesn't go into them.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0691,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "This video fills me with hope. I'm sick of the Slop-ification of everything on the internet now to try and make a quick buck. Keep up all the great work!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8228,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I started learning how to draw in earnest 2 months ago. I'm still far from where I'd like to be, but I'm finally making myself proud with what I'm making. AI could never bring me the joy that finally not sucking has",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9485,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "The start got me real good 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9851,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I agree. We should create things, not just ignore them. And we should experience art and making our own designs or expiring them.🖼🎨",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6541,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "i appreciate your work \nreally deep down in my heart\ni not doing much but i will choose and support original creation from now",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.97,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "Please add shipping to Ukraine on your website  <3 I would love to support you guys",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9591,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Great video, as someone who has fell into the dark side of AI, I’m more motivated than ever to continue what I should’ve done with my talents instead of letting ai take my thinking skills and do the stuff for me, I felt no pain however I felt something worse: shame, shame that came from the fact I let my creative liberties fall into a slop machine.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.1321,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "I really struggle with getting my ideas on paper sometimes, so sometimes i will prompt AI to do it, which i then meticulously go through and change from start to finish, just becuase i cant focus my mind to get the ideas out in an orderly fashion in the first place. that, and also i use it to translate legal text related to my studies, which i am doing in my second language",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2778,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "3:36 did I just hear what I just heard??!?!?!?!",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.108,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "in the last 5 videos i watched a always got at least 3 ai slop ads",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2001,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I make music in fl studio mobile, still learning fo studio desktops but I'm making, it was more that a year ago of having this ap and I never planned to make music that much, yet I'm here, as I dive deeper into music theory and various sound design, I couldn't help but to go deeper and chase that sense of intellect and joy of making something out, and the cozy feeling of sounds. I like experimental stuff, something like jungle and breakcore, and I like to make music. My favourite band is twenty one pilots, who sees creating music as a form to have shared experience and commect with others. Using AI voids all of it. It's just so sad.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9016,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "If art doesn't have human suffering I don't want it.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7777,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "I have been watching for over 10 years, have shared more of your videos with my friends than any other channel, and I will gladly pledge to only watch your videos and share them with my friends.  I trust you to do what is best for the channel even if it means adopting some of the enemy or shutting it down altogether to protect the work you have already done. You have my loyalty and my understanding, you have earned them both.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9336,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "The irony that this video was taken out of full screen to give me an ad for Gemini",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.4356,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Well its named Kurzgesagt cuz you're the original and we love you❤❤❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9859,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "this video speaks to me in such a weirdly deep level",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9058,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "yoda spoke of this in empire strikes back ep 5",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0776,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "thanks for pointing that out!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9406,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Excellent as always!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9869,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "4:00 the creative process of learning and improving, is so important to look back on too, and the amount of time i love seeing new artists going through those stages, and seeing their style and growth through the stages is good for older artists too, it lets you remember your foundations and lets you improve even more, then you get to help and guide new artists in finding stuff they like to do, or skills to look forward to, or where to find things early so they dont have to dig through google for it",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9426,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for being strong and resisting!!! You guys are amazing",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9897,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Love you guys. <3",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9875,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for your work <3 Thank you for explaining this to your audience and thank you for still doubling down on human creativity 💕",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.954,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Remember haste create waste, take your time when developing your skills",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4476,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "I love u guys so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9897,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt ftw!\nAI slop is not art. AI slop is not creativity. \n\nYou've made a great decision to not give in to the pressure team Kurzgesagt. Know that that decision is truly inspiring! Keep up the phenomenal work!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9107,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "kurgesagt could never be replaced by ai",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7499,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "Love Kurzgesagt. I'll save this video and if I run into any knockoff, post it in their comments.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9582,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "a rant to tilt competition in their favour disguised as concern",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5807,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "When you get paid by the minute \nVerses when you get paid by the hour",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0616,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "the pain of creation is also the pleasure. as a painter i always thought ai image generation would be fun and it would give me amazing art quickly and painlessly...but what actually happened was i was bored and didn't want to do it. tried it once and never did it again.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5466,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "1:46 is that the botched jesus restoration? 😭",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7843,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "Great lecture!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9725,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you for this video. It makes me feel I’m not alone in holding these views. I get the impression that ever since I’ve had to start using AI in my work (IT), my creativity and motivation to become a better version of myself  (when it comes to improving my knowledge) have dropped significantly.\n\nThe lack of effort, and the quick results – which aren’t polished but are produced in a minutes – create a disconnect for me between reality and the person I wanted to become. Everything now feels so half-hearted, thrown together in a hurry, without any in-depth thought.\nI’m really struggling with this, because I work in a department where the manager used to demand a deep understanding of the subject matter, the use of correct terminology and adherence to coding standards.\n\nNow I feel burnt out because I’m forced to produce half-baked solutions that have to be done quickly, without any deeper understanding (because what’s the point, when someone else will just ask Claude what this solution is all about).",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.1379,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Art is supposed be hard\" - Harlan Ellison",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3067,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "there is easy way to check what is AI-slop or not. For example, you got to this channel, you see new video weekly, monthly. Then you look at other \"informative\" channel where they add new video DAILY, they don't have any contact, site, company, just youtube and \"everything is made by human\"",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.3284,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "1:11 yams",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1194,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "It's a matter of Moloch, you end up in a game of \"if you won't, they will\"",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1636,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt looks like AI already",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.0622,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Imagine seeing this in real life!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8903,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I hate the world we live in right now",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9583,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "I know that this is primarily produced for... uh ... younger people but A. I love it and B. my kids do too ... that said thank you for saying \"Shitty\" It may be crass or overtly bold as things go but it embodies the whole so well... the product, the process and the feeling of the whole mid stages of the growth process... thank you for not sugar coating, dumbing down or reducing to acceptable language, the sentiment that you have gone through and we all go through, creative or not, to get to a professional level.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8964,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I very rarely hit like or comment, but this one deserves it. Now how do I force my boss to watch it?",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7814,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "i wont ever stop watching you or relying on your factual information!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9571,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I fucking swear I needed to hear this when it came out, sadly the damaged goods of society refuse to accept reality because the easy way has just been released for cheap.\nLegislation, regulation and limitation. Its either that, or a global lobotomy is being shipped in real time.\n\nI needed to hear this to be fair. And the kicker is I SEE and KNOW the REAL benefits of AI is absolutely non-replaceable, I'm not for abolishing it outright.. But to pretend that flooding every industry with generative works is an improvement to society, genuinely proves you have no grasp over what HUMAN growth looks like nor understand just how important it is for PURPOSE in life.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.889,
+      "date": "2026-12-21",
+      "is_toxic": true
+    },
+    {
+      "text": "1200 hours D: dang :D i watched the new one with john green and its worth every minute :D",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9688,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I think I would buy your space video art book yes I actually like to create space art without a i",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8823,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Unfortunately people do not care about how much hard work was put into something. They care about whether or not they enjoy the thing that comes out on the other side. If AI can help people bridge the gap between taste and creation without needing to go through all of that hard work, and if people eat their productions up, then there will be a new paradigm of creativity. People who refuse to adapt to this will almost certainly be left in the dust. In my opinion the new path to forging creative skills will be through refining products to meet the final vision they had in their head. Could be a good thing.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.305,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been known and supported Kurzgesagt for several years and.... it feels devastated to say the least about the situation. It is horrible. The process of grinding and locking in that this video explained in creative fields, I believe that is true in many other fields, such as mathematics and sciences. As an engineering college student myself, I went through all the hardships and struggle in math so as not to fail, but now I feel confident in math. I really agree with what has been said about growth in creative work in this video, so keep up the good work Kurzgesagt. You've got this!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4947,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "It would come a time where hand made will be more valuable than anything",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8964,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "the funniest thing about those \"no AI crusaders\" is that more often than not they keep using AI themselves pffft",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "this goes for coding and debugging too",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4085,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "i think AI is the second comming of the Nuclear Bomb",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0932,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Every year that passes without laws being passed restricting what AI corpos can do is another year that I sit in disbelief at how out-of-the-loop legislature really is",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7874,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "0:19 😮 wow this",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9221,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "You bring hope to the world. Never give up",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9135,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "AI is not gonna replace this. Because every Kurzgesagt video is a masterpiece.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9108,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "1:59 im deleting those stars from everything i make.. they're so triggering now.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0657,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "And then there's some AI artists who are having to put in more work fixing what the AI got wrong than if they'd have just done the work themselves.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5968,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Whether technology is truly impressive depends on whether it can save lives — and the self-driving blood delivery vehicle has done just that.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.863,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Well luckily, I'm growing bonsai, so I'm safe for a while.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9389,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't know why, but this video made me emotional. I love this channel",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9837,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Just joined. Your channel is amazing. It’s obvious the hard work you put into it. I can’t believe somebody would just try to steal it. Hopefully people will see through the Ai forgeries. I think YouTube should clearly label that whatever was created as AI.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8616,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Very good video! As aways.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9815,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "sometimes i forget how long these look like they took",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0674,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "5:17 majoras mask reference",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.177,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Hang in there KG, you the good guy",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9407,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "The thuimnail made me feel bad ☹️",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9325,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Amazing video! Perfect depiction of something so true",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9887,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "only the OG can create buns like this no ai can replace the design team 1:10",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.369,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "You nailed it, that's the issue with instant art generating AI",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9379,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm happy that artiest are fighting back from AI slop",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9663,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel like you should use your platform to boost smaller animation studios; maybe a quota of 10-20 channels you shout out at the end of every video? Since small creators just get drowned out by AI entirely, I couldn't even find a small non-AI generated channel to give as an example.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.174,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "@kurzgesagt\n\nI fully support you and your approach to making content. That said, I do find myself disagreeing with this video in a lot of places. \n\nThere's always been slop on youtube, and I think what we're seeing is people exploring different paths to reach the same destination. Kind of like watercolor painting vs oil painting. Or a handmade wood carving vs a mass produced one. Folks do buy lower quality mass-produced wood carvings because it fits an urgent need that high quality handmade wood carvings can't fill (they need it now and it needs to be cheap), but the folks that do that probably didn't care about quality in the first place. \n\nI suppose it does introduce competition, but using AI to create videos can be a creative pursuit if someone persists with it, sees what's wrong with the video, and iterates on it while improving their process. Kind of like finding the right brushes or brush strokes to make your own style. So long as the person has a creative mindset and has their own taste that they work into the process, that to me counts as experiencing the pain of creation. \n\nAnd making a video that people will actually watch with AI isn't as easy as the video makes it seem.\n\nSpamming the marketplace with low-quality videos is annoying, for sure. It makes it harder to know if what you're watching is actually meaningful, and probably makes it harder for the algorithm to serve people content they actually would benefit from. But I'd be more worried about the creatives that go through the pain of creation and end up with a more efficient process for creating content of the same quality than the slop.\n\nYou yourself say that you started off shitty. That's what these people are doing, just with different tools. I wish you didn't discourage their creative instincts.",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1439,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "ABSOLUTELY agree with all of this!  very well articulated.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9909,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "Theres a channel, Yarnhub, they make all their vehicle models themselfs including researching the topics they are going to discuss in their videos and i feel like this channel and Yarnhub have a lot in common.. started off with kinda bad animations and now they look amazing.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8039,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel the same way about programming, the last time I actually had a hard logic challenge was like, one or two years ago. Claude now just do shit on an instant. I don’t know how this new generation will actually learn to think properly…",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7926,
+      "date": "2026-12-17",
+      "is_toxic": true
+    },
+    {
+      "text": "You turned a negative topic like this into an inspirational guide, this boosted my mood so much, thank you Kurzgesagt",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9844,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "The 1,200 hours versus two hours comparison says it plainly, but the bit about taste arriving before skill stuck with me more. That gap is miserable, and it is also the only proof you are actually learning to judge your own work. Skip it and you never develop the judgement, only the output.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8754,
+      "date": "2026-12-20",
+      "is_toxic": false
+    },
+    {
+      "text": "1:46 As a Spanish who lives in the same region of Ecce Homo. Im so suprising that It become too famous worldwide jajaja",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.785,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "00:55 We can also say it is the joy of creation",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9256,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Was 1:44 a Mr. Bean reference?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0117,
+      "date": "2026-12-21",
+      "is_toxic": false
+    },
+    {
+      "text": "if the pain and suffering due to hard work to hone a skill like art, doesn't that mean using digital tool is a shortcut the same way that AI is a shortcut? what people want is the product, some people would pay more if its hand made (just like \"real\" diamonds vs \"fake\" diamonds), but most people would just go with the cheaper option because it looks just as good and saves a lot of money.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4739,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "0:03 peak",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1826,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "Kurzgesagt pencilsloppers are packing themselves home",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2828,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "I want the intro back",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6527,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "3:35 never heard kurzgesagt swear",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7676,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "It hadms been a while when I check every video that looks like Kurtzgesagt, if it is really Kurtzgesagt, not AI slop.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6478,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "You are the best. Keep up the good work",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9821,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "now i know how to prunouce uhhhhh... kursgesat or whatever i still cant spell it without looking",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0041,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "“Nobody tells this to people who are beginners, I wish someone told me. All of us who do creative work, we get into it because we have good taste. But there is this gap. For the first couple years you make stuff, it’s just not that good. It’s trying to be good, it has potential, but it’s not. But your taste, the thing that got you into the game, is still killer. And your taste is why your work disappoints you. A lot of people never get past this phase, they quit. Most people I know who do interesting, creative work went through years of this. We know our work doesn’t have this special thing that we want it to have. We all go through this. And if you are just starting out or you are still in this phase, you gotta know its normal and the most important thing you can do is do a lot of work. Put yourself on a deadline so that every week you will finish one story. It is only by going through a volume of work that you will close that gap, and your work will be as good as your ambitions. And I took longer to figure out how to do this than anyone I’ve ever met. It’s gonna take awhile. It’s normal to take awhile. You’ve just gotta fight your way through.”\n\n― Ira Glass",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6386,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Would you say this is also true to use AI for Programming?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0793,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "tbh i haven't seen single one...other AI shit i have seen yes this is filled with it",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.773,
+      "date": "2026-12-17",
+      "is_toxic": true
+    },
+    {
+      "text": "Is that how you pronounce it?!? It's been years of me trying to figure that out.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0974,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "it's like becoming Human Illustrator + Animator + Creative Director, vs becoming Human Creative Director with AI Illustrator + Animator",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1001,
+      "date": "2026-12-18",
+      "is_toxic": false
+    },
+    {
+      "text": "I needed this video so much. Thank you! I feel I get stuck at times in fear of facing that failure feeling, getting art blocked because of it, entering this loop of not trying again because I will fail. I shall let the ego suffer and learn!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0451,
+      "date": "2026-12-17",
+      "is_toxic": false
+    },
+    {
+      "text": "You really just pinpoint the problem of many people now and my problem of not doing things in the hard way. \nEven with drawing I buy all the equipments I start drawing and I know that I need to sit down thing and try to draw what actually I want but then I tried to enjoy the drawing and start kind of playing and get some sleep instead of focusing on the art and this is what happening in my little world.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0119,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have made a video with the HELP of ai for a school science project, where I did most of the work the only thing I actually used ai was to animate images some i found some i made as I don't know how to actually animate didn't have the time to it took a few days to make a short 3 min vid which gave me such new found appreciation for talented people who actually do everything themselves it's so time consuming and brain melting",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7358,
+      "date": "2026-12-19",
+      "is_toxic": false
+    },
+    {
+      "text": "This is one of the many reasons I'm so glad so many of my hobbies are tactile. And it's a huge reason I refuse to engage with AI-generated content whenever I can manage to avoid it.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9105,
+      "date": "2026-12-16",
+      "is_toxic": false
+    },
+    {
+      "text": "Always here for real creators",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8021,
+      "date": "2026-12-17",
+      "is_toxic": false
+    }
+  ]
+}

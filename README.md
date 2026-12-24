@@ -69,6 +69,15 @@ Trained from pure `xlm-roberta-base` on **49,999 balanced EN + TR comments** (25
 | EN YouTube Domain-Transfer Test | 90 | **0.9778** | **0.9779** |
 | TR YouTube Domain-Transfer Test | 60 | **0.8167** | **0.8087** |
 
+### 5. Stage 2: Real 2025 YouTube Domain Adaptation (`VideoID`-Grouped Zero-Leakage Split)
+After live error analysis revealed temporal/domain shift on YouTube slang (e.g., *"This channel is so damn underrated"* misclassified as `-0.99`), we performed Stage 2 Domain-Adaptive Fine-Tuning (`training/adapt_youtube_domain.py`) on **18,000 real 2025 YouTube comments** (`AmaanP314/youtube-comment-sentiment`, strictly grouped by `VideoID` so test videos are 100% unseen) + **6,000 Turkish replay samples** (to prevent catastrophic forgetting):
+
+| Stage | Real 2025 YouTube Test (N=3,000 Unseen Videos) | TR Winvoker Test (N=5,000 Retention) | `"This channel is so damn underrated"` |
+| :--- | :---: | :---: | :---: |
+| Stage 1 (TweetEval + Winvoker) | 0.6347 Macro-F1 (64.1% Acc) | 0.9014 Macro-F1 | Negative (`-0.99`) ❌ |
+| **Stage 2 (+Real 2025 YouTube Adaptation)** | **0.7007 Macro-F1 (+6.60 pts · 70.3% Acc)** | **0.9043 Macro-F1 (+0.29 pts)** | **Positive (`+0.91`) ✅** |
+
+![Domain Adaptation Before vs After](eval/domain_adaptation_comparison.png)
 ![Model Comparison](eval/model_comparison_chart.png)
 ![Multilingual Learning Curves](eval/multilingual_learning_curves.png)
 ![Confusion Matrices](eval/confusion_matrices.png)

@@ -1,0 +1,1455 @@
+{
+  "video": {
+    "id": "QwZT7T-TXT0",
+    "url": "https://www.youtube.com/watch?v=QwZT7T-TXT0",
+    "title": "So Sorry.",
+    "channel": "Logan Paul",
+    "thumbnail": "https://i.ytimg.com/vi/QwZT7T-TXT0/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "stats": {
+    "total_fetched": 150,
+    "valid_comments": 148,
+    "spam_filtered": 2,
+    "toxic_count": 1
+  },
+  "evaluation": {
+    "overall_score": 58.3,
+    "sentiment_score": 51.4,
+    "community_health_score": 97.3,
+    "polarization_index": 0.541,
+    "confidence_level": "High",
+    "verdict": "Mixed / Neutral",
+    "distribution": {
+      "positive": 28.4,
+      "neutral": 44.6,
+      "negative": 27.0
+    },
+    "summary_bullets": [
+      "Evaluated across 148 valid viewer comments with an overall score of **58.3/100 (Mixed / Neutral)** — 28.4% positive, 44.6% neutral, and 27.0% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.54).",
+      "Highest viewer satisfaction observed in **Usefulness & Value** (82.2/100 across 2 mentions).",
+      "Primary area for improvement: **Audio & Visuals** (33.0/100 across 2 mentions).",
+      "Community Health rated **97.3/100** (2 spam filtered, 1 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 3,
+      "score": 35.9,
+      "avg_sentiment": -0.282,
+      "positive_ratio": 0.0,
+      "negative_ratio": 33.3
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 3,
+      "score": 39.9,
+      "avg_sentiment": -0.202,
+      "positive_ratio": 0.0,
+      "negative_ratio": 66.7
+    },
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 2,
+      "score": 44.7,
+      "avg_sentiment": -0.107,
+      "positive_ratio": 50.0,
+      "negative_ratio": 50.0
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 2,
+      "score": 33.0,
+      "avg_sentiment": -0.339,
+      "positive_ratio": 0.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 2,
+      "score": 82.2,
+      "avg_sentiment": 0.645,
+      "positive_ratio": 50.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "apology",
+      "count": 15,
+      "avg_sentiment": 0.243,
+      "tfidf_weight": 0.0546
+    },
+    {
+      "term": "logan",
+      "count": 14,
+      "avg_sentiment": -0.064,
+      "tfidf_weight": 0.042
+    },
+    {
+      "term": "his",
+      "count": 10,
+      "avg_sentiment": -0.292,
+      "tfidf_weight": 0.0351
+    },
+    {
+      "term": "kid",
+      "count": 9,
+      "avg_sentiment": -0.132,
+      "tfidf_weight": 0.0284
+    },
+    {
+      "term": "paul",
+      "count": 8,
+      "avg_sentiment": -0.017,
+      "tfidf_weight": 0.0283
+    },
+    {
+      "term": "sorry",
+      "count": 7,
+      "avg_sentiment": 0.099,
+      "tfidf_weight": 0.0291
+    },
+    {
+      "term": "accidentally",
+      "count": 7,
+      "avg_sentiment": -0.313,
+      "tfidf_weight": 0.0283
+    },
+    {
+      "term": "gets",
+      "count": 7,
+      "avg_sentiment": -0.052,
+      "tfidf_weight": 0.0219
+    },
+    {
+      "term": "logan paul",
+      "count": 5,
+      "avg_sentiment": -0.031,
+      "tfidf_weight": 0.0186
+    },
+    {
+      "term": "mom",
+      "count": 5,
+      "avg_sentiment": -0.097,
+      "tfidf_weight": 0.0182
+    },
+    {
+      "term": "say",
+      "count": 4,
+      "avg_sentiment": 0.352,
+      "tfidf_weight": 0.0207
+    },
+    {
+      "term": "better",
+      "count": 4,
+      "avg_sentiment": 0.64,
+      "tfidf_weight": 0.0178
+    }
+  ],
+  "timestamps": [],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "I like to revisit this gem every year",
+        "likes": 15,
+        "score": 0.9808,
+        "label": "positive",
+        "date": "2026-02-24"
+      },
+      {
+        "text": "Can’t wait for So Sorry. (deluxe edition)",
+        "likes": 3500,
+        "score": 0.9788,
+        "label": "positive",
+        "date": "2022-12-24"
+      },
+      {
+        "text": "1.5 million comments, if u see this u are a luckee boi",
+        "likes": 4700,
+        "score": 0.9636,
+        "label": "positive",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "the first sentence is genuinely so iconic",
+        "likes": 17,
+        "score": 0.9629,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "Wish me luck guys. I'm going deep into the comments section...",
+        "likes": 1700,
+        "score": 0.9628,
+        "label": "positive",
+        "date": "2018-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "filming a dead body is bad, leaving the comments on was even worse.",
+        "likes": 2800,
+        "score": -0.9742,
+        "label": "negative",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "somebody ropemaxxed here, brutal",
+        "likes": 11,
+        "score": -0.9702,
+        "label": "negative",
+        "date": "2026-02-24"
+      },
+      {
+        "text": "My dude looks like he poured lemon juice in his eyes.",
+        "likes": 1200,
+        "score": -0.8924,
+        "label": "negative",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "Went against community guidelines, gets #1 on top trending. This is what's wrong with YouTube.",
+        "likes": 24000,
+        "score": -0.8416,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "2018 - Logan: I'm the most hated YouTuber\n2019- James: Hold my Dild0",
+        "likes": 2500,
+        "score": -0.8383,
+        "label": "negative",
+        "date": "2019-12-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "Canadians when they accidentally bump someone on the shoulder:",
+        "likes": 98000,
+        "score": -0.3325,
+        "label": "neutral",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "If this was age restricted it would have no likes",
+        "likes": 73000,
+        "score": -0.7936,
+        "label": "negative",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "I think we all know this video just randomly popped up in our minds",
+        "likes": 64000,
+        "score": 0.1364,
+        "label": "neutral",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "Imagine if he went “This video wouldn’t be possible without Raid Shadow Legends”",
+        "likes": 57000,
+        "score": 0.1153,
+        "label": "neutral",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "Travis Scott’s apology makes this look like a masterpiece",
+        "likes": 52000,
+        "score": 0.8737,
+        "label": "positive",
+        "date": "2021-12-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "Went against community guidelines, gets #1 on top trending. This is what's wrong with YouTube.",
+      "likes": 24000,
+      "label": "negative",
+      "score": -0.8416,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Before I start the apology: this video was sponsored by raid shadow legends",
+      "likes": 31000,
+      "label": "neutral",
+      "score": -0.1138,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "See you in 7 years, when this pops up in recommended.",
+      "likes": 3700,
+      "label": "neutral",
+      "score": 0.4265,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "He missed the chance to wear the alien hat while apologizing",
+      "likes": 6200,
+      "label": "neutral",
+      "score": -0.1621,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "'What I did was unacceptable, but it could have been resolved if I had NordVPN'",
+      "likes": 14000,
+      "label": "negative",
+      "score": -0.4725,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I think we all know this video just randomly popped up in our minds",
+      "likes": 64000,
+      "label": "neutral",
+      "score": 0.1364,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Travis Scott’s apology makes this look like a masterpiece",
+      "likes": 52000,
+      "label": "positive",
+      "score": 0.8737,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This aged like lunchly",
+      "likes": 2000,
+      "label": "neutral",
+      "score": 0.0095,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Canadians when they accidentally bump someone on the shoulder:",
+      "likes": 98000,
+      "label": "neutral",
+      "score": -0.3325,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I promise never to film corpses without their permission again.\"",
+      "likes": 11000,
+      "label": "neutral",
+      "score": 0.1425,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Imagine if he went “This video wouldn’t be possible without Raid Shadow Legends”",
+      "likes": 57000,
+      "label": "neutral",
+      "score": 0.1153,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who just suddenly remembered this existed and wanted to go back",
+      "likes": 521,
+      "label": "positive",
+      "score": 0.7144,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It takes a brave man to apologize, but it takes an even braver man to hit “Allow Comments” on an apology video",
+      "likes": 8300,
+      "label": "neutral",
+      "score": 0.3029,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If this was age restricted it would have no likes",
+      "likes": 73000,
+      "label": "negative",
+      "score": -0.7936,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How teachers think bullies will be after watching an anti-bullying video:",
+      "likes": 37000,
+      "label": "neutral",
+      "score": -0.298,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I think there's someone ropemaxxing over there\".",
+      "likes": 462,
+      "label": "neutral",
+      "score": -0.1862,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I like how the only caption language that this video doesn’t have is Japanese.",
+      "likes": 8300,
+      "label": "positive",
+      "score": 0.2568,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“I want to apologize to the victim,” \n\n\n\nA bit late there bud…",
+      "likes": 4100,
+      "label": "negative",
+      "score": -0.4621,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The well behaved kid when they accidentally say “crap”:",
+      "likes": 14000,
+      "label": "neutral",
+      "score": 0.0255,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This would’ve worked if he had a ukelele",
+      "likes": 912,
+      "label": "neutral",
+      "score": 0.3419,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you slam the door after an argument with your mom:",
+      "likes": 5900,
+      "label": "neutral",
+      "score": -0.3129,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I swear YouTuber apologies are the most hilarious things on the internet",
+      "likes": 10000,
+      "label": "positive",
+      "score": 0.9569,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "who randomly searched this up again in 2019?",
+      "likes": 7700,
+      "label": "neutral",
+      "score": 0.0499,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this man is selling ready meals to kids now.",
+      "likes": 401,
+      "label": "negative",
+      "score": -0.6388,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you accidentally pick the rude dialogue option and make the npc sad:",
+      "likes": 4100,
+      "label": "negative",
+      "score": -0.8035,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If this were Jake Paul:\n“I’m so sorry for my actions and hope to be forgiven...\n\n\n\nBut did you know the new team 10 merch is out link in the description!”",
+      "likes": 2200,
+      "label": "negative",
+      "score": -0.3131,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the Asian kid gets caught listening to Cardi B instead of Cardi A+",
+      "likes": 8000,
+      "label": "neutral",
+      "score": -0.2505,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I think someone is ropemaxxing in there..\"",
+      "likes": 322,
+      "label": "negative",
+      "score": -0.5794,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "In case YouTube actually disables the dislike count this video has 2.5M dislikes as of today November 11, 2021",
+      "likes": 7000,
+      "label": "negative",
+      "score": -0.5632,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan Paul is the type of person to climb a glass wall to see what's on the other side",
+      "likes": 3600,
+      "label": "neutral",
+      "score": -0.1335,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've made a severe and continuous lapse of my judgement, and I don't expect to be forgiven. I'm simply here to apologise. But first a HUGE thanks to our sponsor RAID: SHADOW LEGENDS--",
+      "likes": 11000,
+      "label": "negative",
+      "score": -0.0076,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "put on the uniform, logan",
+      "likes": 333,
+      "label": "negative",
+      "score": -0.6037,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This doesn’t have Japanese subtitles.",
+      "likes": 5500,
+      "label": "negative",
+      "score": -0.5924,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "when you tell an innapropriate joke but the teacher is right behind you",
+      "likes": 3800,
+      "label": "neutral",
+      "score": -0.3131,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It has offically been the 1st Anniversary of Logan Paul triggering YouTube to demonetize all channels below 1,000 subscribers.",
+      "likes": 2300,
+      "label": "negative",
+      "score": -0.4709,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bros haircut is 75 robux🥀🥀",
+      "likes": 456,
+      "label": "positive",
+      "score": 0.7025,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Come on dude, where’s your Ukulele?",
+      "likes": 6000,
+      "label": "neutral",
+      "score": 0.1281,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you explain why you shouldn’t be kicked from the ps4 party.",
+      "likes": 5100,
+      "label": "negative",
+      "score": -0.4443,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro had ChatGPT early access",
+      "likes": 10000,
+      "label": "neutral",
+      "score": 0.212,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When A Canadian Kills a Fly",
+      "likes": 14000,
+      "label": "negative",
+      "score": -0.5015,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Before i start the apology, dont forget to buy \"Im Sorry\" merch.",
+      "likes": 815,
+      "label": "neutral",
+      "score": 0.1425,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's been 4 years and this video is still an international treasure.",
+      "likes": 15000,
+      "label": "positive",
+      "score": 0.96,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bro got that Roblox haircut 😭🥀",
+      "likes": 59,
+      "label": "neutral",
+      "score": -0.205,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Its a tradition to come back to this video once in a while",
+      "likes": 16000,
+      "label": "neutral",
+      "score": 0.4511,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bruh imagine if he plugged the merch at the end.",
+      "likes": 4200,
+      "label": "neutral",
+      "score": -0.0182,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If one more person comments “wHo’S hErE dUrInG qUaRanTiNe” I’m gonna lose it",
+      "likes": 6000,
+      "label": "negative",
+      "score": -0.8142,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The dedication to caption this in so many languages 😭🙏",
+      "likes": 72,
+      "label": "positive",
+      "score": 0.7221,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "From the bottom of my heart, I am sorry.\n\nCategory: Entertainment",
+      "likes": 3600,
+      "label": "negative",
+      "score": -0.5003,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“And I’d like to thank NordVPN for sponsoring.”",
+      "likes": 4800,
+      "label": "positive",
+      "score": 0.8969,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan: I'm sorry \n58 million people: and it was the funniest shit I've ever seen",
+      "likes": 2000,
+      "label": "positive",
+      "score": 0.8123,
+      "date": "2020-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "“A special thanks to RAID SHADOW LEGENDS for sponsoring this video.”",
+      "likes": 62,
+      "label": "positive",
+      "score": 0.9015,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This speech touched me in a way my uncle couldn’t",
+      "likes": 9800,
+      "label": "positive",
+      "score": 0.9625,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When an Asian kid gets a 99% on a test.\n\n\nEdit: So I just started a war.",
+      "likes": 2400,
+      "label": "negative",
+      "score": -0.7001,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Am I the only one coming here after James Charles apology video?",
+      "likes": 2600,
+      "label": "neutral",
+      "score": -0.031,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the waiter says to you \"Enjoy your meal\" and you say \"You too\"",
+      "likes": 74,
+      "label": "positive",
+      "score": 0.9374,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "he rlly missed his opportunity to title the video \"my a-PAUL-ogy\"",
+      "likes": 2500,
+      "label": "negative",
+      "score": -0.5765,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you accidentally call the teacher, “mom”",
+      "likes": 5000,
+      "label": "neutral",
+      "score": -0.0898,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“I promise to be better. I will be better.” To be fair, he didn’t break that promise.",
+      "likes": 4800,
+      "label": "positive",
+      "score": 0.5134,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bros apologising for KSI’s new song",
+      "likes": 110,
+      "label": "neutral",
+      "score": -0.1026,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "See you in ten years when this gets recommended again",
+      "likes": 2300,
+      "label": "positive",
+      "score": 0.8635,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Congrats, Paul, your apology video is no longer the worst.",
+      "likes": 12000,
+      "label": "positive",
+      "score": 0.9077,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "They can’t get rid of me.",
+      "likes": 4000,
+      "label": "negative",
+      "score": -0.7326,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Rodrick Heffley when his mom found his playboy magazine:",
+      "likes": 25,
+      "label": "neutral",
+      "score": 0.2225,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you accidentally step on your dog’s tail:",
+      "likes": 9900,
+      "label": "neutral",
+      "score": -0.1673,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Everyone is just reading the comments not listening to the apology 😂",
+      "likes": 5100,
+      "label": "negative",
+      "score": -0.5646,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you accidentally hit your Minecraft dog.",
+      "likes": 10000,
+      "label": "neutral",
+      "score": -0.2912,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Me after I make a joke and nobody laughs:",
+      "likes": 232,
+      "label": "neutral",
+      "score": -0.2836,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2018: Fake Apology!\n2019: who’s here in 2019\n2020: memes \n2021: wow it’s already been 3 years",
+      "likes": 2400,
+      "label": "positive",
+      "score": 0.764,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan - I'm the most hated youtuber \n\nA year later\n\nJames - Hold my palette sister",
+      "likes": 12000,
+      "label": "negative",
+      "score": -0.7888,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The good kid when someone tells them to say “mad” backwards.",
+      "likes": 1300,
+      "label": "positive",
+      "score": 0.4178,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "insane that people come here so often",
+      "likes": 27,
+      "label": "negative",
+      "score": -0.7203,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the bully hears the quiet kid ruffling through his gym bag:",
+      "likes": 2600,
+      "label": "neutral",
+      "score": -0.2706,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan Paul: Apologizing\nMe: Trying to win the staring contest between him",
+      "likes": 2000,
+      "label": "neutral",
+      "score": 0.3185,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan: \n\"I will apologize for what I've done but first let's take a look at our sponsor Raid Shadow Legends\"",
+      "likes": 604,
+      "label": "neutral",
+      "score": 0.1017,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "it's alright bro don't streSS",
+      "likes": 206,
+      "label": "positive",
+      "score": 0.3621,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When I accidently step on my dog's paw:",
+      "likes": 5400,
+      "label": "neutral",
+      "score": -0.13,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you say “frick” in a minecraft server:",
+      "likes": 5000,
+      "label": "neutral",
+      "score": 0.0275,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I can drink while I'm pregnant.\"\nTheir child:",
+      "likes": 2300,
+      "label": "neutral",
+      "score": 0.401,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "mfs in cupertino after accidentally touching someones shoulder",
+      "likes": 22,
+      "label": "negative",
+      "score": -0.5325,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I cant stop looking at how his right eye is bigger than his left eye",
+      "likes": 4600,
+      "label": "negative",
+      "score": -0.1761,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who else is here for the comments?",
+      "likes": 20000,
+      "label": "neutral",
+      "score": 0.0345,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who’s here in 2020 just because this popped up in ur head",
+      "likes": 3700,
+      "label": "neutral",
+      "score": 0.1708,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"PS make sure you drink prime\"",
+      "likes": 49,
+      "label": "positive",
+      "score": 0.5755,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Me as a kid after my mom catches me watching TV past bedtime",
+      "likes": 8600,
+      "label": "neutral",
+      "score": 0.2276,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "An apology video\n\nThe category: Entertainment",
+      "likes": 3100,
+      "label": "neutral",
+      "score": 0.0843,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How your parents expect you to apologize to your sibling after fighting",
+      "likes": 9400,
+      "label": "neutral",
+      "score": -0.2629,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I like to revisit this gem every year",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9808,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Tell me why comment sections are just calendars",
+      "likes": 2600,
+      "label": "neutral",
+      "score": -0.2665,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How karens think would happen if they asked for the manager:",
+      "likes": 1900,
+      "label": "neutral",
+      "score": 0.017,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When someone sees you jump out a vent in Among Us",
+      "likes": 4800,
+      "label": "neutral",
+      "score": 0.1438,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Gather your ingredients. Pound cake is one of the simplest cakes to bake. Here's what you'll need:\n1 cup unsalted butter, softened\n1 cup sugar\nPinch of salt\n2 teaspoons vanilla extract\n5 eggs\n2 cups cake flour\n\nPreheat the oven to 325 °F (163 °C).\nGrease a cake pan. Pound cakes are best baked in deep pans, such as loaf pans or bundt pans.\nCream the butter and sugar. Place the butter and sugar in a mixing bowl and beat them together until the mixture is light, fluffy and creamy.\n\nAdd the eggs and vanilla. Keep beating the mixture until the eggs are completely incorporated.\n\nStir in the cake flour. Keep the hand mixer on low or use a wooden spoon to stir the flour in a bit at a time until it's just incorporated. Be careful not to overmix it.\n\nPour the batter into the pan. Use a spatula to scrape down the sides of the bowl.\n\nBake the cake for an hour and 15 minutes. The cake is finished when a toothpick inserted in the center comes out clean.\n\n\n\nThx for all the likes lol",
+      "likes": 854,
+      "label": "positive",
+      "score": 0.8194,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "James charles studying this video before his apology",
+      "likes": 782,
+      "label": "neutral",
+      "score": 0.0731,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "At least he didn’t pull out the ukulele.",
+      "likes": 2300,
+      "label": "neutral",
+      "score": -0.2246,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "After the press conference \nAnbody?💯💯💯💯💯💯",
+      "likes": 1600,
+      "label": "positive",
+      "score": 0.6738,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is more of a meme than an apology",
+      "likes": 3100,
+      "label": "negative",
+      "score": -0.7939,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Still waiting for the Behind The Scenes or Bloopers.",
+      "likes": 1300,
+      "label": "neutral",
+      "score": 0.2205,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When a Canadian gets pulled over",
+      "likes": 16,
+      "label": "neutral",
+      "score": -0.353,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is a better apology video than James Charles",
+      "likes": 1100,
+      "label": "positive",
+      "score": 0.5702,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "If he doesn’t make a sequel today we riot",
+      "likes": 6900,
+      "label": "negative",
+      "score": -0.7617,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Can’t wait for So Sorry. (deluxe edition)",
+      "likes": 3500,
+      "label": "positive",
+      "score": 0.9788,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I like my cheese drippy bruh",
+      "likes": 28,
+      "label": "positive",
+      "score": 0.9265,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i memorised this and recited it to my principal during my disciplinary hearing. she forgave me, and only suspended me for a day. thank you logan ❤",
+      "likes": 3300,
+      "label": "positive",
+      "score": 0.7979,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "his mum just told him:\n\nnow go apologize.",
+      "likes": 926,
+      "label": "negative",
+      "score": -0.1863,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Logan: Gets 2.4 Million Dislikes\n\n2018 Rewind: “Oh? You’re approaching me?”",
+      "likes": 882,
+      "label": "neutral",
+      "score": 0.4351,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "LMAO theres literally every language subtitles EXCEPT for japanese",
+      "likes": 1700,
+      "label": "positive",
+      "score": 0.5813,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the kid you bullied comes to school with his hood up and an extra large backpack:",
+      "likes": 1500,
+      "label": "negative",
+      "score": -0.7106,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "filming a dead body is bad, leaving the comments on was even worse.",
+      "likes": 2800,
+      "label": "negative",
+      "score": -0.9742,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I don't expect to be forgiven\"\n\nYour expectations were met",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.4188,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you slam the door by accident after arguing with your mom:",
+      "likes": 2500,
+      "label": "negative",
+      "score": -0.534,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wonder if Youtube has the balls to include this with the 2018 Rewind",
+      "likes": 1200,
+      "label": "neutral",
+      "score": 0.1626,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm here after watching James Charles' \"apology\"",
+      "likes": 723,
+      "label": "neutral",
+      "score": 0.1887,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this video would not be possible without raid shadow legends",
+      "likes": 54,
+      "label": "neutral",
+      "score": 0.1559,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I just watched this in June of 2019 to see the comment section.",
+      "likes": 1800,
+      "label": "neutral",
+      "score": 0.1481,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the smart kid gets a 99 and goes to their parents:",
+      "likes": 4400,
+      "label": "positive",
+      "score": 0.4817,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "No dislikes 👏 Must have been a genuine apology",
+      "likes": 6600,
+      "label": "positive",
+      "score": 0.8875,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the first sentence is genuinely so iconic",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.9629,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2018 - Logan: I'm the most hated YouTuber\n2019- James: Hold my Dild0",
+      "likes": 2500,
+      "label": "negative",
+      "score": -0.8383,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is better than colleen’s",
+      "likes": 11000,
+      "label": "positive",
+      "score": 0.9626,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who here after the press conference",
+      "likes": 2000,
+      "label": "neutral",
+      "score": 0.0356,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Uh anyone here rn !?? 2025",
+      "likes": 14,
+      "label": "neutral",
+      "score": 0.0648,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "No matter what you do Logan, we will never forget the 2.6M people who disliked this.",
+      "likes": 1200,
+      "label": "negative",
+      "score": -0.4183,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who’s here after the second press conference",
+      "likes": 74,
+      "label": "neutral",
+      "score": 0.0425,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Idk how I got these likes",
+      "likes": 3000,
+      "label": "neutral",
+      "score": 0.3784,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "anyone here from jacksfilms",
+      "likes": 13,
+      "label": "neutral",
+      "score": 0.1822,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"I promise to be better\"\nLiterally next week tasers a rat",
+      "likes": 1300,
+      "label": "positive",
+      "score": 0.5155,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“I wouldn’t have had this video without the hearing quality of RAYCON”",
+      "likes": 632,
+      "label": "positive",
+      "score": 0.6278,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My dude looks like he poured lemon juice in his eyes.",
+      "likes": 1200,
+      "label": "negative",
+      "score": -0.8924,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who is here 2025??? 👇",
+      "likes": 7,
+      "label": "neutral",
+      "score": 0.0368,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Like him or not, you gotta respect him for having the balls to keep this up with comments on",
+      "likes": 2800,
+      "label": "positive",
+      "score": 0.7442,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "YouTube Rewind missed this one huh??? 🤔🤔",
+      "likes": 809,
+      "label": "negative",
+      "score": -0.6693,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1.5 million comments, if u see this u are a luckee boi",
+      "likes": 4700,
+      "label": "positive",
+      "score": 0.9636,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6 years later, the man has not changed in the slightest.",
+      "likes": 47,
+      "label": "neutral",
+      "score": -0.1435,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’m 99% positive that the people who wrote the welsh subtitles just slammed their keyboard randomly.",
+      "likes": 429,
+      "label": "negative",
+      "score": -0.422,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "logan paul owes me a single wide trailer.",
+      "likes": 4500,
+      "label": "positive",
+      "score": 0.1386,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“So Sorry 2.0” about to be a bop",
+      "likes": 961,
+      "label": "neutral",
+      "score": -0.1874,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I feel so close to you right now",
+      "likes": 23,
+      "label": "positive",
+      "score": 0.9618,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "We’re so sorry Logan we never knew it could’ve been worse",
+      "likes": 4200,
+      "label": "negative",
+      "score": -0.2412,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Did I Just Watch A Full Logan Paul Video?\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nI Have Made A Severe...",
+      "likes": 2500,
+      "label": "neutral",
+      "score": -0.0052,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "His eyes literally said \"o_O\"",
+      "likes": 1400,
+      "label": "positive",
+      "score": 0.0101,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who's here in April 2026!?",
+      "likes": 10,
+      "label": "neutral",
+      "score": 0.2442,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wish me luck guys. I'm going deep into the comments section...",
+      "likes": 1700,
+      "label": "positive",
+      "score": 0.9628,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This apology video was Brought to you by\nR A I D:\nS H A D O W\nL E G E N  D S",
+      "likes": 511,
+      "label": "neutral",
+      "score": 0.3569,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“WAIT! You forgot the water on your eyes. Lets do another take.”",
+      "likes": 1100,
+      "label": "negative",
+      "score": -0.594,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"drink prime\"",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.261,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "when u argue with the quiet kid and he starts digging to his backpack",
+      "likes": 934,
+      "label": "neutral",
+      "score": -0.4083,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "people still check the comments here after almost 3 years. that’s dedication",
+      "likes": 482,
+      "label": "positive",
+      "score": 0.8802,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I can’t believe people are still here after three years...",
+      "likes": 1400,
+      "label": "negative",
+      "score": -0.0391,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "somebody ropemaxxed here, brutal",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.9702,
+      "date": "2026-02-24",
+      "is_toxic": false
+    }
+  ]
+}
