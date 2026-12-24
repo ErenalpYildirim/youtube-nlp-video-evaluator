@@ -1,45 +1,127 @@
 # YouTube NLP Video Evaluator
 
-**Doğal Dil İşleme (NLP) Tabanlı YouTube Yorum Analizi ve Video Değerlendirme Sistemi**
+**Natural Language Processing-Based YouTube Comment Analysis and Multi-Dimensional Video Evaluation System**
 
-Bu proje, YouTube videolarındaki izleyici yorumlarını Doğal Dil İşleme teknikleriyle analiz ederek videoları çok boyutlu bir **Değerlendirme Karnesi (0–100)** ile puanlayan etkileşimli bir sistemdir.
+An end-to-end NLP research and application project that collects YouTube viewer comments, applies domain-specific preprocessing and spam/toxicity filtering, trains and benchmarks multiple sentiment architectures (**Classical ML, Custom PyTorch BiLSTM+Attention, and Fine-Tuned DistilRoBERTa**), optimizes deployment via **INT8 Dynamic Quantization**, and aggregates comment-level signals into a transparent **0–100 Video Evaluation Scorecard**.
 
-## Temel Özellikler
-- **YouTube Yorum ve Meta Veri Toplama:** Video URL'sinden başlık, kanal, kapak görseli ve yorumların otomatik çekilmesi + yerel önbellekleme.
-- **Akıllı Ön İşleme:** HTML/URL temizliği, emoji işleme, zaman damgası (`mm:ss`) çıkarımı ve kural tabanlı spam filtresi.
-- **Transformer Tabanlı Duygu Analizi:** `cardiffnlp/twitter-xlm-roberta-base-sentiment` (çok dilli, 3 sınıf: Pozitif / Nötr / Negatif).
-- **Konu & Yön Bazlı Analiz:** TF-IDF (1–2 gram) ile öne çıkan kavramların ve her kavramın ortalama duygu skorunun çıkarılması.
-- **Çok Boyutlu Video Skorlama Motoru (0–100):** Beğeni ağırlıklandırması ($\ln(1+\text{beğeni})$), Bayesian örneklem güven düzeltmesi, kutuplaşma (tartışma) tespiti ve Topluluk Sağlığı metriği.
-- **İnteraktif Dashboard:** Streamlit + Plotly ile canlı grafikler, öne çıkan yorumlar, zaman damgalı video anları ve CSV/JSON dışa aktarım.
+---
 
-## Proje Yapısı
+## System Architecture
+
+```text
+YouTube URL ─► Metadata & Top-Level Comment Fetcher (API v3 / API-free Fallback + Cache)
+                     │
+                     ▼
+          Preprocessing Pipeline (HTML/URL Clean, Emoji Tokens, Timestamp Extraction, Spam & Toxicity Filter)
+                     │
+      ┌──────────────┼──────────────┐
+      ▼              ▼              ▼
+Trained Sentiment  TF-IDF Keyphrase  Aspect-Based
+Model Selector     Extraction        Quality Signals
+(DistilRoBERTa /   (1-2 grams)       (5 Video Aspects)
+ BiLSTM+Attn /
+ Tuned LogReg)
+      └──────────────┼──────────────┘
+                     ▼
+      Multi-Dimensional Video Scoring Engine (0–100)
+      (Like-Weighting + Bayesian Smoothing + Polarization + Community Health)
+                     │
+                     ▼
+        Interactive Streamlit + Plotly Dashboard
+```
+
+---
+
+## Experimental Results & Benchmarks
+
+All sentiment models were trained on the 3-class **`cardiffnlp/tweet_eval` (`sentiment`)** benchmark (**45,615 train / 2,000 validation / 12,284 test**) on an **NVIDIA RTX 4060 Laptop GPU** and evaluated both **in-domain** and on an unseen **YouTube Comment Domain-Transfer Test Set (`N=90`)**.
+
+### 1. Preprocessing & Feature Engineering Ablation Study (Validation Set)
+| Preprocessing & Feature Variant | Val Accuracy | Val Macro-F1 |
+| :--- | :---: | :---: |
+| 1. Raw Text + Word Unigrams | 0.6530 | 0.6348 |
+| 2. Cleaned (No Emojis) + Word Unigrams | 0.6545 | 0.6357 |
+| 3. Cleaned + Emoji Tokens + Word (1–2 grams) | 0.6620 | 0.6418 |
+| **4. Cleaned + Emoji Tokens + Word (1–2) & Char (3–5) Union** | **0.6840** | **0.6633** |
+
+### 2. Cross-Architecture Model Comparison
+| Model Architecture | Optimization / Training Details | TweetEval Test Acc | TweetEval Test Macro-F1 | YouTube Test Acc | YouTube Test Macro-F1 |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Complement Naive Bayes | GridSearchCV (`alpha`) | 0.5662 | 0.5684 | 0.7889 | 0.7889 |
+| TF-IDF + LinearSVC (Calibrated) | GridSearchCV (`C`, `class_weight`) | 0.6215 | 0.6032 | 0.7222 | 0.7141 |
+| TF-IDF + Logistic Regression | Word+Char Union + GridSearchCV | 0.6152 | 0.6148 | 0.7889 | 0.7897 |
+| Custom BiLSTM + Attention | 2-layer BiLSTM from scratch, AdamW, class weights | 0.5860 | 0.5834 | 0.7556 | 0.7555 |
+| **Fine-Tuned DistilRoBERTa (Ours)** | **LR sweep (`2e-5`), FP16, cosine warmup, weighted loss** | **0.6890** | **0.6905** | **0.9778** | **0.9778** |
+
+### 3. Deployment Optimization: Dynamic INT8 Quantization (CPU)
+| Precision | Model Size (MB) | CPU Latency (ms/comment) | Speedup | YouTube Macro-F1 |
+| :--- | :---: | :---: | :---: | :---: |
+| FP32 (Original Fine-Tuned) | 313.3 MB | 4.43 ms | 1.00× | 0.9778 |
+| **INT8 Dynamic Quantized** | **190.1 MB (-39.3%)** | **1.73 ms** | **2.57×** | **0.9662** |
+
+![Model Comparison](eval/model_comparison_chart.png)
+![Confusion Matrices](eval/confusion_matrices.png)
+
+---
+
+## Multi-Dimensional Video Scoring Formula
+
+For each non-spam comment $i$ with continuous sentiment score $s_i = P(\text{pos}) - P(\text{neg}) \in [-1, +1]$ and like weight $w_i = 1 + \ln(1 + \text{likes}_i)$:
+
+$$\bar{S} = \frac{\sum_{i=1}^{N} w_i \cdot s_i}{\sum_{i=1}^{N} w_i}, \qquad S_{\text{adj}} = \frac{N}{N + 25} \cdot \bar{S}, \qquad \text{Sentiment Score} = 50 \cdot (S_{\text{adj}} + 1)$$
+
+$$\text{Community Health} = 100 \cdot \left(1 - \frac{\text{spam} + 2 \cdot \text{toxic}}{\text{total fetched}}\right), \qquad \text{Polarization} = 2 \cdot \min(P_{\text{pos}}, P_{\text{neg}})$$
+
+$$\text{Overall Score} = \text{clip}\big(0.85 \cdot \text{Sentiment Score} + 0.15 \cdot \text{Community Health},\; 0,\; 100\big)$$
+
+---
+
+## Project Structure
 ```text
 youtube-nlp-video-evaluator/
-├── app.py                  # Streamlit arayüzü
+├── app.py                        # Interactive Streamlit + Plotly dashboard (5 tabs + live model switcher)
 ├── src/
-│   ├── fetcher.py          # YouTube yorum/meta veri çekici ve önbellek
-│   ├── preprocess.py       # Metin temizleme, zaman damgası ve spam filtresi
-│   ├── nlp_engine.py       # Duygu analizi, anahtar kelime ve toksisite
-│   ├── scorer.py           # 0-100 video değerlendirme motoru
-│   └── mock_data.py        # Ortak JSON sözleşmesi ve örnek veri
-├── eval/                   # Baseline vs. Transformer değerlendirme betikleri
-├── cache/                  # Önbelleğe alınmış analiz sonuçları
-├── PROJE_PLANI.md          # 24 saatlik 2 kişilik çalışma planı
+│   ├── fetcher.py                # YouTube Data API v3 + API-free fallback + local JSON cache
+│   ├── preprocess.py             # Cleaning, timestamp extraction, spam & toxicity filters
+│   ├── nlp_engine.py             # Unified inference for Fine-Tuned DistilRoBERTa, BiLSTM, TF-IDF+LogReg
+│   ├── scorer.py                 # 0-100 multi-dimensional video evaluation engine
+│   └── mock_data.py              # Sample payload for instant UI preview
+├── training/
+│   ├── data_utils.py             # TweetEval + YouTube test loader, preprocessing variants, EDA plot
+│   ├── train_classical.py        # Preprocessing ablation study + 3x GridSearchCV tuning
+│   ├── train_bilstm.py           # Custom PyTorch BiLSTM + Additive Attention trained from scratch
+│   ├── train_transformer.py      # LR sweep + full FP16 fine-tuning of distilroberta-base
+│   ├── optimize_model.py         # Dynamic INT8 quantization benchmark + unified comparison charts
+│   └── run_all.py                # End-to-end training & optimization orchestrator
+├── eval/                         # Saved benchmark JSONs, confusion matrices, learning curves, YouTube test CSV
+├── tests/test_core.py            # Automated pytest unit tests
+├── cache/                        # Cached demo video analyses for reliable live presentations
 └── requirements.txt
 ```
 
-## Kurulum (Python 3.12 Önerilir)
+---
+
+## Setup & Usage (Python 3.12 Recommended)
 
 ```powershell
-# 1. Sanal ortam oluştur (Windows)
+# 1. Create and activate virtual environment
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-# 2. Bağımlılıkları yükle
+# 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Uygulamayı başlat
+# (Optional) Install CUDA PyTorch for NVIDIA GPU training:
+# pip install --force-reinstall --no-deps torch --index-url https://download.pytorch.org/whl/cu128
+
+# 3. Train and optimize all models (~10-12 min on RTX 4060)
+python training/run_all.py
+
+# 4. Run unit tests
+python -m pytest -v tests/test_core.py
+
+# 5. Launch interactive dashboard
 streamlit run app.py
 ```
 
-> **Not:** İsteğe bağlı olarak YouTube Data API v3 kullanmak için proje kökünde `.env` dosyası oluşturup `YOUTUBE_API_KEY=...` ekleyebilirsiniz. API anahtarı yoksa sistem `youtube-comment-downloader` ile doğrudan çalışır.
+> **Note:** Trained checkpoints (`models/*.safetensors`, `models/*.pt`, `models/*.joblib`) are excluded from Git via `.gitignore` due to GitHub's 100 MB file limit. Run `python training/run_all.py` to reproduce all local checkpoints; if checkpoints are absent, the dashboard gracefully falls back to a multilingual Transformer.

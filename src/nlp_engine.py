@@ -1,118 +1,236 @@
-"""NLP engine: Transformer sentiment analysis, TF-IDF topics, and aspect-based scores."""
+"""NLP Engine supporting our trained models (Fine-Tuned DistilRoBERTa, BiLSTM+Attention, Tuned TF-IDF+LogReg)."""
 
 from __future__ import annotations
 
+from pathlib import Path
 from typing import Any, Callable
 
+import joblib
 import numpy as np
 import torch
 from sklearn.feature_extraction.text import TfidfVectorizer
 from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-DEFAULT_MODEL_NAME = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
+from training.data_utils import MODELS_DIR, preprocess_cleaned, preprocess_transformer
+from training.train_bilstm import BiLSTMAttentionClassifier, encode_text
 
-STOPWORDS_TR_EN = {
-    # Turkish stopwords & generic YouTube fillers
-    "ve", "veya", "ya", "da", "de", "ki", "bu", "şu", "o", "bir", "bi", "ben", "sen",
-    "biz", "siz", "onlar", "ama", "fakat", "lakin", "ancak", "çünkü", "için", "ile",
-    "gibi", "kadar", "daha", "en", "çok", "cok", "az", "hiç", "hic", "hep", "her",
-    "şey", "sey", "ne", "nasıl", "nasil", "neden", "niye", "kim", "hangi", "nerede",
-    "var", "yok", "olan", "olarak", "oldu", "olmuş", "olmus", "olur", "olsun", "oluyor",
-    "etmek", "ediyor", "etti", "yapmak", "yaptı", "yapan", "böyle", "boyle", "şöyle",
-    "oyle", "öyle", "artık", "artik", "zaten", "sadece", "bile", "hem", "mı", "mi",
-    "mu", "mü", "mısın", "misin", "değil", "degil", "bence", "gerçekten", "gercekten",
-    "aynen", "yani", "işte", "iste", "falan", "filan", "şimdi", "simdi", "sonra",
-    "önce", "once", "göre", "gore", "tüm", "tum", "bütün", "butun", "bazı", "bazi",
-    "diğer", "diger", "kendi", "bana", "sana", "ona", "beni", "seni", "onu", "benim",
-    "senin", "onun", "bizim", "sizin", "bunu", "şunu", "bunda", "burada", "orada",
-    "video", "videoyu", "videoda", "videonun", "videolar", "youtube", "kanal", "abi",
-    "abla", "kardeşim", "hocam", "arkadaşlar", "arkadaslar", "merhaba", "selam",
-    # English stopwords
+FINETUNED_DIR = MODELS_DIR / "distilroberta_finetuned"
+BILSTM_CKPT = MODELS_DIR / "bilstm_attention.pt"
+CLASSICAL_JOBLIB = MODELS_DIR / "classical_tfidf_logreg.joblib"
+FALLBACK_MULTILINGUAL = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
+
+MODEL_REGISTRY = {
+    "finetuned_distilroberta": {
+        "display_name": "Fine-Tuned DistilRoBERTa (Ours)",
+        "type": "hf_local",
+        "path": FINETUNED_DIR,
+    },
+    "custom_bilstm": {
+        "display_name": "Custom BiLSTM + Attention (Ours)",
+        "type": "bilstm",
+        "path": BILSTM_CKPT,
+    },
+    "tuned_tfidf_logreg": {
+        "display_name": "Tuned TF-IDF + LogReg (Ours)",
+        "type": "classical",
+        "path": CLASSICAL_JOBLIB,
+    },
+    "multilingual_xlmr": {
+        "display_name": "XLM-RoBERTa Multilingual (Fallback / TR+EN)",
+        "type": "hf_hub",
+        "path": FALLBACK_MULTILINGUAL,
+    },
+}
+
+STOPWORDS_EN_TR = {
+    # English stopwords & generic YouTube fillers
     "the", "and", "for", "that", "this", "with", "you", "your", "are", "was", "were",
     "have", "has", "had", "not", "but", "what", "all", "can", "from", "just", "they",
     "their", "about", "there", "when", "who", "will", "would", "could", "should",
     "very", "really", "much", "more", "some", "into", "than", "then", "them", "been",
     "being", "also", "only", "here", "make", "made", "like", "dont", "cant", "its",
     "did", "does", "doing", "get", "got", "one", "two", "out", "how", "why", "too",
+    "video", "videos", "youtube", "channel", "watch", "watching", "watched", "guy",
+    "man", "people", "comment", "comments", "please", "thank", "thanks", "years",
+    "year", "time", "still", "even", "now", "way", "see", "know", "think", "going",
+    "because", "actually", "literally", "something", "anything", "everything", "someone",
+    "always", "never", "every", "first", "second", "part", "back", "after", "before",
+    # Turkish stopwords (in case multilingual videos are analyzed)
+    "ve", "veya", "da", "de", "ki", "bu", "bir", "ben", "sen", "biz", "ama", "için",
+    "ile", "gibi", "kadar", "daha", "çok", "cok", "hiç", "her", "şey", "nasıl", "var",
+    "yok", "olan", "olarak", "oldu", "olmuş", "olur", "değil", "bence", "hocam", "abi",
 }
 
 ASPECT_KEYWORDS: dict[str, list[str]] = {
-    "Anlatım & Sunum": [
-        "anlatım", "anlatim", "anlatmış", "anlatmis", "anlaşılır", "anlasilir",
-        "akıcı", "akici", "diksiyon", "sunum", "açıklayıcı", "aciklayici",
-        "sade", "net", "karmaşık", "karmasik", "karışık", "karisik", "explain",
-        "explanation", "clear", "teaching", "teacher", "presenter",
+    "Explanation & Clarity": [
+        "explain", "explanation", "explained", "clear", "clearly", "clarity",
+        "understand", "understood", "intuition", "intuitive", "teaching", "teacher",
+        "simple", "confusing", "confused", "unclear", "disorganized", "superficial",
+        "anlatım", "anlaşılır", "karmaşık",
     ],
-    "İçerik & Bilgi": [
-        "içerik", "icerik", "bilgi", "örnek", "ornek", "kod", "detay", "kalite",
-        "kaliteli", "konu", "doğru", "dogru", "yanlış", "yanlis", "eksik",
-        "hatalı", "hatali", "güncel", "guncel", "eski", "content", "quality",
-        "info", "information", "example", "examples", "accurate", "outdated",
+    "Content & Accuracy": [
+        "content", "quality", "information", "info", "example", "examples", "code",
+        "math", "formula", "accurate", "wrong", "mistake", "mistakes", "outdated",
+        "broken", "detailed", "depth", "research", "clickbait", "misleading",
+        "içerik", "bilgi", "örnek", "hatalı",
     ],
-    "Ses & Görüntü": [
-        "ses", "mikrofon", "görüntü", "goruntu", "kamera", "ışık", "isik",
-        "müzik", "muzik", "cızırtı", "cizirti", "kısık", "kisik", "çözünürlük",
-        "ekran", "yazı", "yazi", "audio", "sound", "mic", "microphone", "music",
-        "visual", "screen", "loud", "quiet",
+    "Audio & Visuals": [
+        "audio", "sound", "mic", "microphone", "voice", "music", "loud", "quiet",
+        "volume", "static", "noise", "visual", "visuals", "visualizations", "animation",
+        "animations", "graphics", "slides", "screen", "blurry", "resolution", "sync",
+        "ses", "mikrofon", "görüntü",
     ],
-    "Kurgu & Akış": [
-        "kurgu", "montaj", "edit", "hız", "hiz", "hızlı", "hizli", "yavaş",
-        "yavas", "uzun", "kısa", "kisa", "sıkıcı", "sikici", "eğlenceli",
-        "eglenceli", "akış", "akis", "reklam", "sponsor", "pace", "editing",
-        "boring", "fast", "slow", "long", "short",
+    "Pacing & Editing": [
+        "pace", "pacing", "editing", "edit", "fast", "slow", "rushed", "long", "short",
+        "boring", "monotone", "engaging", "rambling", "cuts", "sponsor", "ads",
+        "kurgu", "hızlı", "sıkıcı",
     ],
-    "Faydalılık": [
-        "faydalı", "faydali", "yararlı", "yararli", "teşekkür", "tesekkur",
-        "sağol", "sagol", "emeğine", "emegine", "kurtardı", "kurtardi",
-        "öğrendim", "ogrendim", "işime", "isime", "sınav", "sinav", "proje",
-        "helpful", "useful", "thanks", "thank", "learned", "saved", "awesome",
+    "Usefulness & Value": [
+        "helpful", "useful", "useless", "saved", "exam", "interview", "learned",
+        "learning", "tutorial", "guide", "course", "worth", "waste", "recommend",
+        "recommended", "practical", "gold", "faydalı", "yararlı",
     ],
 }
+
+
+def get_available_models() -> list[tuple[str, str]]:
+    """Return list of (model_key, display_name) for models ready on disk (plus fallback)."""
+    available: list[tuple[str, str]] = []
+    for key, info in MODEL_REGISTRY.items():
+        mtype = info["type"]
+        if mtype == "hf_hub":
+            available.append((key, info["display_name"]))
+        else:
+            path = Path(info["path"])
+            if path.exists():
+                available.append((key, info["display_name"]))
+    return available
 
 
 def _normalize_label(raw_label: str) -> str:
     low = str(raw_label).strip().lower()
-    if "pos" in low or low == "label_2":
+    if "pos" in low or low == "label_2" or low == "2":
         return "positive"
-    if "neg" in low or low == "label_0":
+    if "neg" in low or low == "label_0" or low == "0":
         return "negative"
-    if "neu" in low or low == "label_1":
+    if "neu" in low or low == "label_1" or low == "1":
         return "neutral"
     return low
 
 
 class SentimentEngine:
-    """Batch-capable Transformer sentiment analyzer."""
+    """Unified inference wrapper for Fine-Tuned DistilRoBERTa, BiLSTM+Attention, and TF-IDF+LogReg."""
 
-    def __init__(self, model_name: str = DEFAULT_MODEL_NAME, device: str | None = None):
-        self.model_name = model_name
+    def __init__(self, model_key: str = "finetuned_distilroberta", device: str | None = None):
+        if model_key not in MODEL_REGISTRY:
+            raise ValueError(f"Unknown model key: {model_key}")
+
+        info = MODEL_REGISTRY[model_key]
+        self.model_key = model_key
+        self.model_name = info["display_name"]
+        self.model_type = info["type"]
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
-        self.tokenizer = AutoTokenizer.from_pretrained(model_name)
-        self.model = AutoModelForSequenceClassification.from_pretrained(model_name)
-        self.model.to(self.device)
-        self.model.eval()
-        self.id2label = {
-            int(idx): _normalize_label(lbl)
-            for idx, lbl in self.model.config.id2label.items()
-        }
+
+        if self.model_type in {"hf_local", "hf_hub"}:
+            source = str(info["path"])
+            if self.model_type == "hf_local" and not Path(source).exists():
+                # Gracefully fall back if fine-tuned checkpoint is not trained yet
+                source = FALLBACK_MULTILINGUAL
+                self.model_name = MODEL_REGISTRY["multilingual_xlmr"]["display_name"]
+                self.model_key = "multilingual_xlmr"
+            self.tokenizer = AutoTokenizer.from_pretrained(source)
+            self.model = AutoModelForSequenceClassification.from_pretrained(source)
+            self.model.to(self.device)
+            self.model.eval()
+            self.id2label = {
+                int(idx): _normalize_label(lbl)
+                for idx, lbl in self.model.config.id2label.items()
+            }
+
+        elif self.model_type == "bilstm":
+            ckpt = torch.load(info["path"], map_location=self.device, weights_only=False)
+            cfg = ckpt["config"]
+            self.vocab = ckpt["vocab"]
+            self.max_len = cfg["max_len"]
+            self.model = BiLSTMAttentionClassifier(
+                vocab_size=cfg["vocab_size"],
+                embed_dim=cfg["embed_dim"],
+                hidden_dim=cfg["hidden_dim"],
+                num_layers=cfg["num_layers"],
+                num_classes=cfg["num_classes"],
+                dropout=cfg["dropout"],
+            )
+            self.model.load_state_dict(ckpt["state_dict"])
+            self.model.to(self.device)
+            self.model.eval()
+            self.id2label = {0: "negative", 1: "neutral", 2: "positive"}
+
+        elif self.model_type == "classical":
+            self.pipeline = joblib.load(info["path"])
+            self.id2label = {0: "negative", 1: "neutral", 2: "positive"}
+
+    def _format_probs(self, probs_array: np.ndarray) -> list[dict[str, Any]]:
+        results: list[dict[str, Any]] = []
+        for row in probs_array:
+            prob_map = {"positive": 0.0, "neutral": 0.0, "negative": 0.0}
+            for idx, p in enumerate(row):
+                lbl = self.id2label.get(idx, "neutral")
+                if lbl in prob_map:
+                    prob_map[lbl] = float(p)
+            pred_label = max(prob_map, key=prob_map.get)
+            continuous_score = float(prob_map["positive"] - prob_map["negative"])
+            results.append(
+                {
+                    "label": pred_label,
+                    "score": round(continuous_score, 4),
+                    "probs": {k: round(v, 4) for k, v in prob_map.items()},
+                }
+            )
+        return results
 
     def predict_batch(
         self,
         texts: list[str],
         batch_size: int = 32,
-        max_length: int = 160,
+        max_length: int = 128,
         progress_callback: Callable[[float], None] | None = None,
     ) -> list[dict[str, Any]]:
-        """Predict sentiment label, class probabilities, and continuous score [-1, +1]."""
         if not texts:
             return []
 
-        results: list[dict[str, Any]] = []
-        total = len(texts)
+        if self.model_type == "classical":
+            cleaned = [preprocess_cleaned(t, demojize=True) for t in texts]
+            probs = self.pipeline.predict_proba(cleaned)
+            if progress_callback:
+                progress_callback(1.0)
+            return self._format_probs(probs)
 
+        if self.model_type == "bilstm":
+            cleaned = [preprocess_cleaned(t, demojize=True) for t in texts]
+            results: list[dict[str, Any]] = []
+            total = len(cleaned)
+            with torch.no_grad():
+                for start in range(0, total, batch_size):
+                    batch = cleaned[start : start + batch_size]
+                    ids = torch.tensor(
+                        [encode_text(t, self.vocab, self.max_len) for t in batch],
+                        dtype=torch.long,
+                        device=self.device,
+                    )
+                    logits = self.model(ids)
+                    probs = torch.softmax(logits, dim=-1).cpu().numpy()
+                    results.extend(self._format_probs(probs))
+                    if progress_callback:
+                        progress_callback(min(1.0, (start + len(batch)) / total))
+            return results
+
+        # HuggingFace Transformer (Fine-Tuned DistilRoBERTa or Fallback XLM-R)
+        prepared = [preprocess_transformer(t) for t in texts]
+        results = []
+        total = len(prepared)
         with torch.no_grad():
             for start in range(0, total, batch_size):
-                batch = texts[start : start + batch_size]
+                batch = prepared[start : start + batch_size]
                 encoded = self.tokenizer(
                     batch,
                     padding=True,
@@ -123,32 +241,9 @@ class SentimentEngine:
                 encoded = {k: v.to(self.device) for k, v in encoded.items()}
                 logits = self.model(**encoded).logits
                 probs = torch.softmax(logits, dim=-1).cpu().numpy()
-
-                for row in probs:
-                    prob_map = {"positive": 0.0, "neutral": 0.0, "negative": 0.0}
-                    for idx, p in enumerate(row):
-                        lbl = self.id2label.get(idx, "neutral")
-                        if lbl in prob_map:
-                            prob_map[lbl] = float(p)
-
-                    # Support 2-class models cleanly by mapping low-confidence predictions to neutral
-                    if len(self.id2label) == 2 and max(prob_map["positive"], prob_map["negative"]) < 0.65:
-                        pred_label = "neutral"
-                    else:
-                        pred_label = max(prob_map, key=prob_map.get)
-
-                    continuous_score = float(prob_map["positive"] - prob_map["negative"])
-                    results.append(
-                        {
-                            "label": pred_label,
-                            "score": round(continuous_score, 4),
-                            "probs": {k: round(v, 4) for k, v in prob_map.items()},
-                        }
-                    )
-
+                results.extend(self._format_probs(probs))
                 if progress_callback:
                     progress_callback(min(1.0, (start + len(batch)) / total))
-
         return results
 
 
@@ -167,7 +262,7 @@ def extract_topics_with_sentiment(
         max_features=250,
         min_df=min_df,
         max_df=0.85,
-        stop_words=list(STOPWORDS_TR_EN),
+        stop_words=list(STOPWORDS_EN_TR),
         token_pattern=r"(?u)\b[a-zçğıöşü]{3,}\b",
     )
 
@@ -188,22 +283,17 @@ def extract_topics_with_sentiment(
 
     for idx in top_indices:
         term = str(feature_names[idx])
-        # Avoid redundant unigram if already covered by an identical/very close term
         if term in seen_terms:
             continue
-
         col_nonzero = tfidf_matrix[:, idx].nonzero()[0]
         if len(col_nonzero) == 0:
             continue
-
         scores = [analyzed_comments[i]["score"] for i in col_nonzero]
-        avg_sent = float(np.mean(scores))
-
         topics.append(
             {
                 "term": term,
                 "count": int(len(col_nonzero)),
-                "avg_sentiment": round(avg_sent, 3),
+                "avg_sentiment": round(float(np.mean(scores)), 3),
                 "tfidf_weight": round(float(mean_tfidf[idx]), 4),
             }
         )
@@ -216,7 +306,7 @@ def extract_topics_with_sentiment(
 
 
 def extract_aspect_scores(analyzed_comments: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Compute sentiment breakdown across predefined video quality aspects."""
+    """Compute sentiment breakdown across 5 predefined video quality aspects."""
     aspect_results: list[dict[str, Any]] = []
 
     for aspect_name, keywords in ASPECT_KEYWORDS.items():
@@ -239,12 +329,11 @@ def extract_aspect_scores(analyzed_comments: list[dict[str, Any]]) -> list[dict[
 
         if matched_scores:
             avg_s = float(np.mean(matched_scores))
-            score_100 = round(50.0 * (avg_s + 1.0), 1)
             aspect_results.append(
                 {
                     "aspect": aspect_name,
                     "mentions": len(matched_scores),
-                    "score": score_100,
+                    "score": round(50.0 * (avg_s + 1.0), 1),
                     "avg_sentiment": round(avg_s, 3),
                     "positive_ratio": round(100.0 * pos_count / len(matched_scores), 1),
                     "negative_ratio": round(100.0 * neg_count / len(matched_scores), 1),

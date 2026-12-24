@@ -1,0 +1,26 @@
+{
+  "selected_lr": 2e-05,
+  "trials": [
+    {
+      "learning_rate": 2e-05,
+      "loss": 0.71,
+      "accuracy": 0.668,
+      "macro_f1": 0.6568,
+      "weighted_f1": 0.6703
+    },
+    {
+      "learning_rate": 3e-05,
+      "loss": 0.6958,
+      "accuracy": 0.6675,
+      "macro_f1": 0.6564,
+      "weighted_f1": 0.6682
+    },
+    {
+      "learning_rate": 5e-05,
+      "loss": 0.6908,
+      "accuracy": 0.6635,
+      "macro_f1": 0.6529,
+      "weighted_f1": 0.666
+    }
+  ]
+}

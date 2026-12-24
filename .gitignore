@@ -23,6 +23,11 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 
-# Model downloads / temp
+# Model downloads / trained checkpoints (>100MB GitHub limit)
 hf_cache/
+models/*.pt
+models/*.joblib
+models/distilroberta_finetuned/
+*.safetensors
+*.bin
 *.log

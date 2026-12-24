@@ -26,7 +26,7 @@ VIDEO_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]{11}$")
 def extract_video_id(url_or_id: str) -> str:
     """Extract an 11-character YouTube video ID from a URL or raw ID."""
     if not url_or_id or not isinstance(url_or_id, str):
-        raise ValueError("Geçerli bir YouTube video bağlantısı veya ID'si girin.")
+        raise ValueError("Please provide a valid YouTube video URL or 11-character ID.")
 
     candidate = url_or_id.strip()
     if VIDEO_ID_PATTERN.match(candidate):
@@ -49,7 +49,7 @@ def extract_video_id(url_or_id: str) -> str:
         return video_id
 
     raise ValueError(
-        "Geçersiz YouTube URL formatı. Örnek: https://www.youtube.com/watch?v=VIDEO_ID"
+        "Invalid YouTube URL format. Example: https://www.youtube.com/watch?v=VIDEO_ID"
     )
 
 
@@ -92,8 +92,8 @@ def fetch_video_metadata(video_id: str, api_key: str | None = None) -> dict[str,
     fallback = {
         "id": video_id,
         "url": url,
-        "title": f"YouTube Videosu ({video_id})",
-        "channel": "Bilinmeyen Kanal",
+        "title": f"YouTube Video ({video_id})",
+        "channel": "Unknown Channel",
         "thumbnail": f"https://img.youtube.com/vi/{video_id}/hqdefault.jpg",
         "view_count": None,
         "like_count": None,
@@ -177,7 +177,7 @@ def _fetch_comments_via_api(
         except HttpError as exc:
             err_msg = str(exc)
             if "commentsDisabled" in err_msg:
-                raise RuntimeError("Bu videoda yorumlar kapatılmış.") from exc
+                raise RuntimeError("Comments are disabled on this video.") from exc
             raise
 
         for item in resp.get("items", []):
@@ -293,9 +293,11 @@ def list_cached_videos() -> list[dict[str, str]]:
             score = data.get("evaluation", {}).get("overall_score")
             items.append(
                 {
+                    "cache_key": path.stem,
                     "id": video.get("id", path.stem),
                     "title": video.get("title", path.stem),
                     "channel": video.get("channel", ""),
+                    "model": data.get("model_name", "NLP Model"),
                     "score": f"{score:.1f}" if isinstance(score, (int, float)) else "-",
                 }
             )

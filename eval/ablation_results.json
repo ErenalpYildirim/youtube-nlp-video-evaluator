@@ -1,0 +1,26 @@
+[
+  {
+    "variant": "1. Raw Text + Word Unigrams",
+    "accuracy": 0.653,
+    "macro_f1": 0.6348,
+    "weighted_f1": 0.6575
+  },
+  {
+    "variant": "2. Cleaned (No Emojis) + Word Unigrams",
+    "accuracy": 0.6545,
+    "macro_f1": 0.6357,
+    "weighted_f1": 0.6592
+  },
+  {
+    "variant": "3. Cleaned + Emoji Tokens + Word (1-2 grams)",
+    "accuracy": 0.662,
+    "macro_f1": 0.6418,
+    "weighted_f1": 0.6668
+  },
+  {
+    "variant": "4. Cleaned + Emoji + Word(1-2) & Char(3-5) Union",
+    "accuracy": 0.684,
+    "macro_f1": 0.6633,
+    "weighted_f1": 0.688
+  }
+]

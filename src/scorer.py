@@ -15,7 +15,6 @@ from src.fetcher import (
     save_cached_analysis,
 )
 from src.nlp_engine import (
-    DEFAULT_MODEL_NAME,
     SentimentEngine,
     extract_aspect_scores,
     extract_topics_with_sentiment,
@@ -57,22 +56,20 @@ def _aggregate_timestamps(
     return moments[:top_k]
 
 
-def _determine_verdict(
-    overall_score: float, polarization: float, valid_count: int
-) -> str:
+def _determine_verdict(overall_score: float, polarization: float, valid_count: int) -> str:
     if valid_count == 0:
-        return "Yetersiz Veri"
+        return "Insufficient Data"
     if valid_count < 10:
-        return "Yetersiz Yorum (Ön Değerlendirme)"
+        return "Low Sample (Preliminary)"
     if polarization >= 0.56 and 40.0 <= overall_score <= 68.0:
-        return "Kutuplaşmış / Tartışmalı İçerik"
+        return "Polarized / Controversial"
     if overall_score >= 80.0:
-        return "Yüksek Memnuniyet"
+        return "Highly Recommended"
     if overall_score >= 65.0:
-        return "Genel Olarak Olumlu"
+        return "Generally Positive"
     if overall_score >= 45.0:
-        return "Dengeli / Nötr"
-    return "Düşük Memnuniyet"
+        return "Mixed / Neutral"
+    return "Low Satisfaction"
 
 
 def _build_summary_bullets(
@@ -81,44 +78,44 @@ def _build_summary_bullets(
     aspects: list[dict[str, Any]],
     topics: list[dict[str, Any]],
 ) -> list[str]:
-    """Generate concise Turkish explanation bullets for why the video got its score."""
+    """Generate concise English explanation bullets for the video scorecard."""
     bullets: list[str] = []
     dist = evaluation["distribution"]
     score = evaluation["overall_score"]
     verdict = evaluation["verdict"]
 
     bullets.append(
-        f"Video, {stats['valid_comments']} geçerli yorum üzerinden **{score:.1f}/100** puan ile "
-        f"**{verdict}** kategorisinde değerlendirildi "
-        f"(%{dist['positive']:.1f} pozitif, %{dist['neutral']:.1f} nötr, %{dist['negative']:.1f} negatif)."
+        f"Evaluated across {stats['valid_comments']} valid viewer comments with an overall score of "
+        f"**{score:.1f}/100 ({verdict})** — {dist['positive']:.1f}% positive, "
+        f"{dist['neutral']:.1f}% neutral, and {dist['negative']:.1f}% negative."
     )
 
     if evaluation["polarization_index"] >= 0.50:
         bullets.append(
-            f"İzleyiciler arasında belirgin bir görüş ayrılığı gözlemlendi "
-            f"(Kutuplaşma Endeksi: {evaluation['polarization_index']:.2f})."
+            f"Strong audience disagreement detected "
+            f"(Polarization Index: {evaluation['polarization_index']:.2f})."
         )
 
     if aspects:
         best_aspect = max(aspects, key=lambda x: x["score"])
         worst_aspect = min(aspects, key=lambda x: x["score"])
         bullets.append(
-            f"En yüksek memnuniyet **{best_aspect['aspect']}** ({best_aspect['score']:.1f}/100, "
-            f"{best_aspect['mentions']} yorum) boyutunda görüldü."
+            f"Highest viewer satisfaction observed in **{best_aspect['aspect']}** "
+            f"({best_aspect['score']:.1f}/100 across {best_aspect['mentions']} mentions)."
         )
         if worst_aspect["aspect"] != best_aspect["aspect"] and worst_aspect["score"] < 60.0:
             bullets.append(
-                f"Geliştirilebilecek alan olarak **{worst_aspect['aspect']}** "
-                f"({worst_aspect['score']:.1f}/100, {worst_aspect['mentions']} yorum) öne çıktı."
+                f"Primary area for improvement: **{worst_aspect['aspect']}** "
+                f"({worst_aspect['score']:.1f}/100 across {worst_aspect['mentions']} mentions)."
             )
     elif topics:
         top_terms = ", ".join(t["term"] for t in topics[:4])
-        bullets.append(f"Yorumlarda en sık öne çıkan kavramlar: **{top_terms}**.")
+        bullets.append(f"Most frequently discussed concepts: **{top_terms}**.")
 
     if stats["spam_filtered"] > 0 or stats["toxic_count"] > 0:
         bullets.append(
-            f"Topluluk Sağlığı **{evaluation['community_health_score']:.1f}/100** "
-            f"({stats['spam_filtered']} spam filtrelendi, {stats['toxic_count']} toksik yorum tespit edildi)."
+            f"Community Health rated **{evaluation['community_health_score']:.1f}/100** "
+            f"({stats['spam_filtered']} spam filtered, {stats['toxic_count']} toxic comments flagged)."
         )
 
     return bullets
@@ -128,7 +125,7 @@ def compute_video_evaluation(
     video_meta: dict[str, Any],
     prep_result: dict[str, Any],
     analyzed_comments: list[dict[str, Any]],
-    model_name: str = DEFAULT_MODEL_NAME,
+    model_name: str = "Fine-Tuned DistilRoBERTa (Ours)",
 ) -> dict[str, Any]:
     """Combine NLP outputs into the unified video evaluation JSON contract."""
     total_fetched = prep_result["total_fetched"]
@@ -142,10 +139,10 @@ def compute_video_evaluation(
             "sentiment_score": 0.0,
             "community_health_score": 0.0,
             "polarization_index": 0.0,
-            "confidence_level": "Yetersiz",
-            "verdict": "Yetersiz Veri",
+            "confidence_level": "Insufficient",
+            "verdict": "Insufficient Data",
             "distribution": {"positive": 0.0, "neutral": 0.0, "negative": 0.0},
-            "summary_bullets": ["Analiz edilebilir geçerli yorum bulunamadı."],
+            "summary_bullets": ["No valid comments available for evaluation."],
         }
         return {
             "video": video_meta,
@@ -173,13 +170,13 @@ def compute_video_evaluation(
     p_neu = neu_n / n_valid
     p_neg = neg_n / n_valid
 
-    # 2. Like-weighted sentiment average (excluding toxic outliers from quality mean if possible)
+    # 2. Like-weighted sentiment average (excluding toxic outliers from quality mean)
     scoring_pool = [c for c in analyzed_comments if not c.get("is_toxic")] or analyzed_comments
     weights = np.array([1.0 + math.log1p(max(0, c["likes"])) for c in scoring_pool], dtype=float)
     scores = np.array([c["score"] for c in scoring_pool], dtype=float)
     weighted_mean = float(np.sum(weights * scores) / np.sum(weights))
 
-    # 3. Bayesian confidence smoothing toward neutral (0.0) when comment count is small
+    # 3. Bayesian confidence smoothing toward neutral (0.0)
     prior_m = 25.0
     smoothed_sentiment = (len(scoring_pool) / (len(scoring_pool) + prior_m)) * weighted_mean
     sentiment_score = float(np.clip(50.0 * (smoothed_sentiment + 1.0), 0.0, 100.0))
@@ -195,9 +192,7 @@ def compute_video_evaluation(
     # 6. Overall video score (0-100)
     overall_score = float(np.clip(0.85 * sentiment_score + 0.15 * community_health_score, 0.0, 100.0))
 
-    confidence_level = (
-        "Düşük" if n_valid < 15 else ("Orta" if n_valid < 50 else "Yüksek")
-    )
+    confidence_level = "Low" if n_valid < 15 else ("Medium" if n_valid < 50 else "High")
     verdict = _determine_verdict(overall_score, polarization_index, n_valid)
 
     # 7. Topics, aspects, timestamps, and highlights
@@ -253,9 +248,7 @@ def compute_video_evaluation(
             "negative": round(p_neg * 100.0, 1),
         },
     }
-    evaluation["summary_bullets"] = _build_summary_bullets(
-        evaluation, stats, aspects, topics
-    )
+    evaluation["summary_bullets"] = _build_summary_bullets(evaluation, stats, aspects, topics)
 
     serialized_comments = [
         {
@@ -291,44 +284,46 @@ def analyze_youtube_video(
     max_comments: int = 150,
     sort_by: str = "popular",
     use_cache: bool = True,
+    model_key: str = "finetuned_distilroberta",
     engine: SentimentEngine | None = None,
     progress_callback: Callable[[float, str], None] | None = None,
 ) -> dict[str, Any]:
     """Run the full end-to-end YouTube comment analysis and video evaluation pipeline."""
     video_id = extract_video_id(url_or_id)
+    cache_key = f"{video_id}_{model_key}"
 
     if use_cache:
-        cached = load_cached_analysis(video_id)
+        cached = load_cached_analysis(cache_key)
         if cached is not None:
             if progress_callback:
-                progress_callback(1.0, "Önbellekten yüklendi.")
+                progress_callback(1.0, "Loaded from local cache.")
             return cached
 
     if progress_callback:
-        progress_callback(0.10, "Video meta verileri alınıyor...")
+        progress_callback(0.10, "Fetching video metadata...")
     video_meta = fetch_video_metadata(video_id)
 
     if progress_callback:
-        progress_callback(0.22, f"En fazla {max_comments} yorum çekiliyor...")
+        progress_callback(0.22, f"Fetching up to {max_comments} top-level comments...")
     raw_comments = fetch_comments(video_id, max_comments=max_comments, sort_by=sort_by)
 
     if not raw_comments:
         raise RuntimeError(
-            "Bu videoda analiz edilecek yorum bulunamadı (yorumlar kapalı veya henüz yorum yok)."
+            "No comments found for this video (comments may be disabled or empty)."
         )
 
     if progress_callback:
-        progress_callback(0.40, "Yorumlar temizleniyor, spam ve zaman damgaları ayrıştırılıyor...")
+        progress_callback(0.40, "Cleaning text, extracting timestamps, and filtering spam...")
     prep = preprocess_comments(raw_comments)
     valid_comments = prep["valid_comments"]
 
     if progress_callback:
-        progress_callback(0.50, "Transformer duygu analizi modeli çalıştırılıyor...")
-    active_engine = engine or SentimentEngine(DEFAULT_MODEL_NAME)
+        progress_callback(0.50, "Running trained NLP sentiment model...")
+    active_engine = engine or SentimentEngine(model_key=model_key)
 
     def _model_progress(frac: float) -> None:
         if progress_callback:
-            progress_callback(0.50 + 0.38 * frac, "Yorumların duygu analizi yapılıyor...")
+            progress_callback(0.50 + 0.38 * frac, f"Analyzing sentiment ({active_engine.model_name})...")
 
     preds = active_engine.predict_batch(
         [c["clean_text"] for c in valid_comments],
@@ -345,7 +340,7 @@ def analyze_youtube_video(
         analyzed_comments.append(merged)
 
     if progress_callback:
-        progress_callback(0.92, "Konular çıkarılıyor ve video değerlendirme skoru hesaplanıyor...")
+        progress_callback(0.92, "Extracting topics, aspects, and computing video score...")
 
     result = compute_video_evaluation(
         video_meta=video_meta,
@@ -354,9 +349,9 @@ def analyze_youtube_video(
         model_name=active_engine.model_name,
     )
 
-    save_cached_analysis(video_id, result)
+    save_cached_analysis(cache_key, result)
 
     if progress_callback:
-        progress_callback(1.0, "Analiz tamamlandı!")
+        progress_callback(1.0, "Analysis complete!")
 
     return result

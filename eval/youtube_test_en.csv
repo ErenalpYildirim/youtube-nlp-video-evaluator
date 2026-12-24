@@ -1,0 +1,91 @@
+text,label
+"Best explanation of neural networks on the entire internet, thank you so much!",positive
+"This video literally saved my final exam, everything finally clicked.",positive
+"Your visualizations and pacing are unmatched. Instant subscribe!",positive
+"At 04:15 that intuition completely blew my mind, brilliant teaching.",positive
+"Crystal clear explanation with zero fluff. Easily a 10 out of 10 tutorial.",positive
+"Thank you for sharing the GitHub repository, I ran the code and it worked immediately.",positive
+"Amazing audio quality, clean slides, and super well structured content.",positive
+"I watched three lectures on this topic and understood more in 15 minutes here.",positive
+"Hands down the best channel for computer science students, keep up the great work!",positive
+"Such an insightful breakdown, every single example was super practical.",positive
+"Finally a tutorial that explains the math behind it instead of just typing code.",positive
+"Loved the step by step approach, even as a beginner I followed along easily.",positive
+"Awesome video! The dark theme animations make complex concepts so easy to follow.",positive
+"This deserves way more views, genuinely top tier educational content.",positive
+"Super helpful and well researched, really appreciate the effort you put into this.",positive
+"Everything was explained so smoothly and clearly, best guide I found so far.",positive
+"Great pacing and very engaging editing, I watched the whole thing in one sitting.",positive
+"Shoutout to the creator for making such a high quality free course!",positive
+"My professor recommended this video and now I totally see why, phenomenal work.",positive
+"Learned so much from this single episode, looking forward to part two!",positive
+"Incredible clarity and attention to detail, thank you for making this.",positive
+"Really solid benchmark comparisons, very objective and informative review.",positive
+"This cleared up every single confusion I had about backpropagation.",positive
+"Fantastic production quality and genuinely useful real world examples.",positive
+"I always come back to this video before interviews, absolute gold.",positive
+"You have a rare gift for simplifying hard engineering topics, bravo!",positive
+"Super clean code walkthrough and great tips on avoiding common pitfalls.",positive
+"Honestly one of the most helpful programming videos I have ever watched.",positive
+"Loved how you compared pros and cons fairly without any bias.",positive
+"Brilliant tutorial, worked on the first try and saved me hours of debugging!",positive
+"Does this code still work with Python 3.12 or do we need 3.10?",neutral
+"Can anyone share the link to the dataset mentioned around 06:20?",neutral
+"What VS Code theme and font are you using in this recording?",neutral
+"When will the second part of this series be released?",neutral
+"How much GPU VRAM is required to fine-tune this model locally?",neutral
+"Is there a PDF version of the slides available in the description?",neutral
+"I will bookmark this and watch the rest after my class tonight.",neutral
+"Which microphone model are you using for the voiceover?",neutral
+"Does this approach also apply to multi-label classification tasks?",neutral
+"The video is 28 minutes long, does it cover evaluation metrics as well?",neutral
+"Wait, did you use Adam or AdamW as the optimizer in cell four?",neutral
+"Checking the comments to see if anyone posted the timestamps.",neutral
+"Is the GitHub repo link in the pinned comment or the description?",neutral
+"How does this compare to using spaCy for smaller datasets?",neutral
+"Just started watching, currently at the preprocessing section.",neutral
+"Can we run this notebook on Google Colab free tier without hitting limits?",neutral
+"What is the batch size you selected for the validation loader?",neutral
+"Are there any differences in installation steps on macOS versus Windows?",neutral
+"How many epochs did you train the baseline model for?",neutral
+"Anyone know the name of the background track played during the intro?",neutral
+"I saw this topic in my university syllabus this morning.",neutral
+"Does the tokenizer automatically truncate sequences longer than 512 tokens?",neutral
+"What library did you import to plot the confusion matrix?",neutral
+"Is this tutorial aimed at beginners or intermediate developers?",neutral
+"Could you clarify the difference between macro F1 and weighted F1?",neutral
+"What hardware specs are you running this benchmark on?",neutral
+"Just noticed this was uploaded last year, checking if the API changed.",neutral
+"Do we need an API key to follow along with the data collection step?",neutral
+"How big is the downloaded model checkpoint file in megabytes?",neutral
+"Watching this for my semester NLP project research.",neutral
+"The audio volume is way too low, I can barely hear you even with headphones at max.",negative
+"You went through the code way too fast, it is impossible to follow along.",negative
+"Total clickbait title, you did not actually show how to train the model at all.",negative
+"The code at 11:30 is completely broken and throws an import error immediately.",negative
+"The background music is louder than your voice, this gave me a headache.",negative
+"Way too much rambling, this could have been a 5 minute video instead of 35.",negative
+"This method is completely outdated and no longer works in the latest version.",negative
+"Super confusing and disorganized explanation, I left more confused than before.",negative
+"Complete waste of time, none of the links in the description even work.",negative
+"The screen resolution is so blurry that the code is literally unreadable.",negative
+"Half of this video is just sponsor reads and self promotion, very annoying.",negative
+"This formula is mathematically wrong, please double check before teaching others.",negative
+"Felt rushed and unfinished, you skipped the most important part at the end.",negative
+"Extremely boring and monotone delivery, I could not make it past three minutes.",negative
+"Missing half the setup steps so everyone gets errors, terrible tutorial.",negative
+"Very superficial overview, nothing deeper than reading the first page of docs.",negative
+"Audio and video are completely out of sync, painful to watch.",negative
+"You promised to upload the source code but the repository is completely empty.",negative
+"Worst explanation of transformers I have seen, full of basic mistakes.",negative
+"Totally useless guide, I had to go watch another channel to fix my issue.",negative
+"Disappointed with the quality here, you clearly did not test your own script.",negative
+"Too many unnecessary cuts and distracting sound effects, ruined the focus.",negative
+"Why spend ten minutes talking about theory and never show a working result?",negative
+"The microphone static noise throughout the entire video is unbearable.",negative
+"Misleading benchmark results, you compared completely different dataset sizes.",negative
+"I tried following every step carefully and still got five different crashes.",negative
+"Honestly feels lazy compared to your older videos, huge drop in quality.",negative
+"Stop zooming out so far when typing code, nobody on a laptop can read that.",negative
+"Terrible pacing and zero practical examples, definitely not worth watching.",negative
+"Regret wasting twenty minutes on this, did not learn a single useful thing.",negative
