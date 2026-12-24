@@ -1,0 +1,61 @@
+text,label
+"Hocam emeğinize sağlık gerçekten çok anlaşılır ve sade bir anlatım olmuş!",positive
+"Bu video sayesinde final sınavından 95 aldım, çok teşekkür ederim.",positive
+"İnternette izlediğim en kaliteli Türkçe NLP eğitimi, devamını bekliyoruz.",positive
+"04:15'teki örnekle konuyu ilk kez gerçekten kavradım, harika!",positive
+"Anlatım hızı, örnekler ve kurgu kusursuz. Abone oldum.",positive
+"Muhteşem bir içerik olmuş, kaynak kodları paylaşmanız çok büyük incelik.",positive
+"Her zamanki gibi çok faydalı ve güncel bilgiler vermişsiniz, elinize sağlık.",positive
+"Kafamdaki bütün soru işaretleri gitti, çok net açıklamışsınız.",positive
+"Uzun zamandır böyle akıcı bir teknik video izlememiştim, tebrikler.",positive
+"Yeni başlayanlar için altın değerinde bir rehber olmuş, çok beğendim.",positive
+"Gerçekten çok yararlı oldu, projemde birebir uyguladım ve çalıştı.",positive
+"Ses kalitesi de anlatım da on numara, başarılarınızın devamını dilerim.",positive
+"İki saatlik derste anlamadığım konuyu 15 dakikada öğrendim resmen.",positive
+"Örnek projelerle pekiştirmeniz harika olmuş, çok teşekkürler hocam.",positive
+"Beklediğimden çok daha detaylı ve öğretici bir video, ellerinize sağlık.",positive
+"Sade, anlaşılır ve hiç sıkmayan bir anlatım tarzınız var, süper!",positive
+"Sonunda işe yarayan düzgün bir kaynak buldum, çok sağ olun.",positive
+"Kodları adım adım açıklamanız çok hoşuma gitti, elinize kolunuza sağlık.",positive
+"Harika bir seri olmuş, bütün bölümleri tek seferde izledim.",positive
+"Böyle kaliteli eğitim içeriklerinin sayısı artmalı, kesinlikle öneriyorum.",positive
+"Kullanılan veri setinin linkini açıklamada bulamadım, paylaşabilir misiniz?",neutral
+"Bu yöntem Python 3.12 sürümünde de aynı şekilde çalışıyor mu?",neutral
+"Videoda bahsettiğiniz kütüphanenin adı tam olarak neydi?",neutral
+"İkinci bölüm ne zaman yayınlanacak acaba?",neutral
+"Bende kurulum aşamasında hata verdi, hangi sürümü kullanıyorsunuz?",neutral
+"Bu projeyi Google Colab üzerinde çalıştırmak mümkün mü?",neutral
+"Arka plandaki editör temasının adını yazabilir misiniz?",neutral
+"08:30'da gösterdiğiniz formülün kaynağını merak ettim.",neutral
+"İngilizce metinler için de aynı modeli kullanabilir miyiz?",neutral
+"Sadece özet kısmı için geldim, konuyu derste görmüştük.",neutral
+"Kaç GB RAM gerekiyor bu modeli yerel bilgisayarda çalıştırmak için?",neutral
+"Videonun süresi 25 dakikaymış, akşam izleyeceğim.",neutral
+"GitHub reposunun bağlantısı sabitlenen yorumda mı?",neutral
+"Windows yerine MacOS tarafında kurulum farkı var mı?",neutral
+"Model dosyasının boyutu yaklaşık kaç megabayt tutuyor?",neutral
+"Ders notları PDF olarak indirilebiliyor mu?",neutral
+"Benzer bir video BERTurk için de gelecek mi?",neutral
+"Bu videoda sadece klasik yöntemler mi anlatılıyor?",neutral
+"İlk 5 dakikayı izledim, devamına yarın bakacağım.",neutral
+"Hangi mikrofonu kullandığınızı öğrenebilir miyim?",neutral
+"Mikrofon sesi o kadar kısık ki kulaklıkla bile neredeyse duyulmuyor.",negative
+"Kodları çok hızlı geçtiniz, hiçbir şey anlaşılmıyor maalesef.",negative
+"Başlık tamamen clickbait, videoda vaat edilen hiçbir şey anlatılmamış.",negative
+"12:20'deki kod hatalı çalışıyor, keşke paylaşmadan önce test etseydiniz.",negative
+"Arka plan müziği konuşmanızdan daha yüksek, izlerken başım ağrıdı.",negative
+"Çok gereksiz uzatmışsınız, 5 dakikalık konuyu 40 dakikaya yaymışsınız.",negative
+"Bu yöntem artık güncelliğini yitirdi, yeni sürümde tamamen hata veriyor.",negative
+"Anlatım çok dağınık ve karmaşık, hiçbir şey öğrenmeden kapattım.",negative
+"Zaman kaybı oldu, açıklamalarda verilen linklerin hiçbiri çalışmıyor.",negative
+"Ekran görüntüsü çok bulanık, yazdığınız kodlar kesinlikle okunmuyor.",negative
+"Sürekli reklam ve sponsor konuşuyorsunuz, asıl konuya bir türlü girilmedi.",negative
+"Yanlış bilgi veriyorsunuz, bu formül gerçekte böyle hesaplanmıyor.",negative
+"Video yarım kalmış gibi, en önemli kısmı anlatmadan bitirmişsiniz.",negative
+"Çok sıkıcı ve monoton bir anlatım, ilk 3 dakikadan sonra dayanamadım.",negative
+"Kurulum adımları eksik olduğu için herkes aynı hatayı alıyor, rezalet.",negative
+"Beklentimin çok altında kaldı, hiç detaylı değil yüzeysel geçilmiş.",negative
+"Ses ve görüntü senkronu bozuk, izlemek gerçekten işkence gibi.",negative
+"Kaynak kodları paylaşacağım dediniz ama repoda hiçbir dosya yok.",negative
+"Bu kadar temel hatalar yapan bir eğitim videosu ilk kez görüyorum.",negative
+"İşe yaramaz bir anlatım olmuş, başka kanallara bakmak çok daha mantıklı.",negative
