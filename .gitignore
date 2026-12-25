@@ -23,12 +23,12 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 
-# Model downloads / trained checkpoints (>100MB GitHub limit)
+# Large Transformer checkpoints (>100MB GitHub limit — hosted on Hugging Face Hub)
 hf_cache/
-models/*.pt
-models/*.joblib
 models/distilroberta_finetuned/
 models/xlmr_multilingual_finetuned/
+models/distilroberta_int8.pt
+models/classical_tfidf_svc.joblib
 *.safetensors
 *.bin
 *.log

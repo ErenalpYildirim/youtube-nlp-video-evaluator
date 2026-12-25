@@ -24,7 +24,7 @@ MODELS_TO_UPLOAD = [
 
 
 def main() -> None:
-    token = os.getenv("HF_TOKEN")
+    token = (os.getenv("HF_TOKEN") or "").strip()
     if not token:
         print("ERROR: Please set HF_TOKEN first, e.g.:")
         print('  $env:HF_TOKEN="hf_your_write_token_here"')

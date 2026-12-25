@@ -145,4 +145,9 @@ python -m pytest -v tests/test_core.py
 streamlit run app.py
 ```
 
-> **Note:** Trained checkpoints (`models/*.safetensors`, `models/*.pt`, `models/*.joblib`) are excluded from Git via `.gitignore` due to GitHub's 100 MB file limit. Run `python training/run_all.py` to reproduce all local checkpoints; if checkpoints are absent, the dashboard gracefully falls back to a multilingual Transformer.
+> **Pre-Trained Checkpoints (Zero-Setup):**
+> - **Fine-Tuned XLM-RoBERTa (EN + TR, Stage 2B):** [huggingface.co/erenalpyildirim/youtube-sentiment-xlmr-en-tr](https://huggingface.co/erenalpyildirim/youtube-sentiment-xlmr-en-tr)
+> - **Fine-Tuned DistilRoBERTa (EN):** [huggingface.co/erenalpyildirim/youtube-sentiment-distilroberta-en](https://huggingface.co/erenalpyildirim/youtube-sentiment-distilroberta-en)
+> - **Custom BiLSTM+Attention (`13 MB`) & Tuned TF-IDF+LogReg (`5.2 MB`):** Included directly under `models/`.
+>
+> Large Transformer checkpoints are automatically downloaded from Hugging Face Hub on first launch when not present locally—simply clone the repo, install requirements, and run `streamlit run app.py`!

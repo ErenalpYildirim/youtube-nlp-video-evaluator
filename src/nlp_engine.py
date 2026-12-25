@@ -23,15 +23,17 @@ FALLBACK_MULTILINGUAL = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
 MODEL_REGISTRY = {
     "finetuned_xlmr_multilingual": {
         "display_name": "Fine-Tuned XLM-RoBERTa (EN + TR)",
-        "type": "hf_local",
+        "type": "hf_local_or_hub",
         "path": FINETUNED_XLMR_DIR,
+        "hf_repo": "erenalpyildirim/youtube-sentiment-xlmr-en-tr",
         "badge": "⭐ Best Overall (Recommended)",
         "description": "Bilingual (EN + TR) Transformer adapted on human-labeled GoEmotions, TweetEval & Winvoker. Lowest false negatives on real videos (TR F1: 0.913 · GoEmotions F1: 0.740).",
     },
     "finetuned_distilroberta": {
         "display_name": "Fine-Tuned DistilRoBERTa (EN)",
-        "type": "hf_local",
+        "type": "hf_local_or_hub",
         "path": FINETUNED_DIR,
+        "hf_repo": "erenalpyildirim/youtube-sentiment-distilroberta-en",
         "badge": "⚡ Fast English Transformer",
         "description": "Lightweight fine-tuned Transformer for English videos (TweetEval Test F1: 0.691 across 12.3K comments). Faster CPU inference than XLM-RoBERTa.",
     },
@@ -110,11 +112,11 @@ ASPECT_KEYWORDS: dict[str, list[str]] = {
 
 
 def get_available_models() -> list[tuple[str, str]]:
-    """Return list of (model_key, display_name) for models ready on disk (plus fallback)."""
+    """Return list of (model_key, display_name) for models ready locally or on Hugging Face Hub."""
     available: list[tuple[str, str]] = []
     for key, info in MODEL_REGISTRY.items():
         mtype = info["type"]
-        if mtype == "hf_hub":
+        if mtype in {"hf_hub", "hf_local_or_hub"}:
             available.append((key, info["display_name"]))
         else:
             path = Path(info["path"])
@@ -147,13 +149,14 @@ class SentimentEngine:
         self.model_type = info["type"]
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
 
-        if self.model_type in {"hf_local", "hf_hub"}:
-            source = str(info["path"])
-            if self.model_type == "hf_local" and not Path(source).exists():
-                # Gracefully fall back if fine-tuned checkpoint is not trained yet
-                source = FALLBACK_MULTILINGUAL
-                self.model_name = MODEL_REGISTRY["multilingual_xlmr"]["display_name"]
-                self.model_key = "multilingual_xlmr"
+        if self.model_type in {"hf_local_or_hub", "hf_local", "hf_hub"}:
+            local_path = Path(str(info["path"]))
+            if self.model_type == "hf_local_or_hub":
+                source = str(local_path) if local_path.exists() else info["hf_repo"]
+            elif self.model_type == "hf_local":
+                source = str(local_path) if local_path.exists() else FALLBACK_MULTILINGUAL
+            else:
+                source = str(info["path"])
             self.tokenizer = AutoTokenizer.from_pretrained(source)
             self.model = AutoModelForSequenceClassification.from_pretrained(source)
             self.model.to(self.device)
