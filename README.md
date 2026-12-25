@@ -82,13 +82,15 @@ Models were trained on an NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM) using f
 | Bilingual XLM-RoBERTa (Stage 1) | 0.7194 | 0.6844 | 0.6849 |
 | **Fine-Tuned DistilRoBERTa** | **0.7121** | **0.6890** | **0.6905** |
 
-### 3. Bilingual Fine-Tuning & Data Quality Adaptation (XLM-RoBERTa)
+### 3. Bilingual Fine-Tuning & Informal-Language Adaptation (XLM-RoBERTa)
 
-| Stage | Training Corpus | GoEmotions Human Test F1 (N=4,575) | TR Winvoker Test F1 (N=5,000) | 3Blue1Brown Live Audit Negs (/497) |
-| :--- | :--- | :---: | :---: | :---: |
-| Stage 1 | TweetEval (25K) + Winvoker TR (25K) | 0.6264 | 0.9014 | 17 (3.4%) |
-| Stage 2A | +18K Auto-Labeled YouTube (Noisy) | — | 0.9043 | 27 (5.4%) |
-| **Stage 2B (Deployed)** | **+18K Human GoEmotions + EN/TR Replay** | **0.7397** | **0.9131** | **12 (2.4%)** |
+| Stage | Training Corpus | GoEmotions Test F1 (N=4,575) | TweetEval Test F1 (N=12,284) | TR Winvoker Test F1 (N=5,000) | 3B1B Pred. Neg (/497, Unlabeled) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Stage 1 | TweetEval (25K) + Winvoker TR (25K) | 0.6264 | **0.6849** | 0.9014 | 17 (3.4%) |
+| Stage 2A* | +18K Public 2025 YouTube + 6K TR | — | — | 0.9043 | — |
+| **Stage 2B (Deployed)** | **+18K Human GoEmotions + EN/TR Replay** | **0.7397** | 0.6489 | **0.9131** | **12 (2.4%)** |
+
+*\*Stage 2A achieved `0.6347 -> 0.7007` Macro-F1 on the held-out 3,000-comment AmaanP314 test split.*
 
 ### 4. CPU Deployment Optimization (Dynamic INT8 Quantization on Real TweetEval Test, N=500)
 

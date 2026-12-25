@@ -399,13 +399,13 @@ def run_stage2b_goemotions() -> None:
             h = bar.get_height()
             axes[0].text(bar.get_x() + bar.get_width() / 2, h + 0.015, f"{h:.3f}", ha="center", va="bottom", fontsize=9, fontweight="bold")
 
-    # Right subplot: False Negative Audit on 3Blue1Brown (497 comments)
-    stages = ["Stage 1\n(Baseline)", "Stage 2A\n(Auto-Labeled 1M\nNoisy)", "Stage 2B\n(Human-Labeled\nGoEmotions)"]
-    neg_counts = [s1_3b1b["negative_count"], 27, s2b_3b1b["negative_count"]]
-    colors = ["#64748b", "#ef4444", "#16a34a"]
-    bars_r = axes[1].bar(stages, neg_counts, color=colors, width=0.52)
-    axes[1].set_ylabel("Predicted Negative Count (out of 497)")
-    axes[1].set_title("Data Quality Audit: False Negatives on 3Blue1Brown")
+    # Right subplot: Predicted Negative Comments on 3Blue1Brown (497 comments — from actual measured outputs only)
+    stages = ["Stage 1\n(TweetEval + TR)", "Stage 2B\n(+Human GoEmotions)"]
+    neg_counts = [s1_3b1b["negative_count"], s2b_3b1b["negative_count"]]
+    colors = ["#64748b", "#16a34a"]
+    bars_r = axes[1].bar(stages, neg_counts, color=colors, width=0.45)
+    axes[1].set_ylabel("Predicted Negative Comments (out of 497)")
+    axes[1].set_title("3Blue1Brown Live Video Audit (Unlabeled, N=497)")
     axes[1].set_ylim(0, max(neg_counts) + 8)
     for bar, val in zip(bars_r, neg_counts):
         axes[1].text(bar.get_x() + bar.get_width() / 2, val + 0.8, f"{val} ({100*val/497:.1f}%)", ha="center", va="bottom", fontweight="bold")
