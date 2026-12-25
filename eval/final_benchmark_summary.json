@@ -1,56 +1,53 @@
 {
+  "benchmark": "TweetEval Test (N=12,284 real human-annotated samples)",
   "models": [
     {
-      "model": "Complement NB (Tuned)",
-      "tweeteval_test_f1": 0.5684,
-      "tweeteval_test_acc": 0.5662,
-      "youtube_test_f1": 0.7889,
-      "youtube_test_acc": 0.7889
+      "model": "Complement NB\n(Tuned)",
+      "test_acc": 0.5662,
+      "test_f1": 0.5684
     },
     {
-      "model": "TF-IDF + LinearSVC (Tuned)",
-      "tweeteval_test_f1": 0.6032,
-      "tweeteval_test_acc": 0.6215,
-      "youtube_test_f1": 0.7141,
-      "youtube_test_acc": 0.7222
+      "model": "BiLSTM + Attn\n(From Scratch)",
+      "test_acc": 0.586,
+      "test_f1": 0.5834
     },
     {
-      "model": "TF-IDF + LogReg (Tuned)",
-      "tweeteval_test_f1": 0.6148,
-      "tweeteval_test_acc": 0.6152,
-      "youtube_test_f1": 0.7897,
-      "youtube_test_acc": 0.7889
+      "model": "TF-IDF + LinearSVC\n(Tuned)",
+      "test_acc": 0.6215,
+      "test_f1": 0.6032
     },
     {
-      "model": "BiLSTM + Attention (Scratch)",
-      "tweeteval_test_f1": 0.5834,
-      "tweeteval_test_acc": 0.586,
-      "youtube_test_f1": 0.7555,
-      "youtube_test_acc": 0.7556
+      "model": "TF-IDF + LogReg\n(Tuned)",
+      "test_acc": 0.6152,
+      "test_f1": 0.6148
     },
     {
-      "model": "Fine-Tuned DistilRoBERTa (FP32)",
-      "tweeteval_test_f1": 0.6905,
-      "tweeteval_test_acc": 0.689,
-      "youtube_test_f1": 0.9778,
-      "youtube_test_acc": 0.9778
+      "model": "XLM-RoBERTa\n(EN+TR Stage 1)",
+      "test_acc": 0.6844,
+      "test_f1": 0.6849
+    },
+    {
+      "model": "DistilRoBERTa\n(Fine-Tuned EN)",
+      "test_acc": 0.689,
+      "test_f1": 0.6905
     }
   ],
   "quantization": {
+    "benchmark_dataset": "TweetEval Test stratified real subset (N=500)",
     "fp32": {
-      "accuracy": 0.9778,
-      "macro_f1": 0.9778,
-      "cpu_total_sec": 0.398,
-      "ms_per_comment": 4.43,
+      "accuracy": 0.696,
+      "macro_f1": 0.6957,
+      "cpu_total_sec": 5.374,
+      "ms_per_comment": 10.75,
       "size_mb": 313.3
     },
     "int8_dynamic": {
-      "accuracy": 0.9667,
-      "macro_f1": 0.9662,
-      "cpu_total_sec": 0.155,
-      "ms_per_comment": 1.73,
+      "accuracy": 0.718,
+      "macro_f1": 0.7137,
+      "cpu_total_sec": 1.859,
+      "ms_per_comment": 3.72,
       "size_mb": 190.1,
-      "speedup_x": 2.57,
+      "speedup_x": 2.89,
       "size_reduction_pct": 39.3
     }
   }

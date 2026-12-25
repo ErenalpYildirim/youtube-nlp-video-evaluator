@@ -1,18 +1,19 @@
 {
+  "benchmark_dataset": "TweetEval Test stratified real subset (N=500)",
   "fp32": {
-    "accuracy": 0.9778,
-    "macro_f1": 0.9778,
-    "cpu_total_sec": 0.398,
-    "ms_per_comment": 4.43,
+    "accuracy": 0.696,
+    "macro_f1": 0.6957,
+    "cpu_total_sec": 5.374,
+    "ms_per_comment": 10.75,
     "size_mb": 313.3
   },
   "int8_dynamic": {
-    "accuracy": 0.9667,
-    "macro_f1": 0.9662,
-    "cpu_total_sec": 0.155,
-    "ms_per_comment": 1.73,
+    "accuracy": 0.718,
+    "macro_f1": 0.7137,
+    "cpu_total_sec": 1.859,
+    "ms_per_comment": 3.72,
     "size_mb": 190.1,
-    "speedup_x": 2.57,
+    "speedup_x": 2.89,
     "size_reduction_pct": 39.3
   }
 }
