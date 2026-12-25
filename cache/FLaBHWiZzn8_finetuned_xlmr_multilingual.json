@@ -1,0 +1,4221 @@
+{
+  "video": {
+    "id": "FLaBHWiZzn8",
+    "url": "https://www.youtube.com/watch?v=FLaBHWiZzn8",
+    "title": "SON DAKİKA! Asgari ücret belli oldu! Bakan Vedat Işıkhan açıkladı #shorts #asgariücret #keşfet",
+    "channel": "Ulusal Kanal",
+    "thumbnail": "https://i.ytimg.com/vi/FLaBHWiZzn8/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (EN + TR, Stage 2B)",
+  "stats": {
+    "total_fetched": 500,
+    "valid_comments": 497,
+    "spam_filtered": 3,
+    "toxic_count": 2
+  },
+  "evaluation": {
+    "overall_score": 49.4,
+    "sentiment_score": 40.7,
+    "community_health_score": 98.6,
+    "polarization_index": 0.652,
+    "confidence_level": "High",
+    "verdict": "Polarized / Controversial",
+    "distribution": {
+      "positive": 32.6,
+      "neutral": 11.5,
+      "negative": 55.9
+    },
+    "summary_bullets": [
+      "Evaluated across 497 valid viewer comments with an overall score of **49.4/100 (Polarized / Controversial)** — 32.6% positive, 11.5% neutral, and 55.9% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.65).",
+      "Highest viewer satisfaction observed in **Explanation & Clarity** (93.8/100 across 1 mentions).",
+      "Community Health rated **98.6/100** (3 spam filtered, 2 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 1,
+      "score": 93.8,
+      "avg_sentiment": 0.876,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "asgari",
+      "count": 50,
+      "avg_sentiment": -0.161,
+      "tfidf_weight": 0.0322
+    },
+    {
+      "term": "zam",
+      "count": 44,
+      "avg_sentiment": -0.168,
+      "tfidf_weight": 0.0369
+    },
+    {
+      "term": "bin",
+      "count": 43,
+      "avg_sentiment": 0.02,
+      "tfidf_weight": 0.0385
+    },
+    {
+      "term": "olsun",
+      "count": 42,
+      "avg_sentiment": -0.137,
+      "tfidf_weight": 0.0336
+    },
+    {
+      "term": "ücret",
+      "count": 31,
+      "avg_sentiment": -0.293,
+      "tfidf_weight": 0.0237
+    },
+    {
+      "term": "allah",
+      "count": 28,
+      "avg_sentiment": -0.142,
+      "tfidf_weight": 0.0242
+    },
+    {
+      "term": "asgari ücret",
+      "count": 26,
+      "avg_sentiment": -0.234,
+      "tfidf_weight": 0.0195
+    },
+    {
+      "term": "artık",
+      "count": 21,
+      "avg_sentiment": -0.184,
+      "tfidf_weight": 0.0205
+    },
+    {
+      "term": "seçim",
+      "count": 18,
+      "avg_sentiment": -0.409,
+      "tfidf_weight": 0.0158
+    },
+    {
+      "term": "bile",
+      "count": 16,
+      "avg_sentiment": -0.164,
+      "tfidf_weight": 0.0145
+    },
+    {
+      "term": "bunu",
+      "count": 15,
+      "avg_sentiment": -0.14,
+      "tfidf_weight": 0.0155
+    },
+    {
+      "term": "güzel",
+      "count": 14,
+      "avg_sentiment": 0.495,
+      "tfidf_weight": 0.0153
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "01:30",
+      "seconds": 90,
+      "mentions": 1,
+      "avg_sentiment": -0.002
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Çok rahat çok profesyonel",
+        "likes": 0,
+        "score": 0.9888,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Ekmek yarın 30 tl olacak hayırlı olsun teşekkür ederiz 😂😂😂😂",
+        "likes": 0,
+        "score": 0.9879,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Çok verdiniz ya teşekkür ederiz",
+        "likes": 5,
+        "score": 0.9875,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Kira 30 asgari ücret 36 bop projeimiz harika 😅",
+        "likes": 0,
+        "score": 0.987,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Asgari ücret yaşanabilirlik seviyenin en üst sınırda oldu teşekkür ederiz",
+        "likes": 0,
+        "score": 0.9826,
+        "label": "positive",
+        "date": "2026-12-23"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "Yazık ya çok yazık enkazından  40 bin yapsaydınız çok yazık çok",
+        "likes": 3,
+        "score": -0.9929,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Benim teklifim 4 saat çalışalım\nYazık yazık",
+        "likes": 6,
+        "score": -0.9926,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "yazık valla yazık yani Allah korkusu ve vicdan sahibi olan birinin bu parayla asla geçinilemeyeceğini bilir",
+        "likes": 0,
+        "score": -0.9907,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Yazık çok yazık Müslümanız diye geldiler halkın destegını alıp halkı hakkı herşeyi yok ettiler",
+        "likes": 1,
+        "score": -0.9904,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Asgari ücret li işçilere bunu mu hak gördünüz yazık be",
+        "likes": 67,
+        "score": -0.9893,
+        "label": "negative",
+        "date": "2026-12-23"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "200-300 bin TL maaş alanlar asgari ücreti belirliyor",
+        "likes": 744,
+        "score": 0.1839,
+        "label": "neutral",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Mevlam 7 cektinizi asgari ücretle geçinmeye muhtaç etsin",
+        "likes": 738,
+        "score": 0.2382,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Sandıkta görüşürüz",
+        "likes": 319,
+        "score": -0.7764,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "8 bin lira zam geldi ev sahibi 25 bin lira olan kirama en az %25 koysa 8 bin zaten gidiyor diğer gelen zamları neyle karşılayım la",
+        "likes": 297,
+        "score": 0.037,
+        "label": "positive",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "İktidarı muhalefeti bütün siyasetçiler lüks içinde yaşarken biz geçinemiyoruz..!500bin tl maaş alanların 36bin tl maaş alanları yönettiği ülkede kimse adaletten bahsetmesin..!",
+        "likes": 285,
+        "score": -0.8572,
+        "label": "negative",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "200-300 bin TL maaş alanlar asgari ücreti belirliyor",
+      "likes": 744,
+      "label": "neutral",
+      "score": 0.1839,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ve biz bunlara 400.000 tl maaş veriyoruz.",
+      "likes": 124,
+      "label": "neutral",
+      "score": -0.0365,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İktidarı muhalefeti bütün siyasetçiler lüks içinde yaşarken biz geçinemiyoruz..!500bin tl maaş alanların 36bin tl maaş alanları yönettiği ülkede kimse adaletten bahsetmesin..!",
+      "likes": 285,
+      "label": "negative",
+      "score": -0.8572,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Öyle bir konuştuki dedim 66 bin olacak dalga geçer gibi bu devirde 36 bin neye yeter geçmiş olsun",
+      "likes": 29,
+      "label": "negative",
+      "score": -0.6164,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Mevlam 7 cektinizi asgari ücretle geçinmeye muhtaç etsin",
+      "likes": 738,
+      "label": "positive",
+      "score": 0.2382,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok fazla oldu sanki bu ne ya bir bekar geçinemez bu maaşla ki evli olanlar benim  gibi birde kira daysa Allah'ım yardımcımız olsun",
+      "likes": 26,
+      "label": "negative",
+      "score": -0.8473,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "8 bin lira zam geldi ev sahibi 25 bin lira olan kirama en az %25 koysa 8 bin zaten gidiyor diğer gelen zamları neyle karşılayım la",
+      "likes": 297,
+      "label": "positive",
+      "score": 0.037,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yaşattığınızı yaşamadan ölmeyin inşallah..",
+      "likes": 22,
+      "label": "positive",
+      "score": 0.8946,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Herkes seçim gelsin diyor yine aynı yere oy atıyor ben bu millete inanmıyorum.",
+      "likes": 245,
+      "label": "negative",
+      "score": -0.9284,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kiraları asgari ücretten daha yüksek",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.6366,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yaşattığınızı yaşamadan ölmeyin",
+      "likes": 68,
+      "label": "positive",
+      "score": 0.2382,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bırakın gardaş gitmeyin işe 1 ay bakalım açlıktan ölecekmiyiz gitmeyin abi",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.986,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yapılan zam önemli değil önemli olan alım gücü 100 binde olsa herkes ona göre zam yapacak bu sistem değişmeli başka çare yok.",
+      "likes": 65,
+      "label": "negative",
+      "score": -0.2405,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Başkan 25 kira +fatura asgari ücret tutuyor zaten",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.1917,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kendilerine 100 Bin TL zam alacaklar bize 8 bin TL nasıl bir iş",
+      "likes": 62,
+      "label": "negative",
+      "score": -0.6957,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şimdi ne oldu yani öneli ölçü neydiki",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.14,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah çarpsın seni gördükçe dmarlarımmm tıkanıyoooo önemli ölçüde ne yapmışlar …",
+      "likes": 109,
+      "label": "negative",
+      "score": -0.7307,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "500 bin lira maaş alıp 36 bin lira adalet in batsın",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.309,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandıkta görüşürüz",
+      "likes": 319,
+      "label": "negative",
+      "score": -0.7764,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yemin ediyorum dalga geçiyor bunu açıklarken",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.5992,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Devlet üst kadrosundakiler de asgari ücret alsın !",
+      "likes": 54,
+      "label": "negative",
+      "score": -0.2895,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Milet vekillere ne kada zam oldu ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0503,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandıkta tekrar görüşek",
+      "likes": 211,
+      "label": "negative",
+      "score": -0.5233,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Önemli ölçü derken nasıl oluyor",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0819,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ERKEN SEÇİM ŞART",
+      "likes": 53,
+      "label": "negative",
+      "score": -0.9329,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun insan utanır bunu açıklarken",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9334,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "300 500.000 alanlar halkın büyük çoğunluğu 36000 veriyor ne güzel dünya",
+      "likes": 29,
+      "label": "positive",
+      "score": 0.8849,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İnsanlarla dalga geçiyorlar kiralar 40.000 50.000 TL gelmişler 36 binden bahsediyorlar",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.184,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok korktum ama 1 i duyunca içim rahatladı, 1 olmasaydı ne yapardık yaaa,\nİnşallah 1 TL ye muhtaç kalın",
+      "likes": 24,
+      "label": "positive",
+      "score": 0.9014,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "üstündeki takım elbise fiyatı asgari ücretin  kaç katıdır merak ettim...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5425,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücret li işçilere bunu mu hak gördünüz yazık be",
+      "likes": 67,
+      "label": "negative",
+      "score": -0.9893,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hiç bir kanalda asgari ücretle ilgili haber göremiyoruz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9015,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşurken sanki atomu parçalamış gibi konuşuyor mübarek",
+      "likes": 159,
+      "label": "positive",
+      "score": 0.888,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunu hangi halk ile belirlediniz merak ediyorum",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1086,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari sadaka açıklandı.",
+      "likes": 32,
+      "label": "neutral",
+      "score": 0.019,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne ben nede ailemden akrabadan bir tek oy alırsanız bizlere yaziklar olsun.",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.7808,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "MİLLETVEKİLLERİ NİN, BAKANLARIN, ASKERİ ÜÇRETİ BELİRLEYENLER NİN, MAAŞLARINI DA, BİZ ASKERİ ÜÇRETLİLER BELİRLESİN",
+      "likes": 41,
+      "label": "negative",
+      "score": -0.9034,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim istiyoruz",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.1302,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah bildigi gibi yapsin nasil gecinecez",
+      "likes": 166,
+      "label": "negative",
+      "score": -0.5237,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "O sondaki 1 lira olmasa nasıl geçinirdik",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3589,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ooo çok yapmışsınız aferin size",
+      "likes": 51,
+      "label": "positive",
+      "score": 0.5582,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah sorsun sizden",
+      "likes": 57,
+      "label": "negative",
+      "score": -0.5756,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Neye göre kime göre",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2492,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Vergi dilimini hiç ağızlarına almıyorlar..3 ay sonra para çöp oluyo",
+      "likes": 25,
+      "label": "negative",
+      "score": -0.8688,
+      "date": "2026-12-23",
+      "is_toxic": true
+    },
+    {
+      "text": "Sürünmeye devam ediyoruz",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.1269,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Aclık sınırı altında asgeri ücret",
+      "likes": 24,
+      "label": "negative",
+      "score": -0.8107,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne güzel anlattı çalışanımızı enflasyona ezdirmeyeceğiz denge seviyesi dedi 36. Bin 521 dedi makam arabasına bindi gitti 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7067,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık sınırının yine altında.. Korkunç,çok korkunç.",
+      "likes": 78,
+      "label": "negative",
+      "score": -0.9485,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Emekli maaşları ne olacak bakalım.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0946,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "takas sistemine geri dönelim \n\n36.521 olmuş",
+      "likes": 29,
+      "label": "positive",
+      "score": 0.4163,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Dün cebiniz delikti, bugün büyük servet var  Yiyin kardeşim yiyin, altın kapta yemek var Dün aç köpeklerdiniz, bugün yağlı göbek var\"",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1813,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir ülkede açlık sınırı 40 bin yoksulluk 60 bin naslı bir vijdan",
+      "likes": 65,
+      "label": "negative",
+      "score": -0.7539,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Masallah ...........",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0117,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok değil,daha cebe girmeden,yarın sabah harekete geçerler..(Marketler,faturalar,ev sahipleri,akaryakıt,fastfoodcular ve diğerleri)",
+      "likes": 15,
+      "label": "neutral",
+      "score": 0.1407,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayır şunu anlamıyorum o 1 lira ne abi 1 liranın kıymeti mi var sakız vermiyorlar artık o paraya bide küsüratlı yapıyorlar sjdjajsjajsjd😂😂😂😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9325,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim gelsin Bi an önce.",
+      "likes": 131,
+      "label": "negative",
+      "score": -0.0467,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "🎉🎉🎉",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0888,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Secimde o sandıgın içine ne atacagımı cok ıyi biliyorum",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.7073,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tepki göstermek için neyi bekliyoruz anlamadık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8741,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim gelsin artık bunlarla olmuyor",
+      "likes": 53,
+      "label": "negative",
+      "score": -0.5104,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlardan 5-10 tanesi asgari ücret almış olsaydı şuan asgari ücret açlık sınırının çok çok üstünde olurdu.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6493,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Dünya bizi kıskanıyor",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.3299,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazık ya çok yazık enkazından  40 bin yapsaydınız çok yazık çok",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9929,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tassak geciyorlar oyuda aliyirlar yetmez ama EVET",
+      "likes": 25,
+      "label": "negative",
+      "score": -0.0805,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne dedi ne dedi 😅😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2629,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yani sürünün diyor",
+      "likes": 14,
+      "label": "neutral",
+      "score": -0.033,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Arka komşumuz geçim nedeniyle kendini intihar etti bunun cevabını verebilir misiniz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7397,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücret değil market pazar fiyatları belirlenmeliydi.. piyasa zam gelmeden zamını koydu .",
+      "likes": 10,
+      "label": "neutral",
+      "score": 0.0021,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Aynı  dünyada yaşamıyoruz  galiba  gerile gerile  anlatıyor  36 bin tl   önemli  bir artış diyor  ya 😂",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6839,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "bu millete müstehak",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.0683,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şimdi şuna çok şey derdimde neyse degmez",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.6387,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yarim gun calisma yeterli  bu fiyata",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.9412,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne dedi ne dedi😂😂😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3326,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun",
+      "likes": 16,
+      "label": "negative",
+      "score": -0.9552,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Agam bizlen egleniiiiy",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7994,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun\n.....",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.962,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok güzel tespit etmişsiniz😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9154,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "1 TL olmazsa olmaz zaten resmen milletle dalga geçiyorlar",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.47,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Temmuz da zam olur heralde",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0209,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Marketlerde zamlar bu akşamdan başladı",
+      "likes": 6,
+      "label": "neutral",
+      "score": 0.0956,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kiralarinada yüzde 30 zam var ne anladım bu işten",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4149,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık sınırın altında uyanın ya",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.7148,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sağolsunlar lütufta bulundular",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8945,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "yazıklar olsun",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.972,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Dalga 🌊 geçiyor lar😢😢",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5779,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu kimla",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5549,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sadaka veriyorlar.",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.5109,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Artık sinemaya, tiyatroya, konserlere rahat rahat gideriz.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7873,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlar şaka mı yapıyorlar bide çıkıp utanmadan açıklıyorlar Allah ıslah etsin",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.3289,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Oooooohhhhhh ben bunu söylerken gülesim gelirdi. 😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9193,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yüzleri kızarmaz, vicdanları sızlamaz. Nasıl rahat! Allah bu milleti kurtarsın.",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.8141,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kiminle müzakere yaptınız acaba",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.121,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Benim teklifim 4 saat çalışalım\nYazık yazık",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9926,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açıklanmasada olurduuu",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0261,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlar vatandaşın hayrına hiçbirşey yapmaz umut katilliği yapıyorlar",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.9866,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok  kibar  bir  oğlan ya😅",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8771,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gulerek soylemesi ilginc",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.2764,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vay be ne paraymış harca harca bitmez şimdi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.764,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gelmeden uçtu zaten😢",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.6777,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Verilen zammı doğalgazla elektirikle iki katı geri aldıklarına göre demekki zam yapmasalar elektirik dogalgazda zamlanmasa biz daha karliyiz 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7698,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Baya gayret etmişiniz",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.1351,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Umutlarım tükendi",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7702,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun size",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.9472,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "çok bile vermişler ben olsam 30 bin yapardım nasıl olsa milette hiç bir şeye sesetmiyor :D",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5817,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Dengeli artışı maaşlarınizda uygulayın.",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.772,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kira 35 bize ne kalyor anamadim",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1173,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçime ne kadar kaldiii",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.5603,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Levent kırca aklıma geliyor hep😂",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7706,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne saygisi ya allah askina bu nedir saka gibi  adam okurken gulecek gulemiyor",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.8334,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunu acıklamaya ben insan olaraktan UTANIRDIM UTANIRDIM UTANIRDIM",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.815,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizlere müstahak bunları bu duruma getiren biziz",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.7145,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vallahi billahi para versen çıkıp asgari 36500 oldu diyemem. Utanırım asgari ücret hazretleri gögsünü kabartarak söylüyor komedi 😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7941,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok verdiniz ya teşekkür ederiz",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9875,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazık çok yazık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9851,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hakkım haramzıkkım olsun hepinize",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9022,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık sınırı nedir onu açıklayın.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.134,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ben yaşamak istemiyorum artık",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9711,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Diksiyon shshhs",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6686,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok büyük bir artış yapmışlar gibi açıklama yapıyor  insan bunu açıklamaya utanır",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.1754,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kiraları 25.000-30.000 bin olmuş. Nasıl geçinecek bu insanlar.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3072,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah bunları bildiği gibi yapsın.",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.235,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "niye o kadar çok verdiniz fon hgs bugday dan azmı çaldınız",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9075,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "acil erken şeçim gerekli bıçak kemiğe dayandı",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.7195,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "1 lirayı banka nasıl verecek laa 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4236,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu millete çok bile bu millet hakediyor seçmeseydiniz arkadaş",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.6603,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yediği önünde yemediği arkasında olanlar asgari ücret belirtiyorlar",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0059,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kardeşim hiç vermeyin dilenciye sadakamı veriyonuz",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9873,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8873,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "HARÇA HARÇA BİTMEZ \nACİL  ERKEN  SEÇİMMMM\nSANDIKKKKKKK",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9299,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Artık zamları 10 katı yapıştırırlar",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.2195,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçimde görüscez",
+      "likes": 33,
+      "label": "negative",
+      "score": -0.8251,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "15 kişi toplandılar 7 milyon kişi hakkında karar verdiler",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0327,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sokaklar bomboş😡",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7576,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu durumda Enflasyona ezilmemiş mi oluyoruz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3967,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hak ettik 🎉",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.493,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Artık kimse evlenmeyi falan düşünmez herhalde çocuğuda milletvekilleri işverenler birde sendika başkanları yapsın asgari ücretliye katkılarından dolayı sevinsinler",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2486,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çerez parası",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.0214,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Daha cebe girmeden şimdi her şeyi %100 zam gelir",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8286,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Halk ayaklanmali artık yeter yeter",
+      "likes": 39,
+      "label": "negative",
+      "score": -0.0854,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Memura bir yılda 3 yakın zam yapıldı işçiye gelince zor günler desene",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4011,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir ay harcarlar bakanlık",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.6221,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vay be ne de güzel kibarca konuşuyor çok güzel destek vermişler helal olsun 😅",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9756,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Artik ipin ucu kacti milleti ganyana getircekler bu gidisle",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.8755,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hahaha denge seviyesini yukarı taşımak dedi 36 k ya 😂😂😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9103,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandıkta görüşecegiz",
+      "likes": 26,
+      "label": "negative",
+      "score": -0.4406,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Dağ fare doğurdu 🤣🤣",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4258,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok vermişler",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.188,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gayet güzel",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9815,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kadar da kibarca anlatıyor ama sana kabaca diyorum 2028 de defolup gideceksiniz ...",
+      "likes": 39,
+      "label": "negative",
+      "score": -0.4294,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Niye boşuna toplanıyorsunuz ki, enflasyon oranında artış yaptınız...ekstra ne verdiniz ki...önemli derecedeki artış tam olarak nedir",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9032,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim gelecek",
+      "likes": 6,
+      "label": "neutral",
+      "score": 0.0052,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂😂😂😂😂😅😅😅😅😅😅",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3459,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Secim zamani insanlarin aklini kullanmasini istiyorum",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.2451,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Erken seçim istiyoruz hemen şimdi",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.5719,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçimde görüşürüz",
+      "likes": 19,
+      "label": "negative",
+      "score": -0.154,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂size söylemek istediklerim içimden geçenleri tahmin bile edemezsiniz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7556,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazklarolsu",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.8793,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok iyiçok iyi seçimlerde görüşürüz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8451,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Boyunuz devrilsin",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.8726,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ben olsam o rakamı açıklayamazdım...!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.035,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gidin yeter başkanınızı partinizii alıp gidin",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9292,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bolbol harcarız artık😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5436,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ölümde varrrrrr",
+      "likes": 15,
+      "label": "neutral",
+      "score": -0.3719,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sadaka veriyorlar",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7619,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "HAKKIM ZEHİR ZIKKIM OLSUN BU HÜKÜMETE , OY MOY YOK",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.5143,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vaaa 😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3304,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Önemli derecede dedi 😂😂😂😂",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.5033,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Cok ama o Maas yasadık 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4433,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah meclistekileride asgari ücretle geçinmeye muhtaç etsin inşallah",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.8571,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Herkes sandıkta gorusecez demiş sandıkta yine onlara verirsiniz oyu😂",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.7428,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Verin yetkiyi görün etkiyi demiş şair.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3667,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hırsızlar çalar vermez",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.9761,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayırlı olsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8431,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Erken seçim olsun",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.1447,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "En az 40000 bekliyordum ben olmadı bu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5025,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Neyseki ak partinin son senesi rabbime şükürler olsun ki",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.3088,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçimde böyle topgibi konusturacaz devam edin sandığa az kaldi",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9772,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Öyle güzel anlatım şekli varki 100 bin diyecek sandim😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8756,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah emeği geçen herkesten sorsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6434,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yüzde 31 olursa anlarlar dalga geçtiğimizi en iyisi yüzde 30.08 yapalım..",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7195,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kaşıkla verip, kepçeyle alıyorlar. 😮",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4929,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "640€ yani 😅😅😅",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2893,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tabii onunla beraber yeni zamlarda kapı da, yani sevinsekmi üzülsek mi bilemedim 😕",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0668,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Her zamanki gibi geçirdik diyor ama rahat olun gene iyi geçirdik diyor",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2571,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok rahat çok profesyonel",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9888,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayırlı, uğurlu olsun...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.94,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tespit etmişler bu parayı verirsek aç kalmazlar demişler",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1966,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Günlük 266 öyle mi",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0492,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tok açın halinden anlamaz 600 bin alan bilmez yazık yaa",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9791,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36mi dedi hersene 8bin koydular vay be ne hale geldik",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8756,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "8 bin tl zam  artık her şeye yağmur gibi zam yağar",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4991,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu Açıklamayı şahsım devleti sahibi neden açıklamadı?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0169,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bakalım kendilerine ne kadar zam yapacaklar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5695,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "kiralara zam gelmesin ama denetim gelsin artık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1118,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "asgari ücret tespit komusyo 'nun maaşlarını açıklanmasını istiyorum.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0227,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bol bol harcayalım😂😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7333,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücretin ne kadar olduğu önemli mi  ocak itibari ile herşey asgari ücret oranın da zamlandıktan sonra?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0038,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok mu almuş sanki teşekkürler millet vekilleri maaşları kaç oldu merak ediyorum",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.947,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kadar da nazik ve kibar konuşarak halkı söğüşlüyorsunuz ayy kıyamam size nazik adamlar sizi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.821,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Halka açık yap",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6608,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dedi  sarar özel seri takım elbiseli abim",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9284,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Önemli ölçüde artırma kararı almışlar😂😂😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6391,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O 1 lira varya O 1 lira....",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0627,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu hayat şartlarinda çok düşük ,seçim istiyoruz",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8491,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "sanki yapay zeka konuşuyor…\n\nÇok düşündüğünüz için sağol",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8849,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Derin devlet ne yapıyor bunlar kendi ayaklarına sıkıyor",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9536,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazık olmuş kira 30bin asgari ücret 36 😂😂😂  ağam eyleniyo bizle😅😅😅",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9259,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sayın garıban arkadaşlarım artık zam üstüne zam yaparlar verdıklerı zamı bizden gerı mıslıylen alırlar hayırlı olsun hepımıze😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4228,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Benim kiram 35 bindi zamla birlikte \n45 olur\nBari zam yapmasınlar:(",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9043,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizimle kafa buluyorlar",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4784,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ohhhhhh artık fiyonk makarnadan cubuk makarnaya geceriz gari 😂 yansin tencere 😂 ee tabi gaza birşey kalirsa 😵‍💫",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2783,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yine Çalışanları enflasyona ezdirmediniz.Bravo...Kira 30 Bin TL .Geriye kalanı Harca harca Bitmez.......",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8329,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Desteği çalışana ödeyin tokluk sınırı olmayan patronlara değil",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5496,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "🤣🤣🤣",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3614,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "21 lira ne?  İnsanlarla resmen alay ediyorlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2949,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık sınırınıda açıklayın",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3918,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Koskoca Devlet Esnaf a rica da bulunuyor fahiş fiyat zamlarından 😄",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7021,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "%30,087 😂😂😂 Neyse.Şimdi ev sahibi geçirir %75 i",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6774,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah hepimizin belasını versin",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4785,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Maşallah askeri ücret gelmeden  bindirmeler geldi  Diyarbakır'da  2 gün önce aldığım tavuk  89 TL kilosu bugün alimdedim kilosu 136 TL yazıklar olsun yazıklar olsun daha nediyeceyiz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9188,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah bereket versin hayırlı olsun inşaallah",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9184,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kadar kibar konuşuyor, kibar kibar geçiriyorlar 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2897,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36 bin 521 lira olmuş tur",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7011,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah asgari ücretle çalışanların yardımcısı olsun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6862,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kiraları 20bin 30bin insanlar nasıl gecinecekk açıklar msjniz benim kafamn  anlamiodaaaaa çoluk çocuk ne yicekk.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9006,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bumu önemli ölçüde artan zam😢😢",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6972,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kadar zam okadar oy bekleyin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8407,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Soğan ekmek yiyenler nerde?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0323,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Valahi çok ben olsam bu miklete 17.den devam ederdim 🎉😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8536,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Belirliorrrusss",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2672,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Dengesiz kişiler hazırlamış olsa gerek",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9116,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Emeği geçenlerin Allah belasını versin.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6094,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İstifa",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.3501,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "geçen senede böyle olmuştu 18 lirayken kira 5 7 gidiyordu simdi 28 iken şuan en kötü kira 15k siz hesap edin şimdi 25 30 çok rahat olcak erken seçim şart srtık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.704,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben 22 yaşında bir genç kardeşiniz olarak yorum yapmak istiyorum. Benim umudum bitti, ilk fırsatta yurt dışına gideceğim, Allah memleketimde kalan ve hayat mücadelesine burada devam edecek olan kardeşlerime ve abi ablalarıma açık baht ve hayat nasip etsin inşallah.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8673,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah bırakmasın hakkımızı",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8403,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne asgari ücret artsın nede diğer fiyatlar yükselsin biz bi ayarda kalalım olmuyormu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3228,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok şükür teşekkürler emeği geçen herkese iyi bi zam",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9794,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayırlısı be gülüm :))",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandığı Görsem Seçime koşacağım \nSandığı GÖREN varmı😂😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0358,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ALKIŞ SESİ DUYULMADI BUDA BİR UMUTTUR",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8899,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çocuğa doktor gözlük yazdı 30 bin ssk 150 lira karşılıyormuş bı asgari ücret gözlüğe gitti bu ay",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Emekliye de ancak bunun gibi bişey verecekler. En fazla %30 olur herhalde, refah payı diyerek de 30 bine tamamlarlarsa hiç şaşırmam.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2918,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vavvvvv 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5345,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "bu fiyat için çok düşündülermi rakamlar çok komik millet aç gezicek heralde",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0867,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "8 bin için kaçkere toplanıyorsunuz",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.029,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık sınırının altında denge seviyesi adına birde 2270 lira destekleme yapıyorlarmış 😮",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6818,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sayın bakanda 36.521 tl maaş alsın",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.2587,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Harca harca bitmez🤣",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1234,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ya bir de bereketi bol olsun diyor. ey allahım ya",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3814,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok kibarsın",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3459,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kim bizim hakimiz yiyorsaa Allah beter wtain onlaro",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7433,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Herkes seçim istiyor ama hep aynı parti kazanıyor. Bu arada benim maaşım asgari ücret değil 🤣🤣🤣",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3453,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "milletin iradesi bir olup haddini bildirmeli bu soysuzlara milletin iradesiyle o koltuklarda olduklarını unutmuşlar belli ki ama hiç birsey milletin iradesinden daha güçlü degil",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8401,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hakkımı kim yiyorsa  helal etmiyorum..",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9429,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne güzel işte bozdurup bozdurup harcayın hiç şikayet etmeyin",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7198,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Millet kimin umurunda",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5338,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "YAZIKLAR OLSUN!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.148,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Okkalı zamlarıda basarsınız şimdi bizede  9 10 saat patronun bastığı yetmez bide köprü altlarında bastırırız ek mesai olarak",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8115,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "asgari ücret demeyin şuna açlık sınırının altındaki ücret deyin..",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.866,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu millete bu bile fazla 😅",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4206,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok kibar beyi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9359,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu kabul edilemez kira 30 bin 20 bin 17 bin nasıl olacak",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9568,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hırsızlık yolsuzluk yapın diyorlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9345,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah halkına adaletsiz bir şekilde davranın belasını versin kahretsin utanmazlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9713,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok büyük bir artış sağladı",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7763,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "67 tane popayes xl menü",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0142,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Insallah bu ucreri belirleyenler de bu maasa muhtac olsun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8361,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sağanak gibi yağacak şimdi zamlar üstümüze üstümüze",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7759,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Biz yediğimiz ayazı, sandık ta unutmayacağız.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.735,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36 bin ye ye bitme artık 😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7046,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "O sandık varya o sandık...",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3473,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vatan  Millet   Sakarya   Sen  neden   asgari  ücret  almıyorsun  evladım😢😢😢",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9281,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ah canım ne güzel konuşuyo",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0534,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Haziranda tekrar 2. zam yapacaklar kesin.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2581,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunu bulamayanlarda var",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5616,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Türkiye bitmiş hali asgari ücret diyor 💔",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7909,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çoktur loo",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.048,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu sene kimsenin umurunda olmadı bunu farkettim.. artık umut bitti ülkede",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9131,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu konuşmayı yaparken hiç utanıp yüzleride kızarmıyor o kadar alışmışlarki",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.2822,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Süper. Bu millete çok nbile.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9457,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.439,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kira 32 bin TL",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4867,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu millete çok bile helal olsun🎉🎉",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7206,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kira 30 asgari ücret 36 bop projeimiz harika 😅",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.987,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücrete zam geliyor , her şeyede zam geliyor ürünlerin de fiyatı artıyor değişen bişi yok devam",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.1606,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Marketi sahipleri asgari ücreti belirleyip sonrada ürünlere zam yapıp tekrar elimizden alıyorlar bizi soyuyorlar imdattt",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9828,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "akıllı insan zam istemesin alım gücünü arttirin desin....",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0397,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizim dilimizin alıştı bir cümle varya fakirliğin gözü kör olsun diye insanın dili dua dır gerçekten fakirlerin gözü kör oldu görmüyorlar gerçekleri artık fakir ve zenginlerin gözünü gönlünü aç yarap diye dua edelimki uyumaya devam etmesinler bu bir gerçek malesef",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9095,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "8 bin lira zam ne arkadaş hiç utanmanız da mı yok.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5448,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "yillik enflasyon neyse gelen zam ayni  eksik zaten olamaz fazlada vermeyecekseniz  neden toplantilar yapilip da gundem meşgul ediliyor   enflasyon neyse zam odur deyin  bitsin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7012,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kirası 5900 olduğuna göre",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.515,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İnsanlar ne kadar muhtaç fakir birakilirsa o kadar daha iyi yönetilir",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0364,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bazen insan sadece yaşamak istemiyor; emeklerinin karşılığını almak, sevdiği kadınla bir yuva kurmak, akşam işten döndüğünde kendi evinin kapısını açmak, arabasına binip ailesiyle güzel yerlere gitmek istiyor.\nAma insan geleceğini düşündüğünde korkuyor. Yıllarca çalışacak, yorulacak, hayallerinden vazgeçecek ama belki de bir evin peşinatını bile biriktiremeyecek.\n2035 yılında 45 yaşına gelmiş, hâlâ kirada oturan, evlenmek için ekonomik şartların düzelmesini bekleyen biri olmak istemiyorum.\nBen lüks bir hayat istemiyorum. Bir evim, bir arabam, sevdiğim bir eşim olsun. Akşam eve geldiğimde huzur bulayım. Çocuklarım olursa onlara güzel bir gelecek sunabileyim istiyorum.\nİnsanın hayalleri bu kadar büyük olmamalı. Ama ne acı ki bazen insanın en sıradan hayalleri bile ulaşılması zor bir lükse dönüşüyor.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3219,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yine secim olsun yine kazanırlar bu millete hak",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.5026,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu halkımız olduğu sürece bunlar istediği gibi at koştururlar bide çıkmış halkla alay ediyor",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.98,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Harca harca bitmez",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9466,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sokaklara inmek lazım",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7573,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne güzel konuşuyor iki gözümün çiçeği 🤗🤗",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9235,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9552,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim seçim seçim....",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0839,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sendikaların bir halta yaradığı yok",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9091,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadaşlar önemli olan asgari ücretin 50 bin olması değil. Enflasyonun olmaması. Bunu anlayıp savunduğunuz gün birşeyler değişir",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5163,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "OH FAZLA BİLE 2BİN TL YE İNSİN OHHH😊",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5342,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9552,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Askeri ücretlinin alınterinden alınan vergilerle maaş alanlar nasıl askari ücreti belirlemişler. Askerî ücretlinin denge seviyesini derken size çay kaşığı bize kepçe ile çalışanların Çebi para görmeyecek bizim bos kaśalari dolduracaz diyor.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.795,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "A🎉🎉🎉🎉🎉🎉🎉🎉",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1336,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Böyle müjdeli haberleri başkanımız verirdi.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2387,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadaşım ne ye göre belirliyonuz  kira 20 bin tl kira telefon elektrik dogalgaz su , mqrket",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3944,
+      "date": "2026-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yüzbin olması lazım en az kiralar olmuş35bin Allah' millet e yardım etsin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2494,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev kirasını bununan öderiz geri kalanında  başka işe girer geceleri çalışır öyle öderiz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1634,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bak önemli ölçü diyor ooooooo ne zam be her ay yarısı kenara kalır oh be",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7487,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "iyi bişey olsa diğer\ni açıklardı :D",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7088,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ev sahiplerine gidecek maaş belli oldu",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.2684,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Abi bu adm niye kerimcan durmaz gibi konsuyor",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9664,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Müthiş bir zam bence fazla bile olmuş",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8342,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yine devam yine devam elimizde mızrak götümüz de yaprak gezmeye yine devam",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6632,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bayaa  Önemli ölçüde artırmışsının tebrikler",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8385,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ağam bizimle eğleniyir...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5792,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Birde çok şey bahşet misler gibi konuşması yokmu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1658,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Resmen insanlarla dalga geçiyorlar heŕsey ortada ey insanlar uyanın",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.954,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9552,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şükür edin diyor şükretmeyi öğrenin diyor anlayacağınız",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8318,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Harca harca bitmez ..",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8534,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ekmek yarın 30 tl olacak hayırlı olsun teşekkür ederiz 😂😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "En az 46 olmalıydı hata yaptınız",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9554,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçimde görüştürmek üzeri",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3938,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "3 market ve bankaları kapatın..faiz yüksek ödeyemiyoruz..",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8432,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Üniversite okuyup ,staj zorunlu kılıp asgari ücret verip yıllar geçiyor başka bir yerden başlayıp asgari ücret veriliyor nedeni iş bilmemek  mı yoksa okumak mi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6883,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Siz bunu açıklarken gelen zamları gördünüzmü acaba daha elimize almadan zamlar başladı ben bunlara suç bulmam bizim milletimize gözü doymaz fırsatçılara suç bulurum",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7077,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Mart ayında erir gider margarin gibi 😮",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4538,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayırlı olsun harca harca bitmez 😊",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.264,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizim halkda o dik duruş yok. Millet olarak çobana alışmışız oy verdiklerimiz bize açlık sınırının altında yaşamayı layık buluyor ve biz hala particilik altında alkışlıyoruz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5736,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "O zam mı sımdı😂 isveren once kendı gecınmeyı denesin o para ıle kıra da odesın",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1371,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açlık siniri39508.😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3284,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂😂Gül geç !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1612,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "yazık valla yazık yani Allah korkusu ve vicdan sahibi olan birinin bu parayla asla geçinilemeyeceğini bilir",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9907,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İnşallah millet bu defa sandıkta bunlara haddini bildirecek, böyle rezillik olmaz. Açlık sınırının altında asgarî ücret belirlemek ne demek ya? Bunlar milletin aklı ile resmen alay ediyor.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0609,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Önemli ölçüde attırma kararı aldık deyip aclik sinirinin altında kaldı 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0009,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şimdi bu makarna yeyenler varya nasıl gülüp oynuyor lar  bunlar halkı sömörlemeden başka ne yapıyorlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.848,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İş adamları ile müzakere ediyorlar sadece....!!!!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4697,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "100 bin olsa ne  600 bin olsa  ne  900 bin olsa ne  fark etmeyecek arkadaşlar  yine bizi silkecekler",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7077,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Az önce asgari ücretle çalışan bir arkadaşıma dedim Yeter Allah devletimize zeval vermesin dedi. İşte bu yüzden bende diyorum ki \"hak ediyoruz\" sultanım yetmez 2 fil daha gönderin biz bunu hakediyoruz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2408,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Levent kırca buna zamcik derdi, seneler geçse de hala aynı mirası sürdürüyorlar.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3599,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "22 Aralık 2026 asgarî ucret 175 adet Tuborg extra alıyor.Sükür.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1601,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Rahmetlik Erbakan geldi aklıma yıl 1995 %/100 yapmıştı zam mekanı cennet olsun ❤❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0032,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlarda kızarma ve terleme olayı yok galiba. Yüz de yok ki % lik hesabı da yapamıyorlar! İnşallah bu paralara yaşamak zorunda kalırlar...",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yıllık enflasyon orarininda zam yapmışlar ekstra zam verilmemiş bir yıl bekle ekstradan zam verme asgarî ücretli seçimde sandık önüne gelecek ona göre oyunu kullan",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7929,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal kazanç zor",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9325,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Eee hani arttırma",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.845,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok bile 36",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2908,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazıklar olsun ne diyim",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.959,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Açıklamalar sonrası tüm etiketler yarın değişmiş olacaktır. Marketler zamlar gelmeden önce iki. Üç latına çıkartıyor zaten. Asıl bunlar nasıl olacak . Ev sahiplerinin zam oranları bu yapılan zamlar bile yetmiyor",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7588,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "üç oyum var artık anahtar partiye vereceğiz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5564,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok verdiniz 😁😁",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.888,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ağam bizimle eğlenir 😂   çok zam yaptınız yarısını alın",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3138,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İşçinin olmadığı bir masada asgari ücret belirlediler. Yazık çok yazık. Kirada olanların hepsine en az %25 zam geldi. Ne yapacak bu insanlar. ne desek az.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9876,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Eyvahhhhhhhh",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.3296,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "A101 harca harca bitmez. 😁😁",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7764,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücretle bunlar hayatında hiç çalışmışlar mı ki asgari ücretle ilgili konuşup belirliyorlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Mustahak bu insanlara,  kendileri istedi, bunlari başımıza bizim insanımız getirdi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9189,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çalışmam daha iyi",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.0474,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "yaziklar olsun 100binlerce lira maas alanlar bizi bu paralara yasamaya mahkum birakiyor hemde bu pahallilikta",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0592,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😂😂😂😂😂 bana değil. Oy verenlere soyluyor",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7867,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Harca harca bitmez",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9466,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu dönem vekillere bakanlara brokratlara gelen zammı emeklilere bağışlasınlar.zam almasınlar ne olurki gecinemiyen emekliyi de duyun gorun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8414,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok iyi oluyor bu millete müstehak kimseye acımıyorum Alllah kitap diyene oy vermeye devam edin",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.2138,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Adalet bunun neresinde ? insan emeği bu kadar ucuzmu.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5336,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şuan istanbul için söylemiyorum \nEv  kiraları 23 bin fayuralar 8.10 bin tutuyor kalan 3bin 500 lirayıda şeyimizemi sokalım...",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4032,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Destek vermisler sozde 😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1196,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36 bin yeterli \n2027 de gelecek olan faturalara fazla bile gerisini biz hallederiz değil mi",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5506,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazık çok yazık Müslümanız diye geldiler halkın destegını alıp halkı hakkı herşeyi yok ettiler",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9904,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Atarsam elim kırılsın ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7923,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İnşallah o paraya çalışmak zorunda kalır bunu belirleyen insanlar",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8724,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlar bu beddua yla nasıl nefes alabiliolar hayret ya",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.958,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "En az 100bin olmasi lazim   Bizde ev hanimiyiz çocuklara bakiyıruz. Tek kocam çalişiyor.  Kira.  Evin giderleri. Düşünmekden. Hastalanıyorum 😢😢😢😢😢",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9136,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizim millet akıllanmazzz, çok bile, az diyenlerin genelde sandıkta nereye attığı belli.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.928,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36.521 de geç ne anlatıyorsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8141,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "40 yıl önce ilk işe girdiğimde de aynı hikaye anlatılırdı. Şimdi emekli olarak aynı hikayeyi dinliyorum.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6908,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçime 1:30 sene kaldı",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0023,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu sandıkta görüşürüz diyenler seçim zamanı sağlam zammı verdiklerinde oyunuzu gidip yine bunlara basacaksınız ciğerinizi biliyoruz geçin artık bu ayakları 😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7771,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Türkiye \nYüzyılı \n😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2745,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücret yaşanabilirlik seviyenin en üst sınırda oldu teşekkür ederiz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazın 30 bin lira değerine düşer zam olsa ne olur",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1722,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Biz yerdeyiz adamlar 30.000 fitte bizi görüp anlamaları imkansız",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7294,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçimden sonra o elektirik-su-doğalgaz faturasının devlet tarafından ödenen yarısıda vatandaşdan alınınca göreceğiz asgari ücret zammını",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0552,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "35 Bin TL Tahmin Ediyordum 36 Olmuş",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5007,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İşletmeler, patronlar hep mağdur bu ülkede.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8284,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çay kaşığıyla verip kepçeyle geri alırlar vah vah 4 bini neyden kestiler acaba 40 bin bile yapmamışlar kiyipta",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8395,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ew kiralari 32 bin civari oldu gaz  su elekttik  market  coluk cocuk okul yol ucretleri hasliklar😢",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8458,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu komisyon kim bu komisyonda işçi varmı yokkk",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7345,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan kacpara aylik alıyo",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.848,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim gelse ne olacak yine onlara verecek asgari ücretli emekli içimizde böyle kerizler olursa bunları indiremeyiz sevinenler var içimizeki ahmaklar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9091,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücretten öyle bir basediyorki sanarsınki 100 bin olmuş.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4582,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "şimdi haberler",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0215,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "ASGARİ ücrete zam yapılacağı zaman 4 toplantı yaparsınız...Vekil maaşına yüksek zam yaparken herkes parmak kaldırır bir seansta zamlanırsınız ne güzel İstanbul be...",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6161,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Parayı ne yapacağız ya ne gerek var.  \nVekilin önerdiği gibi biraz peksimet ve şadırvandan taşıdığımız su bize yeter. \nAza kanaat etmeyen çoğu hiç bulamaz.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4527,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandıkta hesaplaşıcaz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7896,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Market vs fiyatları 2 katina çıkacak.. zam onlara yarayacak... iyi bakın fiyatlara",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.695,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu kadar toplantılara falan ne gerek vardı kral inşallah zahmet olmamıştır size",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1563,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yarından itibaren marketler fiyatları güncellemeye başlar para almadan biter marketlere dur demeden istersen 100 bin lira yap geçinemez sin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0673,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "En az 48 bin olmalıydı",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1533,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sabaha kadar anlatsın dinlerim çok güzel diksiyonu var ama maaşlar yine patladı",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8737,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kibar bir insan 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2472,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Erken seçim olmayacak demek ki.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7901,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "250 bin maaş alan bakan dişlerini yaptıramıyorsa .Asgari  ücretli çalışan nasıl geçinsin",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.543,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yüzde yüz yapsa nolur",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8397,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sandikda seçimde. Görüşürüz. 😮",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2624,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "😂😮😂  şu devirde 50 kurtarır",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8577,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Lütuf edilmis sanki, hırsızlığı önleyip, üretime yatırım yapılmalı, insanlara iş alanı, üretim ve adil gelir dağılımına ihtiyaç var",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4562,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yani aclıgın açlıgına dewam ke",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6591,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adam halk ile dalga geçiyor :D",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7352,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bence biz gayet hâlimizden memnunuz. Kendimize bunu layık görüyoruz demekkii",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9574,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Cok comert canim\nTL cikam 70lere avroya karsi…",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7547,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim akşamları askarı ücretliler horon tepıyor yakışır",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.237,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Mezarınız dahi bulunmasın",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8148,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Hakkın bu halkım hakkın bu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2979,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Son 14 ay seçimde görecezzzzzzzz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.066,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgari ücret daha o kurul toplanmadan evvel belli oluyor.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1346,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yanlis yanlis bunu hep yokari hep yokari ceke ceke ne olcak 😮😮😮",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4517,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Niye kırıtarak konuşuyor memur bey.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9606,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Aptal geçiştirme ücreti oldu iyice",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1481,
+      "date": "2026-12-23",
+      "is_toxic": true
+    },
+    {
+      "text": "Kimler belirliyor \nİşçi kesim yok\nPatronlar işçilerle gulle oynuyor .",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0002,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizim gibi toplumlara çok bile soğan ekmek bile yiyemez hale geleceğiz. Müstehak bize hiç kimse sızlanmasın yarın seçim olsa yine aynı partiye oy verirsiniz.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7229,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizimle dalga geçiyorlar",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.3769,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Evettt tiyatro sona ermistirrrrr😊😊😊😊😊😊",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6003,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bozdur bozdur harca😂😂😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2209,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Milletin vergilerinden alın 300 bin lira maaş halka da bu para çok güzel",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9328,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bana damdan düşeni getirin, ziraa benim haalimden o anlar. Bunlar da utanma da kalmamış.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6314,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Millet vekillerinin refah seviyesini daha yukari tasimak icin maaslari 26 bin tl olsun.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3084,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok güçlü bir artış olmuş sandıkta görüşürüz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7067,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu sözleri söylerken nasıl yüzünüz kızarmıyor bu ücretle kim nasıl geçinecek",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7669,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Tüm işçileri sokağa davet ediyorum",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3313,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "gorende 50  bınlıra yaptılar sancak kendılerı 2 gun gecınsınde o parayla gorelım",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5974,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Benim hiç bişeyim yok kiracıyım yinede enflasyon yüksek olduğu rağmen askeri ücreti 36.500 TL oldu sanırım ben 39.900. Bekliyordum yinede gazeye bakarken ölen çoçuklar var hayat durmuş yinede bizim ölkede en zinda hayat devam ediyor Allah'a şükürler olsun.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0718,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Cok kibar sayin bakanim cok tesekkur ederiz.....butun asgari uctetlikerde size tesekkur ediyorlardir...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9743,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Market,manav,kasap Vb tüm serbest piyasa 2026 yılı boyunca defalarca zam yaptı.Asgari ücrete %30 zam geldi diye zam yapıyorlar yazıklar olsun yapanada . bunları denetlemeyen belediyesinden,zabıtasından vekilinden hepsine de şunu söylüyorum sizde işinizi doğru yapın denetleyin suistimal edene de bedelini misli ile ödetin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9667,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Seçim şart gelsin artık bunaldık….!!!!!!!!",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7824,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Askeri ücreti bu kadar çok zam verdiğine göre emekli yaşadı demektir. Bu kadar büyük bir zammı dualarla açıklayınca daha bir bereketli oldu. Herkese hayırlı olsun gelecek çok çok zor geçecek bir 2027 için.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8129,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok zam yapmışsınız. Bu parayı nasıl bitircez biz.\n Sadece ev kiralarına o zamdan fazlası eklenecek.\nSigaraya şimdiden zam yapıldı, birde 27 de koyacaklar.\nMarketler şimdiden zam koydu, bide 27 de koyacaklar.\nFaturalar aldı başını gitti.\nDaha nelere zam gelecek nelere .\nFakirleri LİMON gibi sikiyolar. Ama 1 gr su kalamadı içinde.\nHer gelen hep bana rep bana diyo. \nGiren gene garibana giriyo.\n\nDÜNYA KİMSEYE KALMADI SİZE DE KALMAYACAK! 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9363,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "DUYARLI VATANDAŞLAR ŞİMDİ BAZI EV SAHİPLERİ USÜLSUZ ŞEKİLDE ZAM YAPMAYA KALKACAK SAKİN OLUN ENDİŞE ETMEYİN YARGITAYDA KARAR MEVCUT HERHANGİ GİBİ BİR POLEMİĞE GİRMEDEN GÜZEL BİR DİLEKÇE İLE ADLİYENİN YOLUNU TUTTUGUNUZ DA EV SAHBİNİN ÖNÜNÜ CEZASIYLA KESERSİNİZ.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7716,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bozdur bozdur harca zengin olduk",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9257,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Siyasi parti ödenegi hazineden yüzde 44 artırıldı  asgari ücrete gelen fiyasko",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8255,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Evlerin kirası zaten 35 bin tl Kardes bu ne Rezilik",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.491,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Eskiden asgari ücreti reis açıklardı ne oldu ya yüzümü yok",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.549,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah hakkı hak etsin inşallah 😊",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.962,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlar ne yasiyor anlamiyorum kira 30  faturalar 10 ise gitgel yol 5  10 yemek zaten 55 yapiyor 😂😂😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4154,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "bundan sonra sandık gelsin artık bu zülüm yeter",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.3662,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Zamcık hayırlı olsun, hepimizin zamına koydular..",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8421,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bozdur bozdur harca\nHarca harca bitmez 🙂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0914,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36500 lirayla 1yil bitmek bilmez o para şuan bitik zaten iki ay sonra verilen zam biter sefalete devam allah yardimciniz olsun",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7127,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36 bin lirayla bı kendi geçinsin bakalım",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0259,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Emekliler çok umutlandı inşaallah tatmin edici iyi bir düzeyde seyyanen zam verilir emekliler bekliyor büyük umutla seyyanen iyi bir düzeyde zam",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5212,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Zengin kibarlığı var 😂😂😂maşallah😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.919,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gelsin yeni zamlar benzin 100 ü geçer artık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2701,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vay anasını satayım bu sanede aç kaldık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9196,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Resmen dalga geçiyorlar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6159,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Sayın bakan maaşlardan alınan gelir  vergilerini tek tip yapın çok öteye gitmeye gerwk yok bulgaristanda bile yıllık sabit yüzde 10",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.915,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İki\nKelimeyi\nBir teğet iremi yorsun\nSen\nNasıl\nBuralar\nOldun🎉😢😮",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7897,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Neyse doğalgaz parası cıktı 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6876,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Soğan,yada soyanı yemeye devam.🎉",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5416,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "halkın gücünün üstünde bir güç yoktur hesap verecek siniz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2998,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlara verem 40 lirada kendileri gecinsinler",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5494,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Emegi gecenlerin Allah belasını versin.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6906,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bozdur bozdur harca! Kirayı verdikten sonra kalanla da dünya turuna çıkarsınız artık. 😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1577,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunları görünce şeytan görmüş gibi olmayan var mı",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.1555,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Asgarî ücret 36.000 açıklayan bakanın maaşı 250.000 şükredin diyen imamın ise 90.000 fıkra bu kadar",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2148,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "17 .000 TL di vergi onu kaldırın ki insanlar gecinebilsin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2098,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Gururlu duruş dikkatli okuyuş.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4577,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Cahiller oy verdiği sürece bir yere varamayız bu iş böyle gitmez muhalefet herkes bunlara çalışıyor yeter diyecek adam kalmadı yazık",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9871,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Herifin tuzu kuru nasıl olsa,",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0471,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "21 tele olmasa kurtamıcaktı",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8706,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yazık asgeri ücret alan bir Tc vatandaşın20 bin Tl kira ödüyor nasıl gecinek",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9848,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "1 yıl vekillere asgari ücret verilsin, makam araçları ellerinden alınsın. Bakanların danışmanları olmasın, Muhtarlıklar tamamen kapatılsın. Belediyelerdeki başkan yardımcıları, danışmanları vengereksiz  mudurlükler kapatılsın. Bu ülken1 yılda kendine gelmezse ben de bir şey bilmiyorum.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8396,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "İşverenlere hayırlı olsun ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9135,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah sizi o paraya mahkum etsin, \nBirde kibar kibar konuşuyor.\nAllah hesabını mahşere bırakmasın ki gözümüz görsün içimiz rahatlasın.\nİnşaallah inşaallah inşaallah",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6636,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizde size sandıkta asgari oy uygulayacağız inşallah 😡🤲",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.2155,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu parayla bir ay geçinin insan oğlu  insan oğluna gördüğünüz üç kuruşa muhtaç bırakanlar Allah'ım hepinizin cezasını versin inşallah🤲 😡",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5224,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Yahu memleketi batırmıyasınız\nAçlamada bayağa zorlanmış 😂😂😂😂😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4395,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Fotosentez yapan hayatta kalacak açlık oyunları başlamıştır diyor işte.siyasetin dili başka",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4189,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok önemli miktarda artırdınız.Sağolun.Allahım sizlerede bu parayla geçinmeyi nasip etsin...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9596,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "300 bin liranın üzerinde maaş alan ,avantaları hariç ,bumu belirleyecek asgari ücreti ,1 sene buna asgari ücret ver ondan sonra gelsin belirlesin, baştan aşağı at hırsızı bunlar",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9323,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Ampul tam patladı şimdi😂 Millet iyi gömecek bu hırsızları sandığa😂",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6286,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Vekil maaşlarını asgari ücrete bölüştürün  denge o zaman olur",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0346,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Adam olana çok bile allah devletimize zeval vermesin",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7484,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu millet bu zulmu haketmiyor ‼️",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8581,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "son 3 yıldır asgari ücret enflasyona ezdirilmişti, şimdi anca enflasyon oranında verdiler ki o da yalan enflasyon.. açlık sınırının altında kaldı.. temmuzda bir daha zam yapmazlarsa işleri zor..",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9218,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Memur içinde yüzde 30 zam bekliyoruz gecinemiyorum Memur olarak az",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6608,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Kira 25 bin asgari ücret 36,5 hayırlı işler…",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9705,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "36 bin iyi para",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8939,
+      "date": "2026-12-23",
+      "is_toxic": false
+    }
+  ]
+}

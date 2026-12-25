@@ -1,0 +1,4292 @@
+{
+  "video": {
+    "id": "QyBbWvICBWA",
+    "url": "https://www.youtube.com/watch?v=QyBbWvICBWA",
+    "title": "YKS - AYT Nasıl Geçti? | Sokak Röportajı",
+    "channel": "tonguç KAMPÜS",
+    "thumbnail": "https://i.ytimg.com/vi/QyBbWvICBWA/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (EN + TR, Stage 2B)",
+  "stats": {
+    "total_fetched": 500,
+    "valid_comments": 500,
+    "spam_filtered": 0,
+    "toxic_count": 1
+  },
+  "evaluation": {
+    "overall_score": 48.0,
+    "sentiment_score": 38.9,
+    "community_health_score": 99.6,
+    "polarization_index": 0.72,
+    "confidence_level": "High",
+    "verdict": "Polarized / Controversial",
+    "distribution": {
+      "positive": 36.0,
+      "neutral": 9.2,
+      "negative": 54.8
+    },
+    "summary_bullets": [
+      "Evaluated across 500 valid viewer comments with an overall score of **48.0/100 (Polarized / Controversial)** — 36.0% positive, 9.2% neutral, and 54.8% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.72).",
+      "Highest viewer satisfaction observed in **Content & Accuracy** (30.4/100 across 6 mentions).",
+      "Primary area for improvement: **Audio & Visuals** (12.9/100 across 1 mentions).",
+      "Community Health rated **99.6/100** (0 spam filtered, 1 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 6,
+      "score": 30.4,
+      "avg_sentiment": -0.393,
+      "positive_ratio": 16.7,
+      "negative_ratio": 83.3
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 1,
+      "score": 12.9,
+      "avg_sentiment": -0.742,
+      "positive_ratio": 0.0,
+      "negative_ratio": 100.0
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 1,
+      "score": 22.9,
+      "avg_sentiment": -0.542,
+      "positive_ratio": 0.0,
+      "negative_ratio": 100.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "olsun",
+      "count": 38,
+      "avg_sentiment": 0.235,
+      "tfidf_weight": 0.0258
+    },
+    {
+      "term": "ösym",
+      "count": 38,
+      "avg_sentiment": -0.452,
+      "tfidf_weight": 0.025
+    },
+    {
+      "term": "öğretmen",
+      "count": 36,
+      "avg_sentiment": 0.162,
+      "tfidf_weight": 0.0279
+    },
+    {
+      "term": "sınava",
+      "count": 33,
+      "avg_sentiment": -0.177,
+      "tfidf_weight": 0.0291
+    },
+    {
+      "term": "güzel",
+      "count": 30,
+      "avg_sentiment": 0.282,
+      "tfidf_weight": 0.0263
+    },
+    {
+      "term": "helal",
+      "count": 29,
+      "avg_sentiment": 0.143,
+      "tfidf_weight": 0.0228
+    },
+    {
+      "term": "sınav",
+      "count": 28,
+      "avg_sentiment": -0.352,
+      "tfidf_weight": 0.0219
+    },
+    {
+      "term": "soru",
+      "count": 27,
+      "avg_sentiment": -0.55,
+      "tfidf_weight": 0.0199
+    },
+    {
+      "term": "iyi",
+      "count": 25,
+      "avg_sentiment": -0.252,
+      "tfidf_weight": 0.0188
+    },
+    {
+      "term": "hoca",
+      "count": 24,
+      "avg_sentiment": 0.103,
+      "tfidf_weight": 0.0238
+    },
+    {
+      "term": "doğru",
+      "count": 18,
+      "avg_sentiment": 0.287,
+      "tfidf_weight": 0.0168
+    },
+    {
+      "term": "zordu",
+      "count": 15,
+      "avg_sentiment": -0.463,
+      "tfidf_weight": 0.0167
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "03:28",
+      "seconds": 208,
+      "mentions": 14,
+      "avg_sentiment": -0.169
+    },
+    {
+      "time": "02:28",
+      "seconds": 148,
+      "mentions": 8,
+      "avg_sentiment": -0.573
+    },
+    {
+      "time": "02:30",
+      "seconds": 150,
+      "mentions": 4,
+      "avg_sentiment": -0.819
+    },
+    {
+      "time": "00:23",
+      "seconds": 23,
+      "mentions": 4,
+      "avg_sentiment": -0.102
+    },
+    {
+      "time": "03:30",
+      "seconds": 210,
+      "mentions": 3,
+      "avg_sentiment": 0.423
+    },
+    {
+      "time": "04:06",
+      "seconds": 246,
+      "mentions": 3,
+      "avg_sentiment": -0.39
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Hocam mükemmel konuştunuz tebrik ederim canı gönülden 🧿♥️",
+        "likes": 0,
+        "score": 0.9894,
+        "label": "positive",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "5:40 harika yorum",
+        "likes": 1,
+        "score": 0.9893,
+        "label": "positive",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "Sondaki Matematik ve Fizik hocasına çok teşekkürler :) umarım duruluruz.çok haklısınız hocam👏👏👏",
+        "likes": 12,
+        "score": 0.9891,
+        "label": "positive",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "+1 Verdiği pratik bilgilerle kodlayıcı öğretimiyle öğrenci için bir numaralı kanal... Tonguç kampüsün çok önemli katkılarıyla ilk senemde özel eğitim öğretmenliğini kazandım. Kendimi bu mesajı yazmakta borçlu hissettim. Talha hocaya minnettarım. +1",
+        "likes": 0,
+        "score": 0.9872,
+        "label": "positive",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "4:35 deki hocamı gercekten kutluyorum, çok doğru konuşmuş👏👏👏",
+        "likes": 27,
+        "score": 0.9855,
+        "label": "positive",
+        "date": "2018-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "7:00 HOCAM KURBAN OLURUM SİZE Yalnız ÖSYM ne yaşıyor o muamma lys olsa daha iyiydi bize birde ÖSYM Başkanı çıktı lys çıkmış soruları çözün dedi. Soruların hiç alakası yoktu çıkmış sorularla bizlerle bildiğiniz dalga mı geçiyorlar ne yapıyorlar anlamadım. Tyt ornek kitapcik yayınlıyorlar sınavda alakasız soruyorlar. Bir de yetmezmiş gibi edebiyatı 4 5 ay çalışıyorsun çıkan sorular iki eldeki parmak sayısını geçmiyor. Bizim okumamızı istemiyorlar ise söylesinler biz de okumayız bu kadar basit böyle zor sordukca daha kötüye gidiyor durum. NEYSE BU SENE DE İYİ PARA KAZANDILAR 2.3MILYON KİŞİDEN ORTALAMA 100 ER TL ALDILAR BİLHASSA BEDDUA DA ALMIŞ OLABİLİRLER 😂",
+        "likes": 65,
+        "score": -0.9907,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "Milli eğitim kitapların hiç öğretmen anlatmicakmis gibi hazırlanması lazım okul okul farklılık gösterir bazı okullarda öğretmenler gerçekten ders anlatamiyor gerçek yapamıyorlar ÖSYM nin sınavları profesyonel bir öğretmenler tarafından konu konu her detalya nltipmis gibi soru getiriyorlar  her seviyeye uygun değil",
+        "likes": 1,
+        "score": -0.9884,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "İstediğim bölüme gidemicem ama yinede bi bölüme atıcam kendimi bir daha bu Saçmalığın içinde bulmak istemiyorum",
+        "likes": 6,
+        "score": -0.9872,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "Abi eşşek gibi çalıştım bütün emeğim bütün senem boşa gitti, sosyal hayatım bitti yemin ediyorum sonuç... her şey bu saçma sınav için miydi? Emeğime ağlıyorum şu an ailemin beklentisinin altına düşürdüğün sana ağzıma geleni sayıyorum eyy sınavv.",
+        "likes": 73,
+        "score": -0.9858,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "ösym herhalde bizi profesör sandı tyt dde süre yetmedi ayt de sorular zordu abii :(",
+        "likes": 4,
+        "score": -0.9855,
+        "label": "negative",
+        "date": "2019-12-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "Hocam piyasada çözmediğiniz kitap kalmasın diyosunuz kitap olmuş 70 Tl",
+        "likes": 7900,
+        "score": -0.3222,
+        "label": "negative",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "Bu konuşan öğretmeni Milli Eğitim Bakanı yapsınlar boş yere koltukları işgal edip gençlerin  geleceği ile oynamaya kimsenin hakkı yok",
+        "likes": 7700,
+        "score": -0.9744,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "Herkes neden dayak yemiş gibi çıkıyor",
+        "likes": 5900,
+        "score": -0.5818,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "4:06 Bu Hoca düşünceme tercüme oldu ! hayvan gibi çalıştık biz bunu hak etmedik.",
+        "likes": 4800,
+        "score": -0.9561,
+        "label": "negative",
+        "date": "2018-12-24"
+      },
+      {
+        "text": "ZAMAN İLERİ TÜRKİYE GERİ.",
+        "likes": 3400,
+        "score": -0.3255,
+        "label": "negative",
+        "date": "2018-12-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "Değerli öğrenciler, videoda konuşan hocamızı tanıyan varsa lütfen bizimle iletişime geçsin, Bu hocamızla daha kapsamlı bir değerlendirme yapmak isteriz, şimdiden teşekkür ederiz. info@tongucakademi.com",
+      "likes": 2600,
+      "label": "positive",
+      "score": 0.9695,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu konuşan öğretmeni Milli Eğitim Bakanı yapsınlar boş yere koltukları işgal edip gençlerin  geleceği ile oynamaya kimsenin hakkı yok",
+      "likes": 7700,
+      "label": "negative",
+      "score": -0.9744,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam piyasada çözmediğiniz kitap kalmasın diyosunuz kitap olmuş 70 Tl",
+      "likes": 7900,
+      "label": "negative",
+      "score": -0.3222,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Herkes neden dayak yemiş gibi çıkıyor",
+      "likes": 5900,
+      "label": "negative",
+      "score": -0.5818,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“Eşit ağırlıktan gireceğim için hiç matematik yapmadım” derken?? :D",
+      "likes": 2900,
+      "label": "positive",
+      "score": 0.5408,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Biraz kafa dağıtayım diye girdim psikolojim bozuldu çıkıyorum",
+      "likes": 1500,
+      "label": "negative",
+      "score": -0.9782,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:06 Bu Hoca düşünceme tercüme oldu ! hayvan gibi çalıştık biz bunu hak etmedik.",
+      "likes": 4800,
+      "label": "negative",
+      "score": -0.9561,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9 yasinda: polis olucam\n11 yasinda: bilim adami olucam\n15 yasinda: bilgisayar muhendisi olucam\n18 yasinda: mimarlik tutsa iyi\n20 yasinda: HEPINIZE MERHABA ARKADASLAR VIDEOYU IZLEMEDEN ONCE BI LIKE PATLAMASI YAPARSANIZ COK SEVINIRIM",
+      "likes": 836,
+      "label": "negative",
+      "score": -0.9128,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Her 10 kişiden 8’i sınav hakkında zor diyorsa bu öğrencinin değil eğitim sisteminin problemidir. Küçüklükten beri çocuklara her şeyi ezberlettik onu bunu bırakın çarpım tablosunu bile öğretmek yerine ezberlettik biz. Ne bekliyorsunuz şimdi bu çocuklardan ? Görmüyor musunuz kimse mutlu değil memnun değil. Niye hala ısrarla sınav konusunda bir değişikliğe gidilmiyor ya da sistem değişmiyor. Harcanıyor bu çocuklar gerçekten çok yazık ya.",
+      "likes": 1400,
+      "label": "negative",
+      "score": -0.98,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Makyaj yapıp giden ablalarım helal olsun ben kendimi götürürsem bayağı iyi zöcmfpesğvmg 2020 tayfaya selamlar",
+      "likes": 1200,
+      "label": "negative",
+      "score": -0.3747,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Demek ki ''Emeğiniz emanetimizdir'' yazısı bu yüzden kalkmış... Emeğiniz çöpümüzdür felan düşündüler galiba!!!",
+      "likes": 1000,
+      "label": "negative",
+      "score": -0.4523,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:28\nHocam parti kurun oy vermezsem şerefsizim..",
+      "likes": 566,
+      "label": "negative",
+      "score": -0.9131,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ZAMAN İLERİ TÜRKİYE GERİ.",
+      "likes": 3400,
+      "label": "negative",
+      "score": -0.3255,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Sizin konuyu bilmenizin hiçbir önemi yok, sizin bilginize değer vermiyorlar. Araç kullanan çok iyi bir sürücü olabilirsiniz, bunun da değeri yok. Sizin dünya şampiyonu bir pilot olmanız isteniyor.\" Özet",
+      "likes": 806,
+      "label": "negative",
+      "score": -0.9255,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konu ile alakam... 2:28 adamın üstünden böcek geçiyor",
+      "likes": 2600,
+      "label": "negative",
+      "score": -0.9669,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ogretmen abla fovarim",
+      "likes": 2500,
+      "label": "negative",
+      "score": -0.8952,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen hanım abla bu ülkeyi sen yönet yalvaririm",
+      "likes": 1900,
+      "label": "negative",
+      "score": -0.9829,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "03:28 hoca keşke ösym başkanı olsa",
+      "likes": 559,
+      "label": "negative",
+      "score": -0.4852,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Video 3:28 de başlıyor",
+      "likes": 2200,
+      "label": "neutral",
+      "score": -0.0441,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sen nasıl efsane bir hocasın birinin takır takır doğruları söylemesi aşırı derecede rahatlattı sabhtan beri içimde bi sıkıntı vardı şu an bi kova su serpildi sağ olsun ya. Geberttiler intikamımızı alamadık bari doğru söyleyeni destekleyelim yürü be hocam be. Biri söylesin youtube kanalı açsın ilk takipçisi benim. Parti kursun oy vereyim tşk",
+      "likes": 946,
+      "label": "negative",
+      "score": -0.0738,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:11 sözelden girip 2:57 mühendeslik isteyen genç sınav kafa yapmış belli ki :)",
+      "likes": 1200,
+      "label": "positive",
+      "score": 0.7364,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah aşkına şu hocanın söylediklerini ne yapıp ne edip yetkililere izletin lütfen ya.",
+      "likes": 184,
+      "label": "negative",
+      "score": -0.924,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ösym örnek soruları bal kaymaktı. sınavda hıyar patlıcan çıktı",
+      "likes": 679,
+      "label": "negative",
+      "score": -0.9201,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki hoca kadar adam akıllı, eğri oturup doğru konuşan kimse yok hocam sınav mağduruna uğrayan biri olarak çok haklısınız ösym bizi düşünerek deilde o proflerin çözebileceği soru tarzını yapmışlar eğitime, öğrenciye verilen ilgi yok...",
+      "likes": 267,
+      "label": "negative",
+      "score": -0.9461,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:13 o çocuk ağlamaya gitti",
+      "likes": 742,
+      "label": "negative",
+      "score": -0.9328,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "YÖK başkanı bu Matematik sorularından 10 tanesini kendisi seçsin çözmeye çalışsın %100 eminim sadece 5 tanesini yapabilir eğer ufacık da olsa para verdiğim için, zaman harcadığım için vesaire en ufak hakkım varsa haram olsun.",
+      "likes": 275,
+      "label": "negative",
+      "score": -0.6498,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Osym senin yuzunden A101de calisicam \n2019da da tescillendi çalışacağım 😀😀😀",
+      "likes": 1500,
+      "label": "positive",
+      "score": 0.9411,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben de sınava girmiş biri olarak, zor olduğu taraftarındayım, arkadaşlarımın yorumuyla bunu daha iyi anladım, ayrıca, değerli fizik hocamızın belirttiği hususlar, çok mantıklı, zaten sorularda kesin ve kesin adaletsizlik var, herkesin imkanı bir değil, çözdünüz SORULAR bir değil... gördüğümz  konuları  alışık olmadığımız soru tarzlarıyla  serpiştirmeye çalışıyorlar",
+      "likes": 618,
+      "label": "negative",
+      "score": -0.6606,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu ogretmen kadını sosyal medyaya yayın!!!\nKadın gerçekten öğrencilerin iç sesi",
+      "likes": 544,
+      "label": "negative",
+      "score": -0.9212,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:28 kadın her şeyi özetlemiş",
+      "likes": 298,
+      "label": "negative",
+      "score": -0.674,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu ülkenin en büyük acısı, bir öğrencinin puanına göre meslek seçmesidir. Bizler gelecek kaygısı olmadan, sınav yılını azap içinde ve acı çekerek geçirmek İS-TE-Mİ-YO-RUZ! \n\nBEN SIRF SINAV İÇİN BİLGİ ÖĞRENMEK İSTEMİYORUM! SADECE ÖGRENMEK İÇİN İSTİYORUM!\n\nBizler yarış atı değiliz, robot değiliz. Bizler genciz.  ÖSYM böyle yaparak bizlere nefret, kaygı ve üzüntü aşılamaktan başka bir şey yapmıyor.\n\nBirçok gencin emeğini, geleceğini çaldılar. Umarım gönül rahatlığı ile yaşarlar! Arkalarında milyonlarca gencin ahı ve umutsuzlukları var...\n\nBir bilgi sırf sınav için değil de, öğretilmek için öğretilirse eğer o zaman bizler bir şeyler başarırız...",
+      "likes": 211,
+      "label": "negative",
+      "score": -0.8794,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Heykeli dikilecek hocasın hocam.",
+      "likes": 2000,
+      "label": "negative",
+      "score": -0.8815,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben sayısal girdim sözel olarak çıktım #ayt2018",
+      "likes": 890,
+      "label": "neutral",
+      "score": 0.1867,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abla siz yök başkanı olun",
+      "likes": 273,
+      "label": "negative",
+      "score": -0.9612,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abi bu öğretmenimizi Ösym başkanı yapın eğitim sistemi düzelmesse bende bişi bilmiyorum!",
+      "likes": 169,
+      "label": "negative",
+      "score": -0.8808,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ulkede matematik yapamayan bir yere varamıyor .Matematik cozmek zorundaysam ne anlamı var ozman sozelın tm nin",
+      "likes": 542,
+      "label": "negative",
+      "score": -0.9325,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ÖSYM hakkım sana haram olsun",
+      "likes": 2800,
+      "label": "negative",
+      "score": -0.9089,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmene hayran kaldım.. Kurduğu her cümlede o kadar haklı ki.. İşte öğretmen olmak böyle bir şey herhalde.",
+      "likes": 176,
+      "label": "positive",
+      "score": 0.9497,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kadın o kadar haklı ki helal olsun cidden.",
+      "likes": 111,
+      "label": "positive",
+      "score": 0.6663,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:27 bu abimizin heralde 7. senesi",
+      "likes": 250,
+      "label": "neutral",
+      "score": -0.1844,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "keşke çalıştığım bir haftayıda çalışmasaydım d.",
+      "likes": 470,
+      "label": "positive",
+      "score": 0.0214,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "100 liraya 4 kalem satın aldığımızla kaldık iyi mi",
+      "likes": 265,
+      "label": "positive",
+      "score": 0.0956,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Açmaz olaydım 1 senem var daha şimdiden çok korkuyorum",
+      "likes": 1100,
+      "label": "negative",
+      "score": -0.8503,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "her seferinde karşıma çıkmaktan yorulmayan video",
+      "likes": 104,
+      "label": "positive",
+      "score": 0.6223,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3.28 ' den sonra gerçekleri konuştu hocamız. 4 kaynak bitirdik Mat'dan ama 8 neti geçemedik kalıp sorular üzerinde gitmemiz nedeniyle nediyeyim ki..",
+      "likes": 191,
+      "label": "negative",
+      "score": -0.7545,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sonuna kadar haklı o hoca..... Sonuna kadar",
+      "likes": 114,
+      "label": "positive",
+      "score": 0.9002,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7:00 HOCAM KURBAN OLURUM SİZE Yalnız ÖSYM ne yaşıyor o muamma lys olsa daha iyiydi bize birde ÖSYM Başkanı çıktı lys çıkmış soruları çözün dedi. Soruların hiç alakası yoktu çıkmış sorularla bizlerle bildiğiniz dalga mı geçiyorlar ne yapıyorlar anlamadım. Tyt ornek kitapcik yayınlıyorlar sınavda alakasız soruyorlar. Bir de yetmezmiş gibi edebiyatı 4 5 ay çalışıyorsun çıkan sorular iki eldeki parmak sayısını geçmiyor. Bizim okumamızı istemiyorlar ise söylesinler biz de okumayız bu kadar basit böyle zor sordukca daha kötüye gidiyor durum. NEYSE BU SENE DE İYİ PARA KAZANDILAR 2.3MILYON KİŞİDEN ORTALAMA 100 ER TL ALDILAR BİLHASSA BEDDUA DA ALMIŞ OLABİLİRLER 😂",
+      "likes": 65,
+      "label": "negative",
+      "score": -0.9907,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:58 deki çocuk sözel girip sayısal bölüm istiyor muazzam",
+      "likes": 624,
+      "label": "negative",
+      "score": -0.86,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bunlar nasil 2000li hepsi 20-25 arasi gosteriyor bendemi sikinti var",
+      "likes": 564,
+      "label": "negative",
+      "score": -0.7842,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim ne güzel konuştun yaaa ❤",
+      "likes": 364,
+      "label": "positive",
+      "score": 0.4009,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenin yorumu harikulade👍",
+      "likes": 196,
+      "label": "positive",
+      "score": 0.874,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“Çalışsamda değişeceğini sanmıyordum”",
+      "likes": 180,
+      "label": "positive",
+      "score": 0.251,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmene helal olsun valla duygularıma tercüman resmen 👏👏çok haklı oturup bir cozsunler",
+      "likes": 678,
+      "label": "positive",
+      "score": 0.7194,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:06 öğretmenle tanışmak istiyorum :/",
+      "likes": 262,
+      "label": "positive",
+      "score": 0.5118,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ne güzel konuşmuş bize tercüman olmuş resmen  helal olsun",
+      "likes": 348,
+      "label": "positive",
+      "score": 0.5115,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Burada konuşan hoca gerçekten öğrencilere yapılan haksızlığı tam anlamıyla dile getirmiş  ne kadar kaynak bitirsek de bitirelim ÖSYM yine yapar yapacağını ve her sınav çıkışı emin olduğumuz sorularda bile bizi düşündürmeyi başarır",
+      "likes": 195,
+      "label": "negative",
+      "score": -0.8953,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hislerimin tercümanı  olan öğretmen  👏",
+      "likes": 134,
+      "label": "positive",
+      "score": 0.935,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yeni sınav sistemi bok gibi",
+      "likes": 549,
+      "label": "positive",
+      "score": 0.134,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yesil.kiyafetli hocanin diger versiyonu bugun yanimdaydi aynilarini söyledi.Emegim hayallerim.cope gitti hakkim helal degil osymeye yazik.",
+      "likes": 89,
+      "label": "negative",
+      "score": -0.9734,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:43 aradığım öğretmen. ÖSYM püüü sana",
+      "likes": 190,
+      "label": "negative",
+      "score": -0.805,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:28 çok doğru dedi sorular zor değil bakış açışı farklı bizlere 12 yıl bu sistem öğretilmedi napalım ygs lys çözüyosun olmuyo ales çözüyosun olmuyo pisa mı çözelim bu ne ya",
+      "likes": 60,
+      "label": "positive",
+      "score": 0.4033,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sayın hocam size çok teşekkür ediyorum. bizim anlatamadığımız veya ifade edemediğimiz noktalara o kadar güzel temas etmişsiniz ki. bizler bu durumu ne ailemize ne de bizi at yarışına sokan dershanecilere anlatabildik. herkes bizden atomu parçalamayı istiyor ama biz o sıralarda atom nedir sadece onu öğrendik. bu videoyu lütfen paylaşalım. yeni eğitim sistemi hakkında bir araştırma komisyonu kurulursa bu değerli hocamızda bulunsun lütfen. tüm sınava giren arkadaşlarıma geçmiş olsun diyorum.",
+      "likes": 723,
+      "label": "positive",
+      "score": 0.8799,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam bütün öğrencilerin dili olup konuştun resmen.Lanet olsun ösym sistemine.",
+      "likes": 46,
+      "label": "negative",
+      "score": -0.9273,
+      "date": "2018-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "2:37 aga sen olayı başta yanlış anlamışsın zaten ,keşke girmeseymişsin sınava smdmss",
+      "likes": 104,
+      "label": "negative",
+      "score": -0.8694,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:50 çocuğun cevabı 1 saniye sürdü ve o 1 saniye o kadar çok şey anlattıki.. videoyu durdurup suratındaki ifadeyi görmeniz lazım.",
+      "likes": 72,
+      "label": "negative",
+      "score": -0.8567,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:29 der susarım. Bu sene sınava gireceklere başarılar.",
+      "likes": 209,
+      "label": "positive",
+      "score": 0.9346,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10bin diyo la ben 12 yili toplasan bin cikmaz",
+      "likes": 597,
+      "label": "negative",
+      "score": -0.7025,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Hayatın fantezileri içinde bulanık sözcüklerle sorular sorulmuş \" üzerine bir şey söylemeye gerek yok",
+      "likes": 33,
+      "label": "negative",
+      "score": -0.0229,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "12:30 da topluca zengin kalkışı yaptık helal bize",
+      "likes": 168,
+      "label": "positive",
+      "score": 0.4056,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "işte öğretmen bee ❤️",
+      "likes": 165,
+      "label": "positive",
+      "score": 0.5276,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu kadını duydular mı ya? İnşallah duymuşlardır. Bu sene nasıl olacak acaba?",
+      "likes": 109,
+      "label": "positive",
+      "score": 0.6352,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Limit sureklilik zordu diyen abla.Sınavın en kolay soruları onlardı zaten.",
+      "likes": 173,
+      "label": "positive",
+      "score": 0.0941,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Üniveriste yeni mezun oldum , sınava son kez giriyim dedim ösym daimi müşterisi olarak 3 .girişim ben hayatında böyle bir şey görmedim bu nasıl bir haktır .bu onca çalışan konularla senin verdigin ezberci egitimle ne alakası var ? Bir nesil nasıl sokaka atılır onun hikayesini yazmışlar helal olsun bizim eğitim sistemine göre, insanın  ülkede iyi yerlere gelme hevesini kaçıyor . Üniversite girmek için uğraşırsın , üniversiteden mezun oluncada içinde kpss calisirsın sonrada sözleşmeli atanırsın tabi aranırsa   Yemin ederim heves kalmadı.uretmeye ülkeye faydalı olmaya heves bırakmadılar.ideallerimiz elimzden aldilar .Allah bildiği gibi yapsın tez zamanda eğitimcileri koyun başımıza yoksa sırf yaşamak için yaşayan bir nesil olucak şu çocuk oyuncağı yapılan bir ülke için temel direk eğitim sistemi değişirse  berki o zaman ülkemin kurumuş dallarinda çiçek açar .Allah yardımcınız olsun biz üniversitelerin atanmak için yardımcımız olsun.",
+      "likes": 28,
+      "label": "negative",
+      "score": -0.5423,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Biz öğrencilerin sesini dikkate almıyorsunuz da 3.28 deki hocamızı dikkate alın bir eğitimci olarak sınavı objektif olarak yorumluyor.",
+      "likes": 28,
+      "label": "negative",
+      "score": -0.6549,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan öğretmenimiz ÖSYM başkanı olsa bütün derdimiz biter be sizin gibi hocalar varken bu baştakiler neden bu kadar gereksiz düşüncesiz insanlar",
+      "likes": 68,
+      "label": "negative",
+      "score": -0.9614,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınavınız nasıl geçti?\n0:23 iyiydi stres yapmadık ( osman 17 yaşında)",
+      "likes": 137,
+      "label": "negative",
+      "score": -0.1969,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:28 deki kadın ÖSYM başkanı olmalı",
+      "likes": 79,
+      "label": "neutral",
+      "score": -0.0388,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Baştan beri karşı olduğumuz.12 yıl ezberci ve sonuca dayalı bir eğitim sisteminden sonra analitik ve kavramsal soru ağırlıklı bir sınavla ve verilen alakasız örnek sorularla Öğrenciler adeta tuzağa düşürülmüştür. Bu tuzağı kuran ÖSYM yi şiddetle protesto ediyoruz. Neandertal Akademi olarak 3:29 dan itibaren konuşan değerli öğretmenimize aynen katılıyoruz.",
+      "likes": 60,
+      "label": "negative",
+      "score": -0.976,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ağzınıza sağlık hocam ya 👏",
+      "likes": 269,
+      "label": "positive",
+      "score": 0.8543,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenin dediklerini özetleyecek olursak \"Bir öğretmen bütün konuları anlatamazken bir öğrenci bütün konuları nasıl anlasın welcome to endüstri meslek \"",
+      "likes": 32,
+      "label": "positive",
+      "score": 0.455,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2019 tayfa allah kolaylıklar versin işiniz zor valla",
+      "likes": 178,
+      "label": "negative",
+      "score": -0.453,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu öğretmenin adı ney ya gidip elinden öpeceğim",
+      "likes": 108,
+      "label": "negative",
+      "score": -0.8897,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O kadar çalış tonlarca kitap bitir tüm soru tiplerini çıkmış soruları ezberle örnek soruları çöz .. Ama daha önce hiçbir yerde bu soru tiplerini görmedim...",
+      "likes": 41,
+      "label": "negative",
+      "score": -0.0907,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kitap bitirin demek kolay, kitap oldu 70-80 konular çıkarıldı eklendi eski kaynakta çözülmüyor ne yapacağımızı şaşırdık artik babamdan para istemeye utanıyorum 2019yks 2018e göre daha kötü olacak düşüncesindeyim.",
+      "likes": 145,
+      "label": "negative",
+      "score": -0.9531,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sinav sonuclarim aciklanana kadar moralim bozuldukca hocayı dinlicem simdiden 4. izleyisim oldu hoca sirtimi sivazliyo resmen hayali bir el gibi",
+      "likes": 47,
+      "label": "negative",
+      "score": -0.8664,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kesinlikle katiliyorum osym haksizlik etti",
+      "likes": 146,
+      "label": "negative",
+      "score": -0.9752,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ülkenin vahim durumunu söyleyeyimmi  size arkadaşlar bu hocamızın meb bakanı olmaması",
+      "likes": 72,
+      "label": "negative",
+      "score": -0.8719,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sonunda bizi anlayan bir öğretmen..lütfen dikkate alın şunu daha 2 senem var ama şimdiden kriz, stres, korku ,endişe ,panik vs.vs.",
+      "likes": 24,
+      "label": "positive",
+      "score": 0.0894,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bilmiyorum bana katılıyor musunuz ama bir Öğrenci eğer daha önce o tarz veya benzer sorular çözmediyse veya görmediyse inanın Temel Matematiği olsa bile fazla bir işe yaramayacakti. Belki bildiklerimizle ugraşirdik fakat ugraşmak için yani o sorunun cevabını bulmak için de zaman kesinlikle yetersizdir.. Sizi gözünüz kapalı Dünyanin herhangi bir yerde bıraksalar, tek başınıza Eve gitmeniz için belli bir süre verseler, o yolu bulabilecek misiniz? Evet yolun var oldugunu biliyoruz ve görüyoruz fakat nereye gideceğini bilmesek ortada kalırız. Yayınlanmış Örnek Sorulara gelince de onlar bizi kandırmaktan başka bir işe yaramadı bence.",
+      "likes": 106,
+      "label": "negative",
+      "score": -0.4608,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Malum partiye oy verenler sınav hakkında kötü eleştiride bulunmasın",
+      "likes": 786,
+      "label": "negative",
+      "score": -0.885,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam niçin 24 hazirana adaylığınızı koymadınız.ben size oy verecektim ki",
+      "likes": 31,
+      "label": "negative",
+      "score": -0.9398,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen ablamızın ellerinden öperim.",
+      "likes": 51,
+      "label": "negative",
+      "score": -0.7168,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ülkenin gelişmesini istiyoruz ama sınav sistemi böyle haksızlık yapmaya devam ederse ilerde mühendis doktor pilot vs hiçbiri kalmıyacak",
+      "likes": 133,
+      "label": "negative",
+      "score": -0.9329,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:20 vural hocanın bile matematik kötü geçtiyse >",
+      "likes": 250,
+      "label": "negative",
+      "score": -0.4252,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bende LGS mağduruyum. Günlük 250 sorudan fazla çözerdim. Okul notlarımda çok iyiydi . MEB' in kazanım testlerinin hepsini çözmeme rağmen , ders kitaplarındaki soruları da çözmeme rağmen LGS'deki sorular bambaşkaydı . Ders kitapları kolay - orta LGS çok zordu. Umarım ben iyi bir liseye sizlerde iyi bir bölüme yerleşirsiniz de bu sistem buna engel olacak gibi.",
+      "likes": 189,
+      "label": "negative",
+      "score": -0.7687,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "30 günde  20.000 soru çözebilirmiyim acaba",
+      "likes": 200,
+      "label": "negative",
+      "score": -0.327,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hep beraber şokun etkisindeyiz TEŞEKKÜR EDERİZ ÖSYM😒",
+      "likes": 58,
+      "label": "positive",
+      "score": 0.8574,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Palmee biyoloji  Karakök matematik  Palmee kimya  bitirdim ramazanda her gün oruçlu dersaneye yürüyerek gittim eşşek gibi çalıştım geçen sene iyi bı puan almıştım ama ben hayallerimin peşinden koşucam dedim bu yıl mezuna kaldım eminim sınavda istediğim puanı alamıcam kaç günden beridir yemek yiyemiyorum uyayamıyorum böyle olmamalıydı diyorum  şimdi ben intihar etsem kim sorumlu olur",
+      "likes": 205,
+      "label": "negative",
+      "score": -0.8638,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayal kırıklığı.",
+      "likes": 147,
+      "label": "negative",
+      "score": -0.9823,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "06:00 kadın mükemmel konuştu bee👏👏👏👏",
+      "likes": 52,
+      "label": "positive",
+      "score": 0.9722,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "birisi ösym'e son kazığını atıp istifa etmiş sanırım.",
+      "likes": 60,
+      "label": "negative",
+      "score": -0.0945,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Derslerde öğretilenle sınavın hiç alakası yok",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.967,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mühendis olmayı düşünüyordum manavcılığa başladın",
+      "likes": 81,
+      "label": "negative",
+      "score": -0.492,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ülkenin en değerli insanlarından biri o konuşan öğretmen",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.9803,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen abla o kadar haklı ki . Anca bu kadar güzel anlatılırdı 🙏🏻👏🏻👏🏻👏🏻👏🏻",
+      "likes": 26,
+      "label": "positive",
+      "score": 0.965,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abi eşşek gibi çalıştım bütün emeğim bütün senem boşa gitti, sosyal hayatım bitti yemin ediyorum sonuç... her şey bu saçma sınav için miydi? Emeğime ağlıyorum şu an ailemin beklentisinin altına düşürdüğün sana ağzıma geleni sayıyorum eyy sınavv.",
+      "likes": 73,
+      "label": "negative",
+      "score": -0.9858,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2019 tayfa çok korkuyor, En başta ben olmak üzere 😦☹🙁",
+      "likes": 122,
+      "label": "negative",
+      "score": -0.9365,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:10 dakikadaki kadın benim derdimi söylüyor tam yaaa",
+      "likes": 91,
+      "label": "negative",
+      "score": -0.4348,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki hoca ne güzel konuşmuş be Ösym seni ALLAH'a havale ediyorum.",
+      "likes": 34,
+      "label": "negative",
+      "score": -0.4069,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam söylemek isteyip söyleyemediğimizi söylediniz. Keşke sizin bakış açınız ösym başkanımızda da olsaydı...Bu kadar insanın hakkını yememiş olurdu.....Haram zıkkım olsun hakkım.........",
+      "likes": 26,
+      "label": "negative",
+      "score": -0.8947,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun sana hocam 👌🧿konuş gözünü seveyim 👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👈👈👈👈",
+      "likes": 174,
+      "label": "positive",
+      "score": 0.8967,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hepimizin gençler olarak hayatı elinden alınıyo farkettiğimizde çok geç olmaz umarım...",
+      "likes": 34,
+      "label": "positive",
+      "score": 0.8372,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:53 içimdekileri söylüyosunuzz hocam birileri savunsun şu ösym kurbanlarını 😔😒",
+      "likes": 30,
+      "label": "negative",
+      "score": -0.9579,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sayın hocamız biz öğrencilerin düşüncülerini ne kadar da güzel anlatmış. Bizim emeğimize değer vermiyorlar. Bizim geleceğimizle oynamaktan başka bir şey yapmıyorlar. Bu zamana kadar hiç alışık olmadığımız soruları önümüze getirip onları o kadar sürede yapmamızı bekliyorlar. İkinci oturumdaki sınav için hiçbir şey demiyorum. Lys gibi olacak dediler ama uzaktan yakından alakası yoktu. Yapabileceğimiz seviyede sorular sormak varken, bizim okumamamız için  elinden gelen her şeyi yapıyorlar. Üçüncü senemdeyim ve iyice psikolojim bozuldu. Ders çalışasım gelmiyor neredeyse her gün stresten ağlıyorum. Bu yazılanları görsünler ve bir şeyleri düzeltsinler yeter artık. Bizi bu duruma getiren o insanlara hakkımı helal etmiyorum. O insanların yatacak yeri yok. Bu kadar insanın hakkına giriyorlar.",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.9747,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "EĞİTİM SİSTEMİMİZİN HÂLİ PÜR MELALİNİ ÖZETLEYEN GÜZEL BİR HİKAYE.\n-----------------------------------------------------\nBir gün ormandaki hayvanlar bir araya gelip okul açmaya karar verirler.\nBir tavşan, bir kuş, bir sincap, bir balık ve yılan balığı yönetim kurulunu oluşturdu.\nTavşan, müfredatta koşmanın bulunmasını istemektedir.\nKuş, uçmanın dahil olmasını, balık yüzmenin dahil olmasını ve sincap, ağaca tırmanmanın mutlaka zorunlu dersler arasında olması gerektiğini söylemektedir.\nBütün bunları bir araya getirip, bir müfredat programı yaptılar ve bütün hayvanların bu dersleri görmesini istediler.\nTavşan koşu dersinden A alıyor olmasına rağmen, ağaca tırmanmak onun için çok ciddi bir sorundu. Sürekli kafa üstü düşüyordu.\nBir süre sonra beyni hasar gördü ve eskisi gibi koşamadı.\nArtık koşuda A almak yerine, C alıyordu. Ve tabii, ağaç tırmanmada ise her zaman zayıf alıyordu.\nKuş, uçmada çok başarılıydı,ama sıra toprak kazmaya geldiği zaman, o kadar başarılı değildi.\nSürekli gagasını ve kanatlarını kırıyordu. Bir süre sonra toprak kazma notu hala F olmasına rağmen, uçma notu C' ye düşmüştü. O' da ağaca tırmanmada çok zorlanıyordu.\nSonuçta sınıf birincisi olan hayvan her şeyi yarım yapabilen, geri zekalı yılan balığı oldu.\nAncak eğitimciler çok mutluydu, çünkü herkes bütün dersleri görüyordu.\n\nVe buna “Geniş Tabanlı Eğitim Sistemi” diyorlardı.",
+      "likes": 31,
+      "label": "positive",
+      "score": 0.9696,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:28 yaa böcek yürüyor üstünde huylandım ıusısbıeneıbnuet",
+      "likes": 119,
+      "label": "negative",
+      "score": -0.7589,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:35 deki hocamı gercekten kutluyorum, çok doğru konuşmuş👏👏👏",
+      "likes": 27,
+      "label": "positive",
+      "score": 0.9855,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:10 \"matematiğide yaptım \" arkadikiler \"afferin koçum \nbenim\"",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.8519,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam seneye soruları siz hazırlayın lütfen !!!",
+      "likes": 31,
+      "label": "negative",
+      "score": -0.7934,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:37 hocam ağzınıza yüreğinize sağlık milli eğitim bakanı olun siz allah aşkına kimse anlamıyor bizi şu sözleri biz söylüyoruz tembelsiniz çalışsanız yaparsınız deniyor oysaki durum çok daha farklı.",
+      "likes": 34,
+      "label": "negative",
+      "score": -0.962,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kaç kişi mezuna kalıyor beğenin bi yalnız hissetmeyelim :D",
+      "likes": 65,
+      "label": "positive",
+      "score": 0.4898,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben daha 16 yaşındayım Yunanistan'da yaşıyorum aynı kafada bir iki Yunan hocam var keşke eğitim sistemini Almanya'da ki gibi yapsalar bölüm bölüm isteyen tarih isteyen matematik bölümüne gitse öyle yapsalar ülkeler çok büyük hızla gelişir.",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.2844,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:28 Tişortteki böcek adamı yemeye gidiyor",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.9257,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "oha 4 ay var çalışmıyorum hep yatıyorum sınavdan sonra beğenin de gelip kendime söveyim",
+      "likes": 41,
+      "label": "negative",
+      "score": -0.9122,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "20 gün kala niye izleyip de psikolojimi bozdum ki şimdi yaa.",
+      "likes": 54,
+      "label": "negative",
+      "score": -0.9144,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:13 cenk tosun kral sınava gırmıs",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.9457,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ablacım sen çok haklısın da\n Biz Truzim için sınav tarihi değiştirebilen  bir sistemin içerisindeyiz. .",
+      "likes": 25,
+      "label": "positive",
+      "score": 0.9219,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İçerden çıkanlar sıraat köprüsünü geçememiş gibi çıkıyor😂🤦",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.6846,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu sene 12.sınıfa gidicem ve sınavı düşünerek baya bir strese giriyorum inşlh yaparım kendime güveniyorum her ne kadar zor da olsa zoru başarmak gerekiyor emeği geçen herkesin emeğinin karşılığını almasını diliyorum",
+      "likes": 28,
+      "label": "positive",
+      "score": 0.6981,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Allahım 2,5 saatlik sınava yıllarca çalışan kullarına yardım et",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.4006,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu hocaya sarılıp öpmek istedim. Hiç tanımadığım bi insana ilk kez bunları hissediyorum. Bisürü soru çözdüm böyle sorular daha ömrümde görmedim normalde 37mat 2yapan ben şimdi...",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.1914,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ya bende sınava girdim zordu , ama insan sınavin şokuyla kolay felan diyo ama alakası yok",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.8967,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ağzına Yüreğine Sağlık Hocam.. \nBizi Anlayan Biri Çıktı",
+      "likes": 38,
+      "label": "negative",
+      "score": -0.2812,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam süper konuşuyorsun da kitaplar olmuş 60 TL.",
+      "likes": 40,
+      "label": "positive",
+      "score": 0.614,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Oturup sadece ağlamak istiyorum😭hocam ösym başkanı olur musnuz😔lütfen cidden duygularıma tercüman olmuşsunuz valla helal olsun👏👏👏",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.5941,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "-sınav nasıldı?\nherkes-çokk zordu...\n-ne istiyorsunuz?\n-,sağlık ,mimarlık ,mühendislik....\n:)",
+      "likes": 24,
+      "label": "negative",
+      "score": -0.1,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yıl 2021 bu videoyu sırf burada konuşan hoca için hala izlerim. Çok delikanlı mert bir insan kendisi. Aklımda artık nasıl kazındıysa.",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.776,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ODTÜ hedefleyen çocuk şuan Erciyes te robot oldu",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8262,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Videonun sonundaki hocam eli öpülesi insansınız",
+      "likes": 12,
+      "label": "negative",
+      "score": -0.8516,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava 2 gün kala kendimi burada buldum",
+      "likes": 24,
+      "label": "neutral",
+      "score": 0.3107,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kadın haklı beyler dağılın",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.9182,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "lütfen bu öğretmeni diikate alın lütfenn halimiz berbat olur yoksa 2019 tayfassıyız",
+      "likes": 25,
+      "label": "negative",
+      "score": -0.9704,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "MEB ve ÖSYM ne yapmaya çalışıyor? Anlattıkları örneği, soruyu sınavda sormuyorlar. Yeter ama ya!",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.5895,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:27 duymadılar hocam",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.8546,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bütün umutlar tükendi",
+      "likes": 23,
+      "label": "negative",
+      "score": -0.4118,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadaşlar tek anlamadığım şey sınava girip derece yapmış bir üniversiteye yerleşmiş kişiler kendilerini tatmin edemeyip neden tekrardan sınavlara giriyorlar onun yerine universiteyi birincilikle bitirsin bide yetişkinlerle bizleri ayırsalar daha iyi olur ya bazıları keyfi olarak giriyor bazen önümüze bile geçiyorlar",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.9043,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Fizik hocama saygılar💚",
+      "likes": 39,
+      "label": "positive",
+      "score": 0.6579,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınav sisteminde durum  hâlâ aynı sadece arada çok doluyorum ve rahatlamak için sondaki hocamızın öğrencilerin sesini duyurmaya çalışmasını izleyip çıkıyorum",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.1421,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sinir sistemini köküne kadar ezberliyorum  ama herkesin bilebileceği bir soru şeklinde soruyorlar eee nerde kaldı çalışanla çalışmayanın farkı",
+      "likes": 35,
+      "label": "negative",
+      "score": -0.7688,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İşaretlemediğim soruların doğru çıkması",
+      "likes": 66,
+      "label": "negative",
+      "score": -0.0837,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abartısız her yayını görmüs ogrenciyim 2 senedir çalışıyorum bu sınava,matematikte denemelerde 30 nete kadar cikiyodum bugün 15 matematik yaptım çözdüğüm bir dünya denemeye alakasızdı matematik.Şu videodaki öğretmen o kadar hakliki ÖSYM başkanı otursa çözemez o soruları.Yazık ya bu sistemde sınava hazirlanan öğrencilere yazik",
+      "likes": 26,
+      "label": "negative",
+      "score": -0.9444,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:28 üstünde böcek yürüyo aaaaaaagggh",
+      "likes": 23,
+      "label": "negative",
+      "score": -0.7853,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğrenci değil makine yetiştiriyorlar",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9177,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7:07 hocam ne yaptınız bu nasıl bir yargı :D",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.5022,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam resmen halimize tercüman oldunuz saolun",
+      "likes": 23,
+      "label": "negative",
+      "score": -0.8548,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kendimden özür diliyorum\nders çalışmadığım için çok pişmanım\nyarın ve pazar günü hiçbir şey yapamayacağım👼🏻",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9581,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hoca ÖSYM başkanı olsun  💕",
+      "likes": 30,
+      "label": "positive",
+      "score": 0.4866,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu soruları tek bir kişi hazırlamıyor ama tek bir kişiden çözülmesi bekleniyor saçmalığın daniskası",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.9551,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:10 teki çocuğun yaşamının son 15 dakikası gibi bir hali var",
+      "likes": 9,
+      "label": "negative",
+      "score": -0.2225,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Aga sınav günleri havalar niye bu kadar kasvetli ya ?",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8455,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Türkcede soru çözmedik bildiğin roman okuduk bu ne ya",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.7669,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocayı tebrik ediyorum duygularımıza tercüman oldu",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.9312,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Umut hep var,. ... taaakii bu videoyu izleyene dek surda sınava kalmış 24 gün o kadar canım sıkıldı ki keşke izlemeseydim.",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.9681,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu hoca her kelimesi mantıklı  her kelimesi bir mantık yatıyor",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.8964,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:28 deki hocam elinizden öpmek istiyorum. Duygularımıza tercüme olmuşsunuz. Allah size uzun ömürler versin.",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.1101,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:45 Konuşun Hocam.",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.4029,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocalarım sizin de sınav hakkındaki düşüncelerinizi merak ediyorum. Buna ait bi video çeker misiniz??",
+      "likes": 17,
+      "label": "neutral",
+      "score": 0.0284,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Özel bazı gruplara bu tarz sorulara yönelik çalışmalar yaptırıldıysa bilmiyorum.\" ama biz öğrencilerimizi bu tarz sorulara hazırlamadık diyor konuşan öğretmenimiz. Ağzına sağlık.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.356,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu ülke şu yüzden gelişmiyor bu yüzden gelişmiyor diyeceğinize öğrencilerin geleceklerini belirleyen sınavları bir gözden geçirmeyle başlayabilirsiniz.",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.8278,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava itiraz eden çalışmayıp iyi yer kazanmayı bekleyen ya da çalıştığını sananlardır",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.2362,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğrenciye ezber eğitim sistemini dayatan bir ülke burası şu soru tipi böyle çözülür diye...Sonra sen birden bunu değiştiremezsin hemde ygs lys mantigiyla gelen bir nesle yani...O altyapiyi verecegin sonraki nesle git sor.",
+      "likes": 16,
+      "label": "negative",
+      "score": -0.9294,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki öğretmen hanım kadar mantıklı konuşan az insan var. Ne olur duy bizi MEB ve ÖSYM",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.6944,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah razı olsun hocamızdan gerçekten duygularımıza tercüman olmuş ❤️👏👏👏👏",
+      "likes": 25,
+      "label": "positive",
+      "score": 0.9565,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:40 la kızım 3 soru çıkmış hep süreklilik limit var diyorsun 40 soruluk sınavda",
+      "likes": 19,
+      "label": "negative",
+      "score": -0.5747,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "8 9 tane boşa moralin mi bozuk kardeşim biz 8 9 nete seviniyoruz",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.6472,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "en az 20bin soru diyor demesinede piyasada en kötü yayın 30 tl iyi yayınlar en az 50 den başlıyor parasını kendisi verecekse ben 20 bin soru çözerim",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.8293,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Onca ay, onca emeği bi anda hiçe saydılar hocam bizi tam olarak anlatmışsınız helal olsun \nBİZ BUNU HAKETMEDİK!.",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.2033,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu sene içimizden geçecekler...",
+      "likes": 5,
+      "label": "neutral",
+      "score": -0.1187,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bence TYT'yi 10.sınıfın sonu gibi,AYT ve diğer sınavları ise 12.sınıfın sonunda yapsalar daha iyi olmaz mı bizler için,bize de yazık her konuyu aklımızda nasıl tutalım",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.9631,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:03'de çocuk sözelden girip nasıl mühendislik seçecek?",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.0357,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu hocayi getir beton yetmez adam iste cesaret iste mertlik iste feraset iste adam gibi adamlik",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9584,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "05:40 abla haklısın da sizin gibi kartalmıs insanlar girince sınava biz sürekli arkaya düşüyoruz 450 puanla 50k ya zor giriyoruz bide sınavın kolay olduğunu düşün gençlerin hepsi yapmış olacak bu şekildede inanılmaz bir yığılma olacaktı açıkçası ben senin doğru bir eğitimci yada araştırmacı olduğuna inanmıyorum",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.2849,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadaşlar lütfen bu videoyu her gördüğünüz yere yayın sondaki öğretmenimizin dedikleri yerine ulaşsın lütfen birileri  bir şey yapmalı",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7691,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Biz öğrencilerin başına bu öğretmen gibi öğretmenler gelsin. Dedikleri o kadar doğru ki. Milyonların aklının tercümanı resmen. İşte gerçek bir öğretmen ♡",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9671,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:49 çok derin...",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.6398,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "26 temmuz sonrası ben de böyle olacağım diye korkuyorum. Allahım sen koru..",
+      "likes": 8,
+      "label": "negative",
+      "score": -0.7391,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan öğretmen duygularıma tercüman oldunuz.",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.7405,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "matematik çok zordu tamamen limit ve süreklilik vardı ne demek ablacım . limit ve süreklilik en kolay konu zaten",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.3285,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "helal olsun be hoca",
+      "likes": 16,
+      "label": "positive",
+      "score": 0.535,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:55 mood",
+      "likes": 43,
+      "label": "neutral",
+      "score": 0.052,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Her zordu dendiğinde kalp atışımın hızlanması..",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.5002,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kapaktaki kızıl saçlı kız ne güzelmiş öyle yav öfff",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.4498,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eğitim sistemi her sınıf için birden değişti ve böylece sınav sistemi de değişti geçen yıla kadar bilgiye odaklı öğrenciler yetiştirilmişken birden bu yıl itibariyle yoruma odaklı öğrenciler yetiştirilmeye başlandı. Peki bilgiye dayalı öğrencileri birden yeni bir sistemle yoruma dayalı bir sınava sokarsanız ne halt yemiş olursunuz?",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.0972,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam ellerinden opuyorum",
+      "likes": 17,
+      "label": "negative",
+      "score": -0.8984,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir öğretmen bütün dersleri ogrenmezken bir öğrenci neden bütün dersleri ogrenmek zorunda 😡 #tyt #ayt #2018",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.7895,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Selam, konusabilecek bir kiz var mi? Sohbet muhabbet edelim can sıkıntısından",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4687,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam öğrencileri en iyi sen anlamışsın. Çok güzel konuştun",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9038,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu kadar mantıklı ve akıcı konuşan bir hocayla karşılaşmadım ağzına sağlık valla aklımdan geçen her şeyi kelimelere dökmüş",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9659,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"biraz zordu bu sefer\" kaç kere girdiyse artık oşıkfjdbloşsfdbg",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.9484,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çıkanlara içerde dayak mı attılar ne yaptılar",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.6629,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Değerli hocamızın da dediği gibi çalışanla çalışmayan bir olmamalıdır. ÖSYM'nin uyguladığı AYT sınavı mantığa dayalı sorular içerir. Fakat eğitim sistemimiz kesinlikle ÖSYM'nin yapmış olduğu AYT sınavı ile uyuşmuyor. Sınav; öğrenci eleyebilmek için yapılıyor fakat AYT sınavı bize öğretilen formatta bir sınav kesinlikle değildi. Çünkü ÖSYM yıllardır öğrencilere ezbere dayalı bir eğitim sistem öğretiyor. Fakat ÖSYM'NİN istediği düşünen, analiz eden, pratik zekalı öğrenciler çıkarabilmek. Maalesef bize bu şekilde eğitim verilmiyor.  Ben 10. sınıfa geçmiş bir öğrenci olarak düşüncelerimi belirtmek istedim. Siz abi ve ablalarıma emeklerinin karşılığını almalarını diliyorum.",
+      "likes": 9,
+      "label": "negative",
+      "score": -0.9004,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim teşekkürler.  Gerçekleri yansıttığınız için.🌹. 😢😢😢 ağlattılar beni. Üniversite  Hayallerim yıkıldı.",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.8536,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kadın ne doğru konuştu ya",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7482,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam kitabib tanesi 50 tl nasıl cözelim gözünü seveyim",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4032,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "matematiği beceremedim deyip 8-9 boş um vardı diyen abi :\\",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7685,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:29 'daki Hocamızı Milli eğitim bakani Yapsınlar.",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.6668,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "arkadaşlar tam 1 yıl 3 ay boyunca gunde 8 saat ders calıştım. bir sayısalcıyım ve tyt den 60 aytden 40 soru cozebıldım. suan cok buyuk bır hayal kırıklıgı yasıyorum ve gelecegıme dair umudum kalmadı.",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9802,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Biz ne yapacaz 2020 tayfası cevap lütfen",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8621,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:27 hocamız ertesi gün kapıda",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0691,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ayt çok zordu çoook",
+      "likes": 26,
+      "label": "negative",
+      "score": -0.8913,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10 bin soru ne ya 1. Siniftan itibaren ev ödevlerimi de katsan 10 bin cikmaz benden",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.3397,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan hoca 10000 soru ne ya kaç yüz bin söylemen lazım",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7325,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "videoyu yayınlama yılına bakmadan izlemişim bende diyorum niye kimse maske takmıyo",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7396,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Off be hocam o nasıl konuşmadır ya.. 😍🙏",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.5125,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:08 kardeş konuşmaya tenezzül bile etmiyor sınavın o kadar kötü geçtiği her şeyden belli 😕😕",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9557,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bi soru sormak istiyorum benim heyecan anında stres oluyor,buna bağlı olarak da mide bulantısı meydana geliyor.\nBenim bu sefer ki sınav da ilk defa giricem ama nasıl atlatabilirim veya nasıl rahat olabilirim?",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6574,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:12 bu kadar net bir cevap olmazdı.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.173,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kısacası robot olmanızı istiyorlar.",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.1915,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Video 3:28 de başlamış",
+      "likes": 9,
+      "label": "neutral",
+      "score": -0.1753,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0.11 de kaslı adam kim ismini bilen varmı instası veya",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.84,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ya hoca hediye gibi birşey ya çok çok çok mantıklı konuşuyor ❤️",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9773,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:48 Hayattan bıkmış",
+      "likes": 15,
+      "label": "negative",
+      "score": -0.9473,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abilerim ablalarım inşallah istediğiniz bölümleri kazanırsınız 😁😁😁😁",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben seneye tyt ve ayt ye gireceğim. Hangi dersleri çözebileceğim",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0225,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yürübe hocam kim tutar siz ağzına dilinize sağlık çok güzel konuştuz",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.2671,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen çok haklı...",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.9806,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Battık battik😔",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.9129,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sınavlar test mi?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0052,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam helal size duygularımıza tercüman oldunuz",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7431,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:45 helal olsun bee hocam çok haklısınız o kadar haklısınız ki 👏👏 çözemeezleerrr",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.9784,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:20 - 4:30 o söz cok doğru",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.6711,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2.38'deki yorum nasıl bir yorum ya:) gülümsetti beni. ama bu durumu çok iyi anlıyorum. saatlerce sınavda kaldıktan sonra dışarı çıkınca insan bir değişik oluyor. hele ki biriyle falan konuşacaksan söyleyeceklerinin mantıklı olması biraz zor oluyor.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9062,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun hocamıza hiç beklediğim tarzda değildi matematik",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.6049,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki Matematik ve Fizik hocasına çok teşekkürler :) umarım duruluruz.çok haklısınız hocam👏👏👏",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9891,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "70 80 tlye satılan  kitapların olduğu dönemde 20 bin soru çözmek ? :/",
+      "likes": 9,
+      "label": "negative",
+      "score": -0.562,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam o kadar test kitabı alacak para mı var allah aşkına",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.412,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Aslında sorular olması gereken şekilde sorulmuş. Günlük hayata uyarlanmış ve matematik için yapılabilecek en mantıklı sistem. Iraksak düşünceyi geliştirmek. Gel gelelim ki ey ösym sen bunu öğretmendin ki çocuklara bunu soramazsın. Eğitim sistemini düzeltmeye sınav sisteminden mi başlayacağız yapmayın allah aşkına okuldaki öğretmeni iyileştirin, her yere meslek lisesi açacağinıza... yazık bu nesil harab oldu hepsinin umutları 2 yıla kaldı. Üniversite mezunu olduğum için şanslı hissettim kendimi. \nAmma edebiyat sorularına kimse laf etmesin son on yılın en boktan edebiyatıydı..",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.4203,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:29 çok doğrusun hocam..",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9126,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "5.00 👏👏katılıyorum kesinlikle",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.9664,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0.49 'daki çocuğun kötü derkenki burukluğu...\nSeni o kadar iyi anlıyorum ki",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.5961,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam konuş helal olsun ellerinden öperim senin kitap çözün diyorsunuz bir kitap 60 TL den başlıyor hocam",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7763,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sınava girmeme 1 ay kalmış ve ben bu videoyu izliyorum",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.265,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "(2:28 abi içine böcek girdi 😂)",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.1067,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:02 deki arkadaș kazandı mı acaba istediği bölümü?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0084,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"peki bu bilim mi\"",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.4308,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenime teşekkürler 6:00",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9811,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:24 bence de bilen yapabilir zaten seçici bi sınav olmalı niye herkesin yapabileceği soruları koysunlar ki?",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.2763,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sizce bu ablamız söyledikleri umurlarındamı .s",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1125,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2021 tayfa ses verin agalarım jzLncskxnxzksn",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.7423,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Keşke 2019 da 12.sınıf olaydım simdi 2020 de yks ye katılacağım\nve çok zor olacak buraya da yazıyorum.",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.5252,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:15 teki genç efsane güzel ama zordu jdndhdh",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.9229,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen ablanin adi ne? Lütfen bilen yazsın.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8248,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mübarekler sanki bizi bilim adamları yapacaklar😅 altı üstü bir üniversite geçiş sınavı bu kadar zor olmaması lazım bence  🤔🤔",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.542,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava girerken makyaj yapıcak kadar ne yaşamış olabilirsiniz ki",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.2757,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocaya helal olsun 👏👏👏",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.8025,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sadece 300 puan almam gerekiyor oda mı zor ya edebiyatım falan iyi benim yapabilirmiyim sizce?",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9049,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bide taa 2018 den bahsediyobbunlar simdi girseler ne derler acaba",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8565,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ösym herhalde bizi profesör sandı tyt dde süre yetmedi ayt de sorular zordu abii :(",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9855,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocaya helal olsun.Adam gibi konuştu ya.Adam akıllı bir eğitim sistemimiz yok.10.000 soru nedir ya ..!Türkiyedeki eğitim sistemini siz düzenleyin bence.",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.8321,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ataşehir Yeni Çamlıca?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0007,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocayı tebrik ediyorum...",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.3597,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O öğretmeni görsem ellerini öperim 😍😍😍\nGerçekten aylardır ifade edemediğim duygularım tam olarak buydu",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.9559,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim...👏👏🌹",
+      "likes": 20,
+      "label": "positive",
+      "score": 0.9094,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "00:20 deki adam kaç yıldır okuyo acaba",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.061,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eğer mezuna kalırda seneye girmem gerekirse benim çalışma isteğim olmayacak. Çalıştığım ne çıktı sınavda kuş kalem uğur böceği yok bilmem ne . Saat gece 3 de 4 de deneme yapardım ben hiç gocunmazdim yayınlanan denemeleri büyük bir dikkatle çözdüm resmen alay ediyorlar bizimle küçük bir benzeme bile yok. Ayrıca sorular çalındı diyorlar  ne yapacaktik soruları da mı biz koruyacaktık ?",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9785,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun hocamıza...",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.208,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:11 off karizmaa",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.2655,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "00:32Ya sen kaç yaşındasın. Sadece merak ettim. Yadırgamıyorum.",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.2043,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal be hocam👏👏",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.0392,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:30 ciddi anlamda doğru söylüyor sürekli zor denemeler çözmüş biri olarak söylüyorum bu zorla alakası yok çok saçma bi mat 2 ydi",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.5939,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki bacım katılıyorum",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.9591,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kamuoyu duydu mu",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1942,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ağzınıza sağlık",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.4846,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ablalarım abilerim,\nHepiniz için hayırlısı olsun çalışanlar emeğinin karşılığını alsın inşallah bu is lgsye döndü 😪😪😭bizde hazırlıksız yakalandik 7. Sınıftan beri çalıştım günde 10 saat 59 tane test kitabi  yüzlerce deneme bitirdim ama hicbir ise yaramadı okul 1. Olan ben ogretmenlerime  sonuçları aciklamaya utanıyorum hayllerimizle oynadılar şuanda intihar etme duygum var en önemlisi istediğim fen lisesi tutmayacak bir anadolu olacak sizler çok çalıştınız ve ne olduysa bizlere oldu ben sunu çok iyi ogrenendimki hayvan gibi çalışıp ezber yapicaksin ben 10 saat çalışıyordum simdi gecemi gunduzume katip o tipi kazanicam şimdiden çalışmaya başladım sizlerde  üzülmeyin lütfen olursa olur olmazsa seneye çok iyi hazırlanıp girrersiniz 😇😇😇😇",
+      "likes": 11,
+      "label": "negative",
+      "score": -0.4552,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "aşırı zordu yaa hiç bölye bi şey beklemiyordumm😣😣😣",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.9643,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu hocanın Milli Eğitim Bakanı olması şartt!!",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.3227,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocamız çok güzel konuşmuş ÖSYM görsün artık bunu. İnsanları robotlaştırıyorlar resmen.😤😤",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.1534,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Beyler geleceğin liseleri meslek 10 numara gidin okuyun zaten türkiye iflas gg",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.8554,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ogretmen abla cok guzel konustu",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.951,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eski YGS LYS sistemi çok çok daha iyidi. Çalışan hakkını alıyordu. 2017 den sonra özellikle Sayısal dersler Matematik çok zorladılar",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.353,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abi senin dediğin konuların hiç birini sormadılar",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.9135,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İstediğim bölüme gidemicem ama yinede bi bölüme atıcam kendimi bir daha bu Saçmalığın içinde bulmak istemiyorum",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9872,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu sene sınava gireceğim ve TYT için 2 saat 15 dk gerçekten çok az! 15-30 dk ek zaman istiyoruz!",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.0601,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10.sınıf fl öğrencisiyim ayt sayısalın çoğunu çözebiliyorum?",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.0961,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sosyal 2 çok zordu..",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7866,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben 9 a gecicem mat i cozmeye çalıştım hep mantik çok çalışan değil çok kitap okuyan şanslı",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.6922,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İneğe bak la 8-9 boşum var diyor üzülüyor",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9492,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ayrıca çalışmadan geldim ne demek..",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8306,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "03:27 seni devletin başına koymak lazım",
+      "likes": 7,
+      "label": "negative",
+      "score": -0.8261,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir kaç test sorusu ile doktor yapan ülkelerden biriyiz",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.1629,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Oturarak başarıya ulaşan tek varlık tavuktur...",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.4506,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Neden her yerde bu video var ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0237,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sınava 130 gün var.şu vidyoyu izleyip cesaretlendim.madem girenlerin %90 ı böyleyse güzelll :D",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.8947,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal hocam düsuncelrimize tercuman oldunuz \nDuy bunlari OSYM",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.8046,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yaklaşıyor yaklaşmakta olan #yks2019",
+      "likes": 8,
+      "label": "neutral",
+      "score": 0.3368,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Neden hep sayısal zor olmak zorunda?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0903,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eşitci olarak girip sozelci olarak çıkmam 😏🤚",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.0829,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Böyle fizik hocam olsun Ben saatte 10k soru çözerim",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.3884,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "55 yaşından sonra sen ne yapacan ya sinavı \nSen git ahiret sınavını düşün avhagafsfa",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.9539,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:24 adam kaç yaşında",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1362,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kapağı yine özenle secmisler",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.2781,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Herkes öğretmeni övmüş ama sınava keyif için giren usta kişiler yüzünden gençlerin sıralaması adil olmuyor.",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.8849,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ZORDU",
+      "likes": 19,
+      "label": "neutral",
+      "score": -0.216,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1 öğretmen her derse giremiyorsa 1 öğrenciden bütün dersleri yapması istenmesi peki ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2641,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben 8.sınıfım daha 😭",
+      "likes": 28,
+      "label": "negative",
+      "score": -0.7961,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2.322.451 kişinin verdiği her 100 lira = 232.245.100 TL eder ve kaç fabrika açardı, 1+1 kaç ev yapardı yapardı, Allah cesazını versin. Matematik bile ÖSYM caps sayfasında alay konusu oldu. Harhalde bu parayla ösym çalışanlarının doluda paramparça olan arabalarını tamir ettirecekler !",
+      "likes": 14,
+      "label": "negative",
+      "score": -0.3259,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "20 Mİ BİN  ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0832,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "siz bide 2021 sınavlarına bakında  ondan sonra yorum yapın",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8885,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "niye orta yaşlılae da girmiş",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8734,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6.17 saniyede hocamızın söylediği inceyi anlayan varmı usta bir şöför dahi olsan senden dünyanın en iyi pilotu olmanızı istiyolar demesi aslında kendi isteklerine göre bizi yönlendiriyorlar peki tek sorum şu bunu yazarken son anda karar verdim bu 460-  510 puan yapan arkadaşlar nasıl bu puanlara çıkıyor ??",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.1654,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bakalım bu sene nasıl girecek ay pardon geçecek",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.2829,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abi ben anlamıyorum ki  bu sınava neden 2.5 m insan giriyor 1 sene 1.5 sene çalışan adamı geçeceğini zanediyor",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8084,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "YAPAN NASIL YAPIYOR ??",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.3445,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu sınav üç sene onceymis 2021 de olan sınav şok etkisi yaptı nolacak bu halimiz",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8022,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:30 Konuşun hocam 👋👋👋",
+      "likes": 3,
+      "label": "neutral",
+      "score": 0.3409,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "evet belki haklsınız ezberci eğitim kötü bir şey daha güzel bir eğitime geçilmeli ama sorun şu ki bize yıllarca bu eğitimi verdiyseler sınavları da ona göre yapmalılar ben 2018 yılında lgs sınavına girdim bize yaptıkları denemelerle hiçbir alakası yoktu sayısal kısmın bize öğrettikleri hiçbir soru tipiyle alakası yoktu bu bizim emeğimize haksızlık bir sayfaya bir soru koyarak bizim bunu 2 dakikada çözmemiz bekleniyor bizi eğiten öğretmenlerimiz bile bu soruları 1 saatte çözüyorsa bizden nasıl yarım saatte çözmemizi bekleyebilirlerki sizce de bu doğru mu?",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9698,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben de diyorum 2021 YKS sınavına girenlerin nasıl matematik feni fizik kimya dersi iyi gecti diyorum 2 yıl önceki videoymuş  yeni farkettim .",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.3916,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "55 yaşındasın ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0022,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunlar kaç yașında?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0017,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:45 burdan başlayıp 7:28 kadar dinlemek yeterli umudunuzu yitirmeniz için",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.2933,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3.30 dk.daki bayan  öğretmen   bu yıl ki  ÖSYM 'yi çok iyi özetlemiş",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6204,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "SINAVLARA NASIL HAZIRLANABİLİRİZ? →→ https://youtu.be/tYFxcGMiDKo ←← NASIL DERS ÇALIŞIP ATAK YAPABİLİRİZ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.184,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan öğretmen ne güzel konuşmuş öyle...Bütün duygularımıza çok güzel bir biçimde tercüman olmuş..Gerçekten eğitim sistemi içler acısı ! Sırf bu sistem yüzünden nice gençlik soldu gitti.Hayal ettiği mesleği yapamadı.Belki de gerçek yeteneğini keşfedemedi.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9499,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğeetmenle ayni fikirleri paylasmiyorum.. Matematik sorularinin bu turde olmasi cok daha guzel.. Ezberlenmis klasik turdeki sorulari ezberleyip sinavda basarili olanlar yerine daha once gormedigi bi soruyla karsilasip kisa surede cozum uretebilen kisiler basariyor. Hayat da boyle değil midir? Bi doktorun onune eli bogazinda yuzu kipkirmizi olmus bir hasta gelince ezberledigi onceki hastalar gibi mi davranmali? Yoksa olayla ilgili hizli bir sekilde analiz mi yapabilmesi daha onemli?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.231,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam çok haklısınız biz küçüklükten mantığımızı geliştirmeden ezbere dayalı hep soru çözdük çözdük şimdi bizden konuyu bilip bir de yorumlamamızı istiyorlar ancak biz böyle alışmadık, hiç bilmeyen biri yorumda ne var diyebilir ancak öyle soru tipleri geliyor ki hocalarımız bile mantığını kuramıyorlar çünkü onlar da böyle mantığa dayalı bir eğitim sisteminden geçmediler. Daha hocalarımız bu şekilde görmemişken bir de bize anlatmaya çalışmaları gerçekten absürt bir durum",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.3544,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:23 o çocuk mu??????",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0131,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bizim böyle hocalara ihtiyacımız var sesimiz oldunuz teşekkür ediyoruz...",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9721,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yanlız videonun resmindeki kız nigar muharreme benzemiyomu?",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9454,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ablam sınavda ishal oldu😔😞😣.(il 2. si dir.) yanımda öylesine ağlıyor ki şuan...\nNe diyeyim, Allah inşAllah gönüllerinize göre versin.",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.5645,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:30 hocam ne güzel konuşmuş 2020yks merakla bekliyorum.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.7468,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:30 da adamın üstünde sinek var",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.6737,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "o konuşan öğretmen o kadar haklı ki",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9562,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:24 deki hoca ağzına sağlık çok doğru konuşmuşsun👏",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9439,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok guzel ve gerçekçi bi yorum.keske birileri gencleri anlasa gercekten turkiyenin genç neslinin halini çok iyi özetlemiş bu hoca",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9597,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "paragraf tarzı matematik sordukları için hocamız böyle konuştu gerçekten sorular türkçe gibi sorulmuştu ilk defa \nbunun bilgisi önceden verilmeliydi",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.2424,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu ögretmen nasıl harika konuşuyor. Çok doğru diyor.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9612,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dil bölümü seçenler acaba sınavda ne çıkacak acaba bilen var mı?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0136,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah bu hocadan razı olsun. Kadın tüm eğitim sistemini 2 dk da özetledi. O kadar haklı ki",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9274,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İlk LGS tayfadanım. Bu öğretmenin dediklerini o kadar iyi anlıyorum ki... Bu video 2018'de atılmış bizim kurban edildiğimiz sene. Cidden o sene neler çektik bir biz bir de Allah biliyor. Sınav sorularını görünce şok olmuştuk",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7548,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:30 adamın tişörtünü üstünde böcek yürüyüşüne nfkcpdskslpdoodkdodldl",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9397,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çalışan düzenli tekrar yapan anlayarak soru çözen ve konuları ezberlemeyip günlük hayattaki mantığını kavrayabilen öğrencilerin yapabileceği bir sınav gibi geliyor bana.Tabi ki bu benim şahsi fikrim sınava girmedim farklı olabilir de.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.5064,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "anlamadım bu sınava son sınıflar giemiyor mu?neden büyük adamlar var?",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8544,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Youtube neden tekrar....",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1839,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:17 pesturkiye degil mi bu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5643,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ÖSYM :Büyük bir masa başında oturup \"bu memleketin çocuklarının ağzını burnunu nasıl kırarız\" diye düşünen bir grup insandır. Allah vicdan versin.",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.292,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kampüs kanalına geldim yorumların kalitesi 100 kat arttı",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6405,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben bunu niye şimdi izledim ki moralim sıfır",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9736,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sonda konuşan öğretmen hanim o kadar çok haklı ki... Tüm duygularımıza tercüman oldu. Umarım bu seslenişi duyarlar !",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.964,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Vay be hayatımda ilk kez bir güzel insandan güzel sözler duyuyorum",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8194,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:29 karınca geçiyor üstünde",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5278,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:55 yürü be ablaa adamsınnn arkandayız",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9002,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abartmayın çok zor değil sınav çalışan geçer kardeşim",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.2453,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Destekliyoruz hocam",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.7778,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ağzınıza dilinize sağlık hocam sesimiz oldunuz teşekkür ederim kalpten",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9673,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "makyajlı almıyorlarmış sınava ya nasıl girmiş bunlar",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8902,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yürüyün be HOCAM!!!",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.836,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kendinizi kandırmayın kadın sınavı 2 yıl geriden takip ediyor herhalde",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.582,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2.30 da adamın tişörtüne böcek tırmanıyor",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.8666,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ordaki hoca 20.000 soru diyor her derstenmi demek istiyor???",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1354,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki öğretmen nasıl güzelce açıkladı her şeyi valla helal olsun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5109,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşun hocam helal olsun... Ağzınıza yüreğinize sağlık",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6357,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunları izleyip psikolojimi bozuyorum sınavdan ağlayarak çıkmamak için çalışıyorum",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9083,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "En az 20 000 soru çözmeden sınava girme! 20 000 soru x 3 dk = 60 000 dk eder. Günde 5 saat soru çözersem 300 dk eder. 200 güne denk geliyor.  Bu da 6.6 ay eder. Yani kaba taslak 7 ay boyunca soru çözmemiz gerekiyor. Geriye kaldı 5 ay ders çalışmak kalıyor.  😀",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8057,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hoca ne konuşmuş bee...her kelimesine katılıyorum",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8782,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "AYT nasıl geçti?  GEÇMEDİ",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.4089,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam mükemmelsiniz ya. En gerçekçi olan budur kesinlikle.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9728,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:44 teki kızın instasi ??",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.2327,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ablanın ellerinden öpmek istiyorum ne kadar doğru konuştu",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2135,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen gibi öğretmen sizin gibi bilgeli kişilere çok ihtiyacımız var çok.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7826,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınav senemde izlemiştim çok şükür geçti o günler",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.7361,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok güzel konuştu be bu öğretmen.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8827,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:30 insan uyarır ya adamın üstünde böcek var",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.7001,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir rüyaydı o insanların gözlerindeki masum yaşlar,ödenemez hakları o masumların... #2018AYT  #2019TYT  #2018YKS 😞",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9134,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Senin Allah'ına kurban hocam \n Keşke herkes sizin gibi zeki ve kıvrak düşünür olsa.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2738,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yah allah senden razı olsun hocam keşke herkes sizin kadar düşünceli olsa ❤️",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8128,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu hocanın ellerinden öpeyim ben mükemmel konuşmuş yaaa",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7321,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "07:40 ne güzel konuşuyor",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.1113,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğrencilerin iç sesi olmuş hocamız takdir ediyorum herkes bu fikirde olmalı",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8833,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal hocam beee . Tüm öğrencilerin sesi oldunuz .! 👏👏👏👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8229,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "55 yaşında sınava girmiş azmine bayildim abla",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8411,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Güzel insan , o kadar doğru konuşmuşsun ki duygularıma tercüman oldun ❤❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9718,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Videoda konuşan öğretmenize aynen katılıyorum çok saygıdeğer ösym lise müfredatımızın neresinde hangi ders kitabında böyle sorular var da çocuklarımıza böyle sorular soruyorsunuz ve bunu sayın bakanımıza da yorum soruları sorduk sayın bakanım,kitap okuyan öğrenciler soruları çözsün diye böyle sorular soruyoruz sayın bakanım diye sunuyorsunuz ve o güzel insanı yanlış yönlendiriyorsunuz ösym samimi değil bu sorular sanki eskiden daha güzel sorular vardı dedirtmek için art niyetli eskiden sistemi elinde tutan kötü güçleri övmek için öğrencilerimize ve velilerimize devletimiz güzel sınav yapamıyor çocuklarımıza haksızlık ediliyor dedirtmek için sübliminal yapıldığını düşünüyorum bu soruları bir öğretmen istese de derste öğrencisine çözemez akıllı tahtaya yansıtsa öğrenci göremez,tahtaya yazmak istese tahta yetmez edebiyat paragrafı gibi de değil ki şu doğru şunu yapmak istemiş diyebilelim bu sorular işlemli ve ilmik ilmik yazılarak çözülüyor öğrencilerimize haksızlık yapıldığını bir öğretmen olarak düşünüyorum...Kazanımlarda ve MEB kaynaklarında olmayan sorular yorum gücü diye sunuluyor bu hoş bişey değil çocuklarımıza yazık...keşke sayın bakanımızla görüşme imkanımız olsa da özel olarak durumdan kendisine bahsedebilseydik gençler eminim bu sene daha güzel bir sınav gelecektir devletimize güvenin o sizlerin sesine kulak verir sizleri seviyorum...son olarak da yetkililerimiz ne yazıkki bu soruları en çok kitap okuyan öğrencilerimiz yapmakta zorlandı kitap okumakla vs ile bu soruların dengesizliği örtülemez...",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.2096,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam o kadar güzel konuşmuşsunuz ki,resmen \"ya işte gerçekler bu ama değişicek mi sanmam\"dedim.\nKeşke kafa yapınız ÖSYM ye nakledilse!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.1248,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6.dakikada söylediği şeye yüzde bir milyon katılıyorum... Her yil bu böyle :((",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9765,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "HELAAAL OLSUN BEEEE HOCAMIZ ÇOK İYİ KONUŞMUŞ TEBRİKLER",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5214,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuşan öğretmen o kadar haklı ki gerçekten icimizdekileri söylemiş şu an düşündüğüm bu Çok haklısınız hocam",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9726,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Son konuşmayı yapan hanımefendiye asıl  ben teşekkür ederim.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9509,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "50 60 yaşındaki abilerimiz ablalarımız sınava girmeseniz nolur ya",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8626,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam allah senden razı olsun gerçekten doğruları söylemişsin helal olsun",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8817,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam mükemmelsiniz ne güzel özetlemiş ya hu",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8349,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun hoacmamm ne güzel konuştun beeee👍👌",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6897,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:56'daki teyze gelecekte ben.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.1509,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim bakın gerçekten haklılıkta zirvedesiniz!!!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9284,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10 15 kitap diyor töbe töbe 2 tane cozsek yeter diyorum =sözelciyim bu arada",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.709,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam kimi kime şikayet ediyorsunuz 😏😏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2708,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ne güzel konuştun yaa👏👏👏👏",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8545,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "5:40 harika yorum",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9893,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim gelin şu sınavı siz yapın. Gerçekten 4 yılda öğrettikleriyle bize dayattıkları sınav arasında dağ kadar fark var. O kadar haklısınız ki. Biz öğrenciyiz, insanız robot değiliz. O kadar saatte o kadar soruyu nasıl yapalım?193 sayfalık kitap mı okuyorum paragraf sorusu mu? Matematiğe bir şey demiyorum bile.... bizi ölçeceğinize bir siz ölçün kendinizi bize sınav hazırlamaya layık mısınız? Birde biz görelim! Hodri meydan!",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.0986,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu videoyu 2018de 10.sinifken izlemistim şimdi 2020 ve ben sınava gireceğim. Bu öğretmenin dediği her şeyi uyguladım ve konuları ezberci olmayan bir sistemle öğrendim. Bakalım sınav sonucum nasıl olacak...",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8832,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4 ay sonra sınavdan çıkınca mükemmel geçti demek istiyorum💛💛💛💛💛🤣🤣🎁🎁🎁🎁🎁🎁🎁🎁",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9557,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3.30 konuşmasına başlayan hanfendiyi ayakta alkışlarım işte hoca işte hayatı yorumlayan kadın 👏👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.3301,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yürüyün öğretmenim arkandayız.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8892,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:32 adamım üstündeki böcük",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.963,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu soruları kim hazırlıyo ya.akademisyenler girmiyo sınava. Öğrenciler giriyo duyuyomusunuz bakanlarrrrr.Resmen hakkımızı yiyiyorlar.",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8495,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "02.30 da adamın üzerinde böcek geziniyor",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8822,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam mükemmel konuştunuz tebrik ederim canı gönülden 🧿♥️",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9894,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu öğretmeni meb bakanı yapacaksın tüm çoçuklar rahat eder",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8855,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:00'deki teyze alışılmamış soruları görünce ve kendisi de yapamayınca kızmış tabi :D",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8621,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ya ne kadar guzel anlatmış hoca",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.7564,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:28 adamın üstünde böcek geziyo😅",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.1171,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3.12 reis o nası cooluktur \"ödtü hedefliyorum.\" inşallah şu an ödtü'de okuyosundur kral♥️",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7965,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:29 da adamın üstünde böcük var",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.843,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava 1.5 ay sonra girecek bir öğrenci olarak sondaki öneri korkutmadı değil 😂😂",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8328,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam siz mükkemmelsiniz 💝 keşke herkes sizin gibi olsa",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9455,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Adamın gömleğindeki böceği bir ben mi fark ettim",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8895,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kaldık üniversite  sınavında 🧨🧨🧨🧨🧨",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.1696,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O:52 mert öcal",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.2248,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen çok doğru söylemiş.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.7894,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Abla ağzına kurban be ne dediyse yüzde yüz katılıyorum",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6495,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hoca da niye 2 tane gözlük var? 03:30",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0723,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu güzel kadını milli eğitim bakanı yapın lütfen",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8315,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen hanım efendi. Çok şefaf ve gerçekleri söylemesi beni mutlu etti ama sadece düşündüklerimi söylemesi. Onun dışında yks2020 sınavına cok az kaldı. vüris ve stresle geçiyor her dakikamız sadece baraji düşürmekle olmuyo bu işler soru tipleri çok gereksiz ne yani kara yolundan vapurla geçelim..",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4906,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2.30 da çocuğun tişörtünden böcek boynuna çıkıyo beyaz tişörtlü",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6533,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "beklediğimden daha kolaydı diyen çocuk napıyo şuan",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.0756,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Olm ne yapacaksınız inşaat mühendisliğini",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.877,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3.50 konuş be hocam duyur sesimizi",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9174,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam birde 2019 ve2020 sorun hocam",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7746,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen Hanım sizi sarılıp ağlamak istiyorum....",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7708,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok şey isteniyor. Üniversite kazanamayan biri bile 12 yıl eğitim alıyor gerçekten yazık giden yıllarımıza...",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9812,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:17 bütün meseleyi anlatmış👍",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8713,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eğitim sistemini ezber üstüne kurdunuz sonra da mantık mantık dediniz anca böyle sistem yaparsınız",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6987,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "MIT e gitmek istiyorum nasıl yapacağımı şimdiden düşünmem gerekiyor",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.1531,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben matematikte 3 netim çıksa kendimi profesör zannediyorum adam 8 boşum vardı çok üzüldüm diyor..😂",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.7439,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava üç ay kalmışken moralim daha da bozuldu teşekkürler ösym",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9647,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Helal olsun hocam ağzınıza sağlık umarım  ösym sesinizi duyar",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8171,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O kadar haklı ki inşallah 2020 böyle olmaz",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8794,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "+1 Verdiği pratik bilgilerle kodlayıcı öğretimiyle öğrenci için bir numaralı kanal... Tonguç kampüsün çok önemli katkılarıyla ilk senemde özel eğitim öğretmenliğini kazandım. Kendimi bu mesajı yazmakta borçlu hissettim. Talha hocaya minnettarım. +1",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9872,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam cok guzel konustun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9424,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Neredeyse 2 yıl boyunca çalışıyoruz ve bütün emeklerimiz boşa gidiyor SİSTEM AŞIRI SAÇMA bir sürü genç insanı harcıyorsunuz.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9719,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "En sonda ÖĞRETMENİN ellerinden öpeyim",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5703,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "06:07 hocam ağzınıza sağlık sırf bu sebeplerde dolayı contayı sıyırdım sıyırıcam teog geldi ben ve yaşıtlarımı buldu yks bu sene yine ben ve yaşıtlarımı buldu ben artık hiçbirşey demiyorum hakkımızı yiyen herkesin hakkını bulmasık dileğiyle",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.2734,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ben o öğretmenin ellerinden öperim",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7732,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hoca ne güzel konuşmuş be",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7685,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7 gün kala izleyince de tadından geçilmiyor yahu. Bari gidem de az çalışam.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.738,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:00 bunların yüzünden zorlanıyoruz dilimlerimiz oynuyor",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8552,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hoca duygularımı tercüme etti..",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2471,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne kadar güzel konuşmuş Öğretmen hanım.Çok haklııı çoookkkk",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9589,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6:33 abla sen kralsın👍",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.2546,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne güzel konusmussun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8218,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bunu izleyince bana bi özgüven geldi yaaa☺☺☺",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9307,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3:50 deki kadın sen kralsın♥️",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.0906,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "03:18 güzel kız",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8714,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Nasıl gecti:kötü \nNereyi istiyorsun:otdu",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8449,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "AYT ne la?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0468,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bunlar nasıl 12 la hepsi benden 10 yaş büyük gösteriyor",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8019,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu hoca hangi lisedeyse elini öpmeye gidicem 👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.738,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocamiz çok  hakli  👏👏👏👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9765,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen doğru söylüyor arkanızdayız hocam 👏\nİnşallah başarırsınız\n👑👑👑👑👑👑👑👑👑👑",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9793,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sondaki hocamıza helal olsun👍👏👏👏🌸",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9253,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Süper konuştu hoca helall olsun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8659,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Gerçekten zordu geçen sene bende girdim ama bu sene inşallah zor olmaz herkes emeğinin karşılığı alır 🙏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5072,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu konuşan hocanın elini ayağını öpmek istiyorum milli eğitim bakanı olsa ne olurdu sanki yaa icimizdeki her şeyi söylemiş  yani 😍😍😍",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4838,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ah be hocam konuşmanız hemen bile unutuldu",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7946,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "O hocanın ellerinden öpüyorum",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2299,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yarın sınava giricem dua edin be gözünüzğ seviyim.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.5923,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Milli eğitim kitapların hiç öğretmen anlatmicakmis gibi hazırlanması lazım okul okul farklılık gösterir bazı okullarda öğretmenler gerçekten ders anlatamiyor gerçek yapamıyorlar ÖSYM nin sınavları profesyonel bir öğretmenler tarafından konu konu her detalya nltipmis gibi soru getiriyorlar  her seviyeye uygun değil",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9884,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam sizin ellerinizden öperim çok haklısınız",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9645,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ne güzel anlatmış   öğretmen",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.6624,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "içimizdeki sessiniz hocam",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5681,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam Yks değil de benim kardeşim teoga girdi bilmediği konu yoktu ama soruları ben çözemedim bazılarını saçmalıyorlar gerçekten",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9841,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocaya tesekur ederim derdimin dermani",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9031,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "adam sözelci ama elektrik istiyo sdfkjsdhgfs",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8464,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ne zamandır karşıma çıkıyor artık izlim bari 🤦 sonuç ;\n- zordu.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9017,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ALLAH razı olsun",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7786,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Aynısını msü içinde yapsanız",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.1156,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Varya bu hocamın canını yiyim 👏👏👏👏👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6661,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bravo Hocam👏👏👏",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9742,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ALLAHTAN BU VİDEOYU İZLEDİM DAHA 4 YILIM VAR TEMELİNİ SAĞLAM TUTARIM",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6212,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ilk okulumu geçirdiğim okulu gösterip gönderme yapıyorsun.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9714,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Okuldaki öğretmenler 20 yıl önceki bakış açısıyla konu anlatır ÖSYM bugünkü bakış açısıyla soru hazırlar ,kendi ile çelişen bir kurum ..",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7666,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen ne güzel konuşmuş bee çok haklı",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9235,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ya 3 senedir kapaktaki kadına her anasayfama düştüğünde düşüyorum. Okul bitecek neredeyse bir kere izlemedim bu videoyu aşık olmayalım diye, yine izlemiyorum anasını satayım. Abi tam uğruna kariyer yakıp kilometrelerce yol gitmelik ayrıca sadakatle sarhoş aşk ile manyak etmelik hatun saygılar...",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9536,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sonlarda ki abla icimdekilerine tercüman olmuş  helal olsun",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.2411,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmen Hanım Abla sen bakan olsana",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8343,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Birazda zorluklar bizim on yargılı davranisimizdan önüne gelen mat demiş yav mat zor değil biraz üstüne düşülse biraz sevilse en çok yapılacak ders matematikdir biraz on yargıyı kiralim",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.0164,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Teyze Allah aşkına 55 yaşındasın ne işin var üniversite sınavında ya aradan çekilin de gençlerin önü açılsın sizden geçmiş artık bizim geleceğimizi engellemeyin ya",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9468,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Allah senden razi olsun kadin",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6293,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ilk bastaki adamin siniri neydi oyle bir kufur etmedigi kalmisti...🤣😂\nAma o ogretmen harbiden iyu konustu temel iyi olacak kardesim...",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4102,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yeşil kazakli ablam öğretmenim ağzına yüreğine sağlık 👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏👏",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.752,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:05 deki kadın resmen özetleri her şeyi",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7248,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu  fizikçi  adam gibi  konuştu        ama  ösym tınlarsa",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8561,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sınava son birkaç gün kalmış bu video niye karşıma çıktı :))",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.6971,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ortaöğretimdeki bu sistem hiçbir şekilde öğretmiyor. 10bin 20bin soru çözen adam mantığını kavramıyor, artıık soruyu ezberlemiş oluyor.",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9064,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4:20 de ki hocam siz kraliçesiniz",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4294,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2.44 deki kızı bulalım ya hfhrhfjf",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7483,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:44 instagramı bulan var mı",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0115,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hocam ağzınıza sağlık",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4846,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Öğretmenim yorumunuz için size çok teşekkür ederim",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9768,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "sondaki ogretmenin dedigi kadar haklı bir konusma gormedim baskan sen keske meb müdürü olsan :(",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.9114,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:15 arkadaş ikizler burcu galiba o nasıl giriş 😂😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0455,
+      "date": "2020-12-24",
+      "is_toxic": false
+    }
+  ]
+}

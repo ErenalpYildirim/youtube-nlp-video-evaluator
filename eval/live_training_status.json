@@ -2,7 +2,7 @@
   "status": "completed",
   "model": "Stage 2B: XLM-RoBERTa + Human-Labeled GoEmotions (ACL 2020)",
   "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
-  "message": "Done in 10m 01s! GoEmotions F1: 0.626 -> 0.740 | 3Blue1Brown Neg: 27 -> 12 | TR F1: 0.913",
+  "message": "Done in 10m 01s! GoEmotions F1: 0.626 -> 0.740 | 3Blue1Brown Pred. Neg: 17 -> 12 | TR F1: 0.913",
   "epoch": 2,
   "total_epochs": 2,
   "global_step": 876,

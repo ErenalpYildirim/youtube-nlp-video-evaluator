@@ -370,7 +370,7 @@ def run_stage2b_goemotions() -> None:
     print(f"  GoEmotions Human Test ({len(ge_true):,}): {s1_ge_test['macro_f1']:.4f} -> {s2b_ge_test['macro_f1']:.4f} ({s2b_ge_test['macro_f1'] - s1_ge_test['macro_f1']:+.4f})")
     print(f"  EN TweetEval Test    (12,284): {s1_en_test['macro_f1']:.4f} -> {s2b_en_test['macro_f1']:.4f} ({s2b_en_test['macro_f1'] - s1_en_test['macro_f1']:+.4f})")
     print(f"  TR Winvoker Test      (5,000): {s1_tr_test['macro_f1']:.4f} -> {s2b_tr_test['macro_f1']:.4f} ({s2b_tr_test['macro_f1'] - s1_tr_test['macro_f1']:+.4f})")
-    print(f"  3Blue1Brown False Negs (/497): Stage 1={s1_3b1b['negative_count']} ({s1_3b1b['negative_pct']}%) | Stage 2A(Auto-Noisy)=27 (5.4%) | Stage 2B(Human GoEmotions)={s2b_3b1b['negative_count']} ({s2b_3b1b['negative_pct']}%)")
+    print(f"  3Blue1Brown Pred. Negs (/497): Stage 1={s1_3b1b['negative_count']} ({s1_3b1b['negative_pct']}%) | Stage 2B(Human GoEmotions)={s2b_3b1b['negative_count']} ({s2b_3b1b['negative_pct']}%)")
     print(f"  Audit Cases Correct          : Stage 1={s1_3b1b['audit_correct']} -> Stage 2B={s2b_3b1b['audit_correct']}")
     for r in s2b_3b1b["audit_cases"]:
         mark = "OK" if r["correct"] else "MISS"
@@ -443,7 +443,7 @@ def run_stage2b_goemotions() -> None:
             "device": torch.cuda.get_device_name(0) if use_amp else "CPU",
             "message": (
                 f"Done in {_fmt_duration(total_sec)}! GoEmotions F1: {s1_ge_test['macro_f1']:.3f} -> {s2b_ge_test['macro_f1']:.3f} | "
-                f"3Blue1Brown Neg: 27 -> {s2b_3b1b['negative_count']} | TR F1: {s2b_tr_test['macro_f1']:.3f}"
+                f"3Blue1Brown Pred. Neg: {s1_3b1b['negative_count']} -> {s2b_3b1b['negative_count']} | TR F1: {s2b_tr_test['macro_f1']:.3f}"
             ),
             "epoch": epochs,
             "total_epochs": epochs,

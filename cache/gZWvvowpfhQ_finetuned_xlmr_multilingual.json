@@ -9,7 +9,7 @@
     "like_count": null,
     "published_at": null
   },
-  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "model_name": "Fine-Tuned XLM-RoBERTa (EN + TR, Stage 2B)",
   "stats": {
     "total_fetched": 150,
     "valid_comments": 150,
@@ -17,22 +17,22 @@
     "toxic_count": 5
   },
   "evaluation": {
-    "overall_score": 52.1,
-    "sentiment_score": 44.8,
+    "overall_score": 54.0,
+    "sentiment_score": 47.0,
     "community_health_score": 93.3,
-    "polarization_index": 0.6,
+    "polarization_index": 0.52,
     "confidence_level": "High",
-    "verdict": "Polarized / Controversial",
+    "verdict": "Mixed / Neutral",
     "distribution": {
-      "positive": 30.0,
-      "neutral": 18.7,
-      "negative": 51.3
+      "positive": 26.0,
+      "neutral": 35.3,
+      "negative": 38.7
     },
     "summary_bullets": [
-      "Evaluated across 150 valid viewer comments with an overall score of **52.1/100 (Polarized / Controversial)** — 30.0% positive, 18.7% neutral, and 51.3% negative.",
-      "Strong audience disagreement detected (Polarization Index: 0.60).",
-      "Highest viewer satisfaction observed in **Usefulness & Value** (41.0/100 across 2 mentions).",
-      "Primary area for improvement: **Content & Accuracy** (32.8/100 across 2 mentions).",
+      "Evaluated across 150 valid viewer comments with an overall score of **54.0/100 (Mixed / Neutral)** — 26.0% positive, 35.3% neutral, and 38.7% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.52).",
+      "Highest viewer satisfaction observed in **Explanation & Clarity** (45.0/100 across 7 mentions).",
+      "Primary area for improvement: **Content & Accuracy** (32.6/100 across 2 mentions).",
       "Community Health rated **93.3/100** (0 spam filtered, 5 toxic comments flagged)."
     ]
   },
@@ -40,24 +40,24 @@
     {
       "aspect": "Explanation & Clarity",
       "mentions": 7,
-      "score": 35.0,
-      "avg_sentiment": -0.301,
+      "score": 45.0,
+      "avg_sentiment": -0.1,
       "positive_ratio": 28.6,
-      "negative_ratio": 71.4
+      "negative_ratio": 42.9
     },
     {
       "aspect": "Content & Accuracy",
       "mentions": 2,
-      "score": 32.8,
-      "avg_sentiment": -0.344,
+      "score": 32.6,
+      "avg_sentiment": -0.349,
       "positive_ratio": 0.0,
       "negative_ratio": 50.0
     },
     {
       "aspect": "Usefulness & Value",
       "mentions": 2,
-      "score": 41.0,
-      "avg_sentiment": -0.18,
+      "score": 39.1,
+      "avg_sentiment": -0.218,
       "positive_ratio": 50.0,
       "negative_ratio": 50.0
     }
@@ -66,73 +66,73 @@
     {
       "term": "bad",
       "count": 23,
-      "avg_sentiment": -0.342,
+      "avg_sentiment": -0.341,
       "tfidf_weight": 0.0641
     },
     {
       "term": "rewind",
       "count": 19,
-      "avg_sentiment": -0.179,
+      "avg_sentiment": -0.099,
       "tfidf_weight": 0.0602
     },
     {
       "term": "don",
       "count": 11,
-      "avg_sentiment": -0.297,
+      "avg_sentiment": -0.206,
       "tfidf_weight": 0.0301
     },
     {
       "term": "good",
       "count": 9,
-      "avg_sentiment": 0.118,
+      "avg_sentiment": 0.092,
       "tfidf_weight": 0.0332
     },
     {
       "term": "hate",
       "count": 9,
-      "avg_sentiment": -0.669,
+      "avg_sentiment": -0.518,
       "tfidf_weight": 0.033
     },
     {
       "term": "remember",
       "count": 9,
-      "avg_sentiment": -0.629,
+      "avg_sentiment": -0.326,
       "tfidf_weight": 0.0291
     },
     {
       "term": "dislike",
       "count": 9,
-      "avg_sentiment": -0.394,
+      "avg_sentiment": -0.127,
       "tfidf_weight": 0.0279
     },
     {
       "term": "dislikes",
       "count": 9,
-      "avg_sentiment": -0.075,
+      "avg_sentiment": 0.021,
       "tfidf_weight": 0.0273
     },
     {
       "term": "most",
       "count": 7,
-      "avg_sentiment": -0.547,
+      "avg_sentiment": -0.238,
       "tfidf_weight": 0.0208
     },
     {
       "term": "cringe",
       "count": 6,
-      "avg_sentiment": -0.221,
+      "avg_sentiment": -0.191,
       "tfidf_weight": 0.0319
     },
     {
       "term": "history",
       "count": 5,
-      "avg_sentiment": -0.594,
+      "avg_sentiment": -0.416,
       "tfidf_weight": 0.0214
     },
     {
       "term": "internet",
       "count": 4,
-      "avg_sentiment": 0.323,
+      "avg_sentiment": 0.22,
       "tfidf_weight": 0.0235
     }
   ],
@@ -141,110 +141,110 @@
       "time": "03:11",
       "seconds": 191,
       "mentions": 1,
-      "avg_sentiment": 0.924
-    },
-    {
-      "time": "03:45",
-      "seconds": 225,
-      "mentions": 1,
-      "avg_sentiment": -0.777
+      "avg_sentiment": 0.699
     },
     {
       "time": "06:52",
       "seconds": 412,
       "mentions": 1,
-      "avg_sentiment": 0.709
-    },
-    {
-      "time": "03:26",
-      "seconds": 206,
-      "mentions": 1,
-      "avg_sentiment": -0.177
+      "avg_sentiment": 0.312
     },
     {
       "time": "05:26",
       "seconds": 326,
       "mentions": 1,
-      "avg_sentiment": -0.168
+      "avg_sentiment": -0.105
     },
     {
       "time": "03:02",
       "seconds": 182,
       "mentions": 1,
-      "avg_sentiment": 0.035
+      "avg_sentiment": 0.09
+    },
+    {
+      "time": "03:45",
+      "seconds": 225,
+      "mentions": 1,
+      "avg_sentiment": 0.058
+    },
+    {
+      "time": "03:26",
+      "seconds": 206,
+      "mentions": 1,
+      "avg_sentiment": -0.007
     }
   ],
   "highlights": {
     "top_positive": [
       {
-        "text": "tbh this is their best rewind",
-        "likes": 2,
-        "score": 0.9834,
+        "text": "Thank you so much.",
+        "likes": 6,
+        "score": 0.992,
         "label": "positive",
-        "date": "2026-11-24"
+        "date": "2026-01-24"
       },
       {
         "text": "I love corporate slop mmmm 😋",
         "likes": 9,
-        "score": 0.9804,
+        "score": 0.9823,
         "label": "positive",
         "date": "2026-09-24"
       },
       {
         "text": "i can't lie this is actually really good",
         "likes": 1,
-        "score": 0.9784,
+        "score": 0.9809,
         "label": "positive",
         "date": "2026-12-10"
       },
       {
-        "text": "Nice try YT the internet doesnt forget",
-        "likes": 103,
-        "score": 0.9706,
+        "text": "tbh this is their best rewind",
+        "likes": 2,
+        "score": 0.9808,
         "label": "positive",
-        "date": "2026-01-24"
+        "date": "2026-11-24"
       },
       {
-        "text": "it makes me really happy that even a re-upload still has more dislikes than likes",
-        "likes": 8,
-        "score": 0.9655,
+        "text": "The only good part of this is thing that Jaiden put a PewDiePie reference 😭\n\nAlso thanks for uploading this",
+        "likes": 99,
+        "score": 0.9801,
         "label": "positive",
-        "date": "2026-03-24"
+        "date": "2026-01-24"
       }
     ],
     "top_negative": [
       {
-        "text": "What a bummer they deleted all of them, I don't think it was worth it",
-        "likes": 5,
-        "score": -0.9829,
+        "text": "I hate how 2020-2024 this feels",
+        "likes": 478,
+        "score": -0.9458,
         "label": "negative",
-        "date": "2026-02-24"
-      },
-      {
-        "text": "this is worse and lazier than i remember 😭",
-        "likes": 2,
-        "score": -0.9797,
-        "label": "negative",
-        "date": "2026-12-18"
-      },
-      {
-        "text": "Was So Bad The Company Disowned It 😭",
-        "likes": 3,
-        "score": -0.9777,
-        "label": "negative",
-        "date": "2026-10-24"
-      },
-      {
-        "text": "Disliked the video, not the uploader 🥹",
-        "likes": 4,
-        "score": -0.9724,
-        "label": "negative",
-        "date": "2026-10-24"
+        "date": "2026-01-24"
       },
       {
         "text": "the dialouge feels ai generated as fuck.",
         "likes": 1,
-        "score": -0.9718,
+        "score": -0.9348,
+        "label": "negative",
+        "date": "2026-12-18"
+      },
+      {
+        "text": "Disliked the video, not the uploader 🥹",
+        "likes": 4,
+        "score": -0.9334,
+        "label": "negative",
+        "date": "2026-10-24"
+      },
+      {
+        "text": "6 years later I still hate it.",
+        "likes": 819,
+        "score": -0.9307,
+        "label": "negative",
+        "date": "2026-01-24"
+      },
+      {
+        "text": "this is worse and lazier than i remember 😭",
+        "likes": 2,
+        "score": -0.9293,
         "label": "negative",
         "date": "2026-12-18"
       }
@@ -253,36 +253,36 @@
       {
         "text": "YOU CAN'T DELETE YOUR MISTAKES, WE'LL JUST REUPLOAD THEM",
         "likes": 5300,
-        "score": 0.1127,
-        "label": "positive",
+        "score": 0.0314,
+        "label": "neutral",
         "date": "2026-01-24"
       },
       {
         "text": "This feels like AI slop before it was a thing.",
         "likes": 3100,
-        "score": -0.3264,
-        "label": "negative",
+        "score": -0.1436,
+        "label": "neutral",
         "date": "2026-04-24"
       },
       {
         "text": "Now I understand why this video had 20m dislikes",
         "likes": 2500,
-        "score": -0.8874,
+        "score": -0.6976,
         "label": "negative",
         "date": "2026-01-24"
       },
       {
         "text": "It's because of this that we don't have the dislike button anymore 😭😭😭😭",
         "likes": 2300,
-        "score": -0.743,
+        "score": -0.7088,
         "label": "negative",
         "date": "2026-08-24"
       },
       {
         "text": "I love the fact that people united to dislike this video too",
         "likes": 1800,
-        "score": -0.1136,
-        "label": "negative",
+        "score": 0.9185,
+        "label": "positive",
         "date": "2026-03-24"
       }
     ]
@@ -291,8 +291,8 @@
     {
       "text": "YOU CAN'T DELETE YOUR MISTAKES, WE'LL JUST REUPLOAD THEM",
       "likes": 5300,
-      "label": "positive",
-      "score": 0.1127,
+      "label": "neutral",
+      "score": 0.0314,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -300,23 +300,23 @@
       "text": "It's because of this that we don't have the dislike button anymore 😭😭😭😭",
       "likes": 2300,
       "label": "negative",
-      "score": -0.743,
+      "score": -0.7088,
       "date": "2026-08-24",
       "is_toxic": false
     },
     {
       "text": "This feels like AI slop before it was a thing.",
       "likes": 3100,
-      "label": "negative",
-      "score": -0.3264,
+      "label": "neutral",
+      "score": -0.1436,
       "date": "2026-04-24",
       "is_toxic": false
     },
     {
       "text": "I love the fact that people united to dislike this video too",
       "likes": 1800,
-      "label": "negative",
-      "score": -0.1136,
+      "label": "positive",
+      "score": 0.9185,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -324,7 +324,7 @@
       "text": "Now I understand why this video had 20m dislikes",
       "likes": 2500,
       "label": "negative",
-      "score": -0.8874,
+      "score": -0.6976,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -332,15 +332,15 @@
       "text": "The dislikes were so bad that deleting dislikes wasn't good enough, so they deleted the video. Incredible.",
       "likes": 164,
       "label": "negative",
-      "score": -0.937,
+      "score": -0.9078,
       "date": "2026-05-24",
       "is_toxic": false
     },
     {
       "text": "I don’t remember it being this bad. They were right.",
       "likes": 739,
-      "label": "negative",
-      "score": -0.1643,
+      "label": "neutral",
+      "score": -0.0158,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -348,7 +348,7 @@
       "text": "Now i remember why i hate it. It was so artificialy cooperate",
       "likes": 365,
       "label": "negative",
-      "score": -0.8102,
+      "score": -0.687,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -356,7 +356,7 @@
       "text": "As much as I hate this rewind, I was surprised youtube deleted it",
       "likes": 742,
       "label": "negative",
-      "score": -0.7237,
+      "score": -0.4585,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -364,7 +364,7 @@
       "text": "so people were actually able to generate AI slop before the AI <3",
       "likes": 63,
       "label": "positive",
-      "score": 0.6157,
+      "score": 0.5166,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -372,7 +372,7 @@
       "text": "Crazy how they introduce kpop like it's a new trend as if 2012 rewind didn't have Psy with gangnam style already",
       "likes": 766,
       "label": "positive",
-      "score": 0.5304,
+      "score": 0.5909,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -380,15 +380,15 @@
       "text": "And now they deleted dislikes for shorts.",
       "likes": 126,
       "label": "neutral",
-      "score": -0.1523,
+      "score": -0.1437,
       "date": "2026-07-24",
       "is_toxic": false
     },
     {
       "text": "They put me in timeout so I have to wait 24hrs to upload 2019",
       "likes": 953,
-      "label": "negative",
-      "score": -0.5608,
+      "label": "neutral",
+      "score": -0.1951,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -396,7 +396,7 @@
       "text": "I still come back to this video whenever I regret my life choices, just to remind myself that it could always be worse",
       "likes": 147,
       "label": "negative",
-      "score": -0.3636,
+      "score": -0.5002,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -404,7 +404,7 @@
       "text": "6 years later I still hate it.",
       "likes": 819,
       "label": "negative",
-      "score": -0.8694,
+      "score": -0.9307,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -412,7 +412,7 @@
       "text": "Man... time were simple back then, when only thing we hate collectively is just this rewind.",
       "likes": 136,
       "label": "negative",
-      "score": -0.5289,
+      "score": -0.6418,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -420,7 +420,7 @@
       "text": "I hate how 2020-2024 this feels",
       "likes": 478,
       "label": "negative",
-      "score": -0.9687,
+      "score": -0.9458,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -428,7 +428,7 @@
       "text": "Watching Gabbie Hanna talk about mental health and how important it is to talk about it is insane",
       "likes": 59,
       "label": "positive",
-      "score": 0.6819,
+      "score": 0.524,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -436,7 +436,7 @@
       "text": "I don't know whether I should like or dislike this",
       "likes": 460,
       "label": "neutral",
-      "score": -0.0517,
+      "score": -0.0288,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -444,7 +444,7 @@
       "text": "It's insanehow poorly this one aged, everyone is more divided than ever now",
       "likes": 32,
       "label": "negative",
-      "score": -0.9323,
+      "score": -0.7736,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -452,7 +452,7 @@
       "text": "No amount of nostalgia is saving this one 💔",
       "likes": 261,
       "label": "negative",
-      "score": -0.26,
+      "score": -0.52,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -460,15 +460,15 @@
       "text": "I guess YouTube hated this as well",
       "likes": 107,
       "label": "negative",
-      "score": -0.7428,
+      "score": -0.4403,
       "date": "2026-02-24",
       "is_toxic": false
     },
     {
       "text": "6:52 This meme never gets old",
       "likes": 205,
-      "label": "positive",
-      "score": 0.7086,
+      "label": "neutral",
+      "score": 0.3123,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -476,7 +476,7 @@
       "text": "They really thought they cooked with this and then hoped we'd forget",
       "likes": 136,
       "label": "neutral",
-      "score": -0.3281,
+      "score": 0.1073,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -484,7 +484,7 @@
       "text": "Making the most disliked YouTube video ever than deleting the dislike counter is greatest “admin privilege” to date",
       "likes": 12,
       "label": "positive",
-      "score": 0.3061,
+      "score": 0.1856,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -492,7 +492,7 @@
       "text": "Nice try YT the internet doesnt forget",
       "likes": 103,
       "label": "positive",
-      "score": 0.9706,
+      "score": 0.9671,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -500,15 +500,15 @@
       "text": "Disliked for history’s sake",
       "likes": 371,
       "label": "negative",
-      "score": -0.8873,
+      "score": -0.8912,
       "date": "2026-01-24",
       "is_toxic": false
     },
     {
       "text": "This isn’t as bad as I originally thought",
       "likes": 18,
-      "label": "positive",
-      "score": 0.5976,
+      "label": "negative",
+      "score": -0.4555,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -516,7 +516,7 @@
       "text": "honetly this feels so nostalgic, even if its bad",
       "likes": 58,
       "label": "positive",
-      "score": 0.7455,
+      "score": 0.76,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -524,7 +524,7 @@
       "text": "the fact that they wanted to make it so good and listen to what everyone wanted and then it turned out to be a disaster 😭",
       "likes": 28,
       "label": "negative",
-      "score": -0.6482,
+      "score": -0.2154,
       "date": "2026-04-24",
       "is_toxic": false
     },
@@ -532,7 +532,7 @@
       "text": "Markass Brownie",
       "likes": 66,
       "label": "neutral",
-      "score": 0.0848,
+      "score": 0.0528,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -540,7 +540,7 @@
       "text": "I unironically miss this era.",
       "likes": 43,
       "label": "negative",
-      "score": -0.0197,
+      "score": -0.5194,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -548,7 +548,7 @@
       "text": "YouTube Rewind will never be erased from the internet.",
       "likes": 30,
       "label": "neutral",
-      "score": 0.3929,
+      "score": -0.1105,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -556,7 +556,7 @@
       "text": "Just remember, this is the reason why YouTube removed the dislike count.",
       "likes": 19,
       "label": "neutral",
-      "score": -0.0017,
+      "score": 0.084,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -564,7 +564,7 @@
       "text": "Even when you erase misspelled writing, some of it is still visible.",
       "likes": 60,
       "label": "neutral",
-      "score": 0.2232,
+      "score": 0.1719,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -572,23 +572,23 @@
       "text": "the only thing i like in this video is the epilogue scene when they show primitive technology, he’s goated",
       "likes": 15,
       "label": "positive",
-      "score": 0.6031,
+      "score": 0.9161,
       "date": "2026-03-24",
       "is_toxic": false
     },
     {
       "text": "You can never escape the sins of your past",
       "likes": 213,
-      "label": "negative",
-      "score": -0.2458,
+      "label": "neutral",
+      "score": -0.2072,
       "date": "2026-01-24",
       "is_toxic": false
     },
     {
       "text": "\"I think we should read the comments\" they had no idea what they were about to unleash",
       "likes": 36,
-      "label": "negative",
-      "score": -0.514,
+      "label": "neutral",
+      "score": 0.0182,
       "date": "2026-04-24",
       "is_toxic": false
     },
@@ -596,7 +596,7 @@
       "text": "The only good part of this is thing that Jaiden put a PewDiePie reference 😭\n\nAlso thanks for uploading this",
       "likes": 99,
       "label": "positive",
-      "score": 0.9018,
+      "score": 0.9801,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -604,7 +604,7 @@
       "text": "One of the earliest most infamous larps in history",
       "likes": 12,
       "label": "neutral",
-      "score": -0.2262,
+      "score": -0.2141,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -612,7 +612,7 @@
       "text": "you can delete your mistake but world doesn't forget easily",
       "likes": 13,
       "label": "neutral",
-      "score": 0.1645,
+      "score": 0.1335,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -620,7 +620,7 @@
       "text": "To be completely honest i don't mind it 8 years later",
       "likes": 18,
       "label": "positive",
-      "score": 0.9208,
+      "score": 0.7029,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -628,7 +628,7 @@
       "text": "YouTube think they can get away with privating their Rewind series, but users are two steps ahead of them.",
       "likes": 22,
       "label": "neutral",
-      "score": -0.0905,
+      "score": -0.0021,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -636,7 +636,7 @@
       "text": "As bad as it was, I kinda miss it? I miss how everyone came together to make fun of it.",
       "likes": 9,
       "label": "negative",
-      "score": -0.041,
+      "score": -0.6582,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -644,15 +644,15 @@
       "text": "the world ended on the release of this video. Nothing is the same anymore.",
       "likes": 11,
       "label": "negative",
-      "score": -0.7848,
+      "score": -0.4896,
       "date": "2026-06-24",
       "is_toxic": false
     },
     {
       "text": "THE INTERNET NEVER FORGETS.",
       "likes": 26,
-      "label": "positive",
-      "score": 0.9001,
+      "label": "neutral",
+      "score": 0.1888,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -660,7 +660,7 @@
       "text": "This video hits differently 8 years later",
       "likes": 25,
       "label": "neutral",
-      "score": 0.2864,
+      "score": 0.1011,
       "date": "2026-05-24",
       "is_toxic": false
     },
@@ -668,15 +668,15 @@
       "text": "Man this one sucked but we really bullied them into never making another and it's tragic",
       "likes": 3,
       "label": "negative",
-      "score": -0.9539,
+      "score": -0.9268,
       "date": "2026-12-03",
       "is_toxic": false
     },
     {
       "text": "You can't escape us, you can't escape your past",
       "likes": 18,
-      "label": "positive",
-      "score": 0.5813,
+      "label": "neutral",
+      "score": 0.0646,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -684,7 +684,7 @@
       "text": "I remembered it being God awful but I genuinely don’t think they could’ve made this any worse if they tried.",
       "likes": 4,
       "label": "negative",
-      "score": -0.8451,
+      "score": -0.749,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -692,7 +692,7 @@
       "text": "This is the first time I've seen the number of thumbs up be greater than the number of thumbs down. Coincidence?",
       "likes": 49,
       "label": "neutral",
-      "score": -0.0714,
+      "score": 0.0094,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -700,7 +700,7 @@
       "text": "I mean, i get that it was corny, but its cool to see so many creators come together for a video, i feel like the only time that happens now is MrBeast Challenges.",
       "likes": 20,
       "label": "positive",
-      "score": 0.9241,
+      "score": 0.9105,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -708,7 +708,7 @@
       "text": "I came here while watching Erold's video, having not known that YT deleted all their rewinds... you can't delete your 20 million dislikes guys :)",
       "likes": 58,
       "label": "positive",
-      "score": 0.3508,
+      "score": 0.5736,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -716,7 +716,7 @@
       "text": "A bad rewind is better than no rewind.",
       "likes": 33,
       "label": "negative",
-      "score": -0.2194,
+      "score": -0.1381,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -724,7 +724,7 @@
       "text": "5:26 “let’s give the people what they want”\nproceeds to give the people what they don’t want",
       "likes": 9,
       "label": "neutral",
-      "score": -0.1675,
+      "score": -0.105,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -732,15 +732,15 @@
       "text": "What’s so bad",
       "likes": 1,
       "label": "negative",
-      "score": -0.9605,
+      "score": -0.9067,
       "date": "2026-12-23",
       "is_toxic": false
     },
     {
       "text": "Look YouTube did this upon themselves for trying to delete history",
       "likes": 58,
-      "label": "negative",
-      "score": -0.7718,
+      "label": "neutral",
+      "score": -0.3186,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -748,7 +748,7 @@
       "text": "it makes me really happy that even a re-upload still has more dislikes than likes",
       "likes": 8,
       "label": "positive",
-      "score": 0.9655,
+      "score": 0.9626,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -756,15 +756,15 @@
       "text": "I love YT rewind people say it’s cringe but the cringe in this is what makes it funny",
       "likes": 3,
       "label": "positive",
-      "score": 0.9022,
+      "score": 0.9697,
       "date": "2026-09-24",
       "is_toxic": false
     },
     {
       "text": "“Once published, art is forever.”",
       "likes": 3,
-      "label": "positive",
-      "score": 0.8517,
+      "label": "neutral",
+      "score": 0.4079,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -772,7 +772,7 @@
       "text": "Yup, it still hurts my head after all this time.",
       "likes": 16,
       "label": "negative",
-      "score": -0.646,
+      "score": -0.7098,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -780,7 +780,7 @@
       "text": "Honestly 2018 was the last normal year for all of us because 2019 was a catalyst for all the crazy things to come in 2020s",
       "likes": 2,
       "label": "positive",
-      "score": 0.5926,
+      "score": 0.6922,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -788,7 +788,7 @@
       "text": "\"You can’t undo who you are\" - Gravity Falls",
       "likes": 3,
       "label": "neutral",
-      "score": 0.4344,
+      "score": 0.0764,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -796,7 +796,7 @@
       "text": "I love corporate slop mmmm 😋",
       "likes": 9,
       "label": "positive",
-      "score": 0.9804,
+      "score": 0.9823,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -804,7 +804,7 @@
       "text": "This video is like a Roman bathhouse; we all come together as a community in a public space to shit on something.",
       "likes": 2,
       "label": "negative",
-      "score": -0.7276,
+      "score": -0.4821,
       "date": "2026-11-24",
       "is_toxic": true
     },
@@ -812,7 +812,7 @@
       "text": "Back when life was simple no worries",
       "likes": 7,
       "label": "positive",
-      "score": 0.8167,
+      "score": 0.6555,
       "date": "2026-05-24",
       "is_toxic": false
     },
@@ -820,15 +820,15 @@
       "text": "WHO ARE YOU PEOPLE?!",
       "likes": 3,
       "label": "neutral",
-      "score": 0.0353,
+      "score": -0.0342,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "we didnt know how good we had it.",
       "likes": 14,
-      "label": "positive",
-      "score": 0.4627,
+      "label": "neutral",
+      "score": -0.0287,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -836,7 +836,7 @@
       "text": "Anyone else notice how when the youtube rewinds stopped the world started falling apart?",
       "likes": 1,
       "label": "neutral",
-      "score": -0.3645,
+      "score": -0.0306,
       "date": "2026-12-18",
       "is_toxic": false
     },
@@ -844,7 +844,7 @@
       "text": "Disliked the video, not the uploader 🥹",
       "likes": 4,
       "label": "negative",
-      "score": -0.9724,
+      "score": -0.9334,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -852,7 +852,7 @@
       "text": "Rest in peace, all those beautiful dislikes...",
       "likes": 6,
       "label": "positive",
-      "score": 0.6593,
+      "score": 0.5659,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -860,7 +860,7 @@
       "text": "honestly i think this has gotten WORSE with time   \nalso why is will smith here? what did have to do with youtube in 2018😭",
       "likes": 11,
       "label": "negative",
-      "score": -0.7907,
+      "score": -0.6066,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -868,7 +868,7 @@
       "text": "Looming back these were so fun and we were way too harsh, YouTube sucks now",
       "likes": 2,
       "label": "negative",
-      "score": -0.9036,
+      "score": -0.0146,
       "date": "2026-12-10",
       "is_toxic": false
     },
@@ -876,15 +876,15 @@
       "text": "Was So Bad The Company Disowned It 😭",
       "likes": 3,
       "label": "negative",
-      "score": -0.9777,
+      "score": -0.8843,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "the fact that youtube removed the dislike counter AND privated the video over this is peak corporate clownery!",
       "likes": 2,
-      "label": "negative",
-      "score": -0.9154,
+      "label": "neutral",
+      "score": -0.3741,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -892,7 +892,7 @@
       "text": "I love how despite this not being the real upload it STILL has an abomination of a like ratio lol! (It's at 3.9K likes and 14.3K dislikes for everyone without the browser extension btw)",
       "likes": 4,
       "label": "positive",
-      "score": 0.9161,
+      "score": 0.9639,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -900,23 +900,23 @@
       "text": "Israel's best 2018 video",
       "likes": 2,
       "label": "positive",
-      "score": 0.942,
+      "score": 0.9436,
       "date": "2026-12-12",
       "is_toxic": false
     },
     {
       "text": "after this the world was different",
       "likes": 6,
-      "label": "positive",
-      "score": 0.3268,
+      "label": "neutral",
+      "score": 0.0839,
       "date": "2026-01-24",
       "is_toxic": false
     },
     {
       "text": "Can we just go back to 2018, when youtube was actually good?",
       "likes": 2,
-      "label": "positive",
-      "score": 0.4595,
+      "label": "neutral",
+      "score": 0.2125,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -924,7 +924,7 @@
       "text": "I watched this for 3 minutes, and feel like 1 hour",
       "likes": 3,
       "label": "neutral",
-      "score": 0.0401,
+      "score": 0.1344,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -932,7 +932,7 @@
       "text": "This was a masterpiece, I wonder what makes people hate this collaborations.",
       "likes": 2,
       "label": "positive",
-      "score": 0.381,
+      "score": 0.5237,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -940,7 +940,7 @@
       "text": "This doesn't even feel that bad given the past half decade bruh...we had it good",
       "likes": 8,
       "label": "positive",
-      "score": 0.7309,
+      "score": 0.5911,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -948,7 +948,7 @@
       "text": "tbh this is their best rewind",
       "likes": 2,
       "label": "positive",
-      "score": 0.9834,
+      "score": 0.9808,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -956,15 +956,15 @@
       "text": "idk if its nostalgia or i have just evolved backwards but wow i like this rewind",
       "likes": 3,
       "label": "positive",
-      "score": 0.9583,
+      "score": 0.9501,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "Sweet Jesus that moment from 3:45 onwards is literally insane. The most unhinged virtue signalling crap I have ever seen on camera.",
       "likes": 2,
-      "label": "negative",
-      "score": -0.7771,
+      "label": "positive",
+      "score": 0.0579,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -972,7 +972,7 @@
       "text": "What a bummer they deleted all of them, I don't think it was worth it",
       "likes": 5,
       "label": "negative",
-      "score": -0.9829,
+      "score": -0.9101,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -980,7 +980,7 @@
       "text": "This isn’t that bad it’s not good but it underrated. It is a little weird tho.",
       "likes": 1,
       "label": "negative",
-      "score": -0.7252,
+      "score": -0.7581,
       "date": "2026-12-23",
       "is_toxic": false
     },
@@ -988,15 +988,15 @@
       "text": "3:11 absolute banger",
       "likes": 4,
       "label": "positive",
-      "score": 0.9243,
+      "score": 0.6987,
       "date": "2026-06-24",
       "is_toxic": false
     },
     {
       "text": "This video was the start of the internet's downfall.",
       "likes": 1,
-      "label": "negative",
-      "score": -0.7715,
+      "label": "neutral",
+      "score": -0.3544,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1004,7 +1004,7 @@
       "text": "3:02 i heard about this from the odd1sout himself and I just had to hear it for myself",
       "likes": 10,
       "label": "neutral",
-      "score": 0.035,
+      "score": 0.0899,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1012,31 +1012,31 @@
       "text": "ok honestly man this really wasn't as bad as i remembered it to be (except for a few parts that still make me roll my eyes)",
       "likes": 1,
       "label": "positive",
-      "score": 0.7719,
+      "score": 0.6429,
       "date": "2026-12-14",
       "is_toxic": false
     },
     {
       "text": "The most underrated video of all time",
       "likes": 3,
-      "label": "negative",
-      "score": -0.8696,
+      "label": "neutral",
+      "score": -0.1226,
       "date": "2026-05-24",
       "is_toxic": false
     },
     {
       "text": "In hindsight, this is not nearly as cringe as the average session of scrolling the average TikTok algorithm in 2026.",
       "likes": 2,
-      "label": "neutral",
-      "score": -0.1756,
+      "label": "negative",
+      "score": -0.4103,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "Still can't believe my goat Luzu was on this one bro",
       "likes": 5,
-      "label": "negative",
-      "score": -0.2833,
+      "label": "neutral",
+      "score": -0.188,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -1044,7 +1044,7 @@
       "text": "Youtube removed the original, but we are still going to ratio this one",
       "likes": 2,
       "label": "neutral",
-      "score": 0.0587,
+      "score": -0.0388,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1052,23 +1052,23 @@
       "text": "Never forget that this video was the most disliked video in YouTube history, kids",
       "likes": 2,
       "label": "negative",
-      "score": -0.9116,
+      "score": -0.877,
       "date": "2026-06-24",
       "is_toxic": false
     },
     {
       "text": "HEEEYYYYY HAHAAAA I LOVE THE ANIMATOR'S PART!! yo what the FUCK is that...who's the big forehead guy with the teal jacket? his part SPECIFICALLY is FUCKING horrible😭😭",
       "likes": 5,
-      "label": "negative",
-      "score": -0.7015,
+      "label": "positive",
+      "score": 0.4858,
       "date": "2026-03-24",
       "is_toxic": true
     },
     {
       "text": "I literally have no idea who most of these guys are.",
       "likes": 9,
-      "label": "negative",
-      "score": -0.4368,
+      "label": "neutral",
+      "score": -0.023,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -1076,7 +1076,7 @@
       "text": "The more YouTube removes its history, the louder the audience will get to restore YouTube's history!",
       "likes": 1,
       "label": "neutral",
-      "score": -0.1727,
+      "score": 0.2198,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -1084,7 +1084,7 @@
       "text": "Never knew this bs will be nostalgic",
       "likes": 3,
       "label": "positive",
-      "score": 0.8902,
+      "score": 0.5306,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1092,7 +1092,7 @@
       "text": "Youtube really made a celebration video where they celebrated twitter and china",
       "likes": 2,
       "label": "positive",
-      "score": 0.8909,
+      "score": 0.7752,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -1100,7 +1100,7 @@
       "text": "Man it wasn’t that bad",
       "likes": 26,
       "label": "positive",
-      "score": 0.7982,
+      "score": 0.37,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -1108,7 +1108,7 @@
       "text": "yo who here in 2018",
       "likes": 2,
       "label": "neutral",
-      "score": 0.1892,
+      "score": 0.0286,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1116,7 +1116,7 @@
       "text": "3:26 pewdiepie reference",
       "likes": 3,
       "label": "neutral",
-      "score": -0.1774,
+      "score": -0.0066,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1124,7 +1124,7 @@
       "text": "this is worse and lazier than i remember 😭",
       "likes": 2,
       "label": "negative",
-      "score": -0.9797,
+      "score": -0.9293,
       "date": "2026-12-18",
       "is_toxic": false
     },
@@ -1132,23 +1132,23 @@
       "text": "Thank you so much.",
       "likes": 6,
       "label": "positive",
-      "score": 0.9506,
+      "score": 0.992,
       "date": "2026-01-24",
       "is_toxic": false
     },
     {
       "text": "I understand why this one was taken down.",
       "likes": 1,
-      "label": "negative",
-      "score": -0.7275,
+      "label": "neutral",
+      "score": -0.0368,
       "date": "2026-12-10",
       "is_toxic": false
     },
     {
       "text": "how DARE they",
       "likes": 5,
-      "label": "negative",
-      "score": -0.9472,
+      "label": "neutral",
+      "score": -0.1999,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -1156,15 +1156,15 @@
       "text": "\"We control rewind this year\"\nDirector:\"heres your script\"\n(This is a comment from the original 2018 rewind btw)",
       "likes": 1,
       "label": "neutral",
-      "score": 0.1475,
+      "score": 0.0667,
       "date": "2026-07-24",
       "is_toxic": false
     },
     {
       "text": "Yall I get this was cringe but at least actual people made this- not trash ai",
       "likes": 3,
-      "label": "negative",
-      "score": -0.2285,
+      "label": "neutral",
+      "score": -0.1659,
       "date": "2026-03-24",
       "is_toxic": true
     },
@@ -1172,7 +1172,7 @@
       "text": "“I would want Fortnite”",
       "likes": 2,
       "label": "positive",
-      "score": 0.6534,
+      "score": 0.7864,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1180,15 +1180,15 @@
       "text": "People be hating anything just for the hate of it😑",
       "likes": 4,
       "label": "negative",
-      "score": -0.7896,
+      "score": -0.5045,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "Who tf at youtube though this was worthy of being on the internet.",
       "likes": 2,
-      "label": "positive",
-      "score": 0.7012,
+      "label": "neutral",
+      "score": 0.3784,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1196,7 +1196,7 @@
       "text": "Even if you see a lot of dislikes it's normal because of how bad this video was. nothing against a man of the people doing what's right and reupload this video so that we can remind ourselves of this era",
       "likes": 3,
       "label": "negative",
-      "score": -0.8143,
+      "score": -0.6721,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -1204,7 +1204,7 @@
       "text": "the dialouge feels ai generated as fuck.",
       "likes": 1,
       "label": "negative",
-      "score": -0.9718,
+      "score": -0.9348,
       "date": "2026-12-18",
       "is_toxic": true
     },
@@ -1212,7 +1212,7 @@
       "text": "I died to this",
       "likes": 7,
       "label": "negative",
-      "score": -0.6204,
+      "score": -0.7396,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -1220,7 +1220,7 @@
       "text": "This compared to AI slop nowadays makes this look like Gold",
       "likes": 1,
       "label": "positive",
-      "score": 0.622,
+      "score": 0.4737,
       "date": "2026-12-03",
       "is_toxic": false
     },
@@ -1228,15 +1228,15 @@
       "text": "I remember that this thing is bad, but I don't remember it's this BAD 😭😭😭",
       "likes": 2,
       "label": "negative",
-      "score": -0.9085,
+      "score": -0.7215,
       "date": "2026-04-24",
       "is_toxic": false
     },
     {
       "text": "Highkey it wasnt even that bad. It was just an awkward clash of fan bases of diff types of people",
       "likes": 17,
-      "label": "neutral",
-      "score": -0.1495,
+      "label": "negative",
+      "score": -0.6452,
       "date": "2026-03-24",
       "is_toxic": false
     },
@@ -1244,7 +1244,7 @@
       "text": "honestly, i miss this old youtube😢",
       "likes": 1,
       "label": "negative",
-      "score": -0.7267,
+      "score": -0.8134,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -1252,7 +1252,7 @@
       "text": "I’ve never cringed so bad to the point that i wanted to cry😭💀",
       "likes": 2,
       "label": "negative",
-      "score": -0.5763,
+      "score": -0.7268,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1260,7 +1260,7 @@
       "text": "Oh God it's worse than I remember",
       "likes": 4,
       "label": "negative",
-      "score": -0.9271,
+      "score": -0.8514,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1268,7 +1268,7 @@
       "text": "the corny mental health discussion part still fries me so bad",
       "likes": 1,
       "label": "negative",
-      "score": -0.8168,
+      "score": -0.8243,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -1276,15 +1276,15 @@
       "text": "Ok.. it's not as bad as I remember. Maybe I'm just thinking it's so bad it's good, but I don't find it as painful to watch as I expected it to.",
       "likes": 6,
       "label": "negative",
-      "score": -0.1601,
+      "score": -0.0249,
       "date": "2026-01-24",
       "is_toxic": false
     },
     {
       "text": "I miss youtube rewind",
       "likes": 1,
-      "label": "negative",
-      "score": -0.1219,
+      "label": "neutral",
+      "score": -0.2237,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -1292,7 +1292,7 @@
       "text": "This was so cringe even for 2018",
       "likes": 3,
       "label": "negative",
-      "score": -0.274,
+      "score": -0.2685,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1300,7 +1300,7 @@
       "text": "Who came here just to dislike it?😭",
       "likes": 1,
       "label": "negative",
-      "score": -0.8218,
+      "score": -0.4924,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -1308,7 +1308,7 @@
       "text": "This is great! I really don’t understand why everybody hated it",
       "likes": 6,
       "label": "positive",
-      "score": 0.7544,
+      "score": 0.9657,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -1316,15 +1316,15 @@
       "text": "i can't lie this is actually really good",
       "likes": 1,
       "label": "positive",
-      "score": 0.9784,
+      "score": 0.9809,
       "date": "2026-12-10",
       "is_toxic": false
     },
     {
       "text": "yeah, it´s as bad as i remember, lol",
       "likes": 4,
-      "label": "negative",
-      "score": -0.8569,
+      "label": "positive",
+      "score": 0.794,
       "date": "2026-01-24",
       "is_toxic": false
     },
@@ -1332,7 +1332,7 @@
       "text": "The fact that this is a  reupload of the Yotube Rewind of 2018 and the fact it has more dislikes because it was that bad is crazy 💀",
       "likes": 2,
       "label": "negative",
-      "score": -0.7755,
+      "score": -0.4514,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1340,7 +1340,7 @@
       "text": "Still dont get why this rewind got so much hate, even i got swept up in the wave 😂😂 is it because the youtubers arent well known all over the world, but only in their specific regions? Is it because it was kinda cringe? (which, looking back, all of rewind is cringe to a certain point...) or is it because those who used to watch rewinds have grown up and think that the references were too unbareable to handle...?",
       "likes": 8,
       "label": "negative",
-      "score": -0.8306,
+      "score": -0.4711,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -1348,7 +1348,7 @@
       "text": "When everyone controls rewind, no one does",
       "likes": 1,
       "label": "neutral",
-      "score": -0.0279,
+      "score": -0.07,
       "date": "2026-08-24",
       "is_toxic": false
     },
@@ -1356,7 +1356,7 @@
       "text": "Cringe but it ain't that bad, y'all hating",
       "likes": 11,
       "label": "negative",
-      "score": -0.7219,
+      "score": -0.8004,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -1364,7 +1364,7 @@
       "text": "Even excluding the foreign language creators I only know a third of the people in this",
       "likes": 1,
       "label": "neutral",
-      "score": -0.0881,
+      "score": -0.0106,
       "date": "2026-11-24",
       "is_toxic": false
     },
@@ -1372,7 +1372,7 @@
       "text": "Youtube rewind was goated and we were just too spoiled to see it",
       "likes": 2,
       "label": "negative",
-      "score": -0.9245,
+      "score": -0.5553,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -1380,7 +1380,7 @@
       "text": "Sooo cornyyy why was this made",
       "likes": 3,
       "label": "neutral",
-      "score": -0.1754,
+      "score": -0.0137,
       "date": "2026-04-24",
       "is_toxic": false
     },
@@ -1388,7 +1388,7 @@
       "text": "I remember when i saw this back then, I thought it wasn't that bad.\n\n8 years later watching this was literal torture.",
       "likes": 1,
       "label": "negative",
-      "score": -0.8536,
+      "score": -0.5802,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1396,15 +1396,15 @@
       "text": "Bro 2018 rewind was so overly hated",
       "likes": 3,
       "label": "negative",
-      "score": -0.9355,
+      "score": -0.8799,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "It's because of this video due to which the dislike button will now be moved to a different menu",
       "likes": 1,
-      "label": "negative",
-      "score": -0.4331,
+      "label": "neutral",
+      "score": -0.0656,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -1412,7 +1412,7 @@
       "text": "The hate is way too forced, the community and the platform should've compromised and made multiple rewind videos to include everyone",
       "likes": 5,
       "label": "negative",
-      "score": -0.8764,
+      "score": -0.5425,
       "date": "2026-10-24",
       "is_toxic": false
     },
@@ -1420,7 +1420,7 @@
       "text": "I don't understand why this rewind is the most disliked when all YouTube rewinds feel like this",
       "likes": 0,
       "label": "negative",
-      "score": -0.9163,
+      "score": -0.6727,
       "date": "2026-06-24",
       "is_toxic": false
     },
@@ -1428,7 +1428,7 @@
       "text": "I’m ngl I didn’t mind this rewind I think it got overly hated",
       "likes": 3,
       "label": "negative",
-      "score": -0.3454,
+      "score": -0.223,
       "date": "2026-02-24",
       "is_toxic": false
     },
@@ -1436,7 +1436,7 @@
       "text": "even the reuploads arent safe from the dislike bomb😭",
       "likes": 1,
       "label": "negative",
-      "score": -0.7678,
+      "score": -0.6603,
       "date": "2026-12-03",
       "is_toxic": false
     },
@@ -1444,15 +1444,15 @@
       "text": "genuine israeli video",
       "likes": 4,
       "label": "positive",
-      "score": 0.4883,
+      "score": 0.5069,
       "date": "2026-12-03",
       "is_toxic": false
     },
     {
       "text": "I thought people were over exaggerating when they disliked this, but I understand why now.",
       "likes": 1,
-      "label": "negative",
-      "score": -0.617,
+      "label": "neutral",
+      "score": -0.2703,
       "date": "2026-07-24",
       "is_toxic": false
     },
@@ -1460,7 +1460,7 @@
       "text": "Sad thing is, compared to the shit we have today this isn't as bad as I remmember lol (its still bad dont get me wrong)",
       "likes": 6,
       "label": "negative",
-      "score": -0.8529,
+      "score": -0.8305,
       "date": "2026-01-24",
       "is_toxic": true
     },
@@ -1468,7 +1468,7 @@
       "text": "Me thinking I want a movie like this😂",
       "likes": 2,
       "label": "positive",
-      "score": 0.7191,
+      "score": 0.7751,
       "date": "2026-09-24",
       "is_toxic": false
     },
@@ -1476,15 +1476,15 @@
       "text": "LMFAOO the comments echo my feelings so accurately I have like nothing new to add 😭",
       "likes": 1,
       "label": "negative",
-      "score": -0.345,
+      "score": -0.4863,
       "date": "2026-10-24",
       "is_toxic": false
     },
     {
       "text": "I really wanna know why people hated this one so much",
       "likes": 1,
-      "label": "negative",
-      "score": -0.657,
+      "label": "neutral",
+      "score": -0.0591,
       "date": "2026-09-24",
       "is_toxic": false
     }

@@ -1,0 +1,2235 @@
+{
+  "video": {
+    "id": "SlqjA04_dpk",
+    "url": "https://www.youtube.com/watch?v=SlqjA04_dpk",
+    "title": "CS50x - Lecture 1 - C",
+    "channel": "CS50",
+    "thumbnail": "https://i.ytimg.com/vi/SlqjA04_dpk/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (EN + TR, Stage 2B)",
+  "stats": {
+    "total_fetched": 286,
+    "valid_comments": 241,
+    "spam_filtered": 45,
+    "toxic_count": 0
+  },
+  "evaluation": {
+    "overall_score": 70.5,
+    "sentiment_score": 68.1,
+    "community_health_score": 84.3,
+    "polarization_index": 0.166,
+    "confidence_level": "High",
+    "verdict": "Generally Positive",
+    "distribution": {
+      "positive": 43.6,
+      "neutral": 48.1,
+      "negative": 8.3
+    },
+    "summary_bullets": [
+      "Evaluated across 241 valid viewer comments with an overall score of **70.5/100 (Generally Positive)** — 43.6% positive, 48.1% neutral, and 8.3% negative.",
+      "Highest viewer satisfaction observed in **Usefulness & Value** (80.4/100 across 24 mentions).",
+      "Primary area for improvement: **Audio & Visuals** (58.8/100 across 7 mentions).",
+      "Community Health rated **84.3/100** (45 spam filtered, 0 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 26,
+      "score": 62.1,
+      "avg_sentiment": 0.242,
+      "positive_ratio": 34.6,
+      "negative_ratio": 7.7
+    },
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 24,
+      "score": 74.6,
+      "avg_sentiment": 0.492,
+      "positive_ratio": 54.2,
+      "negative_ratio": 4.2
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 24,
+      "score": 80.4,
+      "avg_sentiment": 0.607,
+      "positive_ratio": 75.0,
+      "negative_ratio": 4.2
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 9,
+      "score": 62.5,
+      "avg_sentiment": 0.251,
+      "positive_ratio": 33.3,
+      "negative_ratio": 11.1
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 7,
+      "score": 58.8,
+      "avg_sentiment": 0.176,
+      "positive_ratio": 14.3,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "new",
+      "count": 18,
+      "avg_sentiment": 0.621,
+      "tfidf_weight": 0.0313
+    },
+    {
+      "term": "lecture",
+      "count": 14,
+      "avg_sentiment": 0.614,
+      "tfidf_weight": 0.0305
+    },
+    {
+      "term": "david",
+      "count": 14,
+      "avg_sentiment": 0.579,
+      "tfidf_weight": 0.0293
+    },
+    {
+      "term": "anvil",
+      "count": 13,
+      "avg_sentiment": -0.06,
+      "tfidf_weight": 0.0475
+    },
+    {
+      "term": "happy",
+      "count": 13,
+      "avg_sentiment": 0.989,
+      "tfidf_weight": 0.0282
+    },
+    {
+      "term": "harvard",
+      "count": 13,
+      "avg_sentiment": 0.738,
+      "tfidf_weight": 0.019
+    },
+    {
+      "term": "course",
+      "count": 12,
+      "avg_sentiment": 0.612,
+      "tfidf_weight": 0.0224
+    },
+    {
+      "term": "programming",
+      "count": 12,
+      "avg_sentiment": 0.72,
+      "tfidf_weight": 0.0187
+    },
+    {
+      "term": "happy new",
+      "count": 11,
+      "avg_sentiment": 0.989,
+      "tfidf_weight": 0.0263
+    },
+    {
+      "term": "good",
+      "count": 10,
+      "avg_sentiment": 0.838,
+      "tfidf_weight": 0.0201
+    },
+    {
+      "term": "hello",
+      "count": 9,
+      "avg_sentiment": 0.273,
+      "tfidf_weight": 0.0174
+    },
+    {
+      "term": "sir",
+      "count": 6,
+      "avg_sentiment": 0.83,
+      "tfidf_weight": 0.0186
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "25:29",
+      "seconds": 1529,
+      "mentions": 11,
+      "avg_sentiment": -0.166
+    },
+    {
+      "time": "25:30",
+      "seconds": 1530,
+      "mentions": 4,
+      "avg_sentiment": 0.409
+    },
+    {
+      "time": "1:44:36",
+      "seconds": 6276,
+      "mentions": 2,
+      "avg_sentiment": 0.252
+    },
+    {
+      "time": "30:58",
+      "seconds": 1858,
+      "mentions": 2,
+      "avg_sentiment": 0.109
+    },
+    {
+      "time": "1:44:02",
+      "seconds": 6242,
+      "mentions": 2,
+      "avg_sentiment": 0.046
+    },
+    {
+      "time": "25:20",
+      "seconds": 1520,
+      "mentions": 1,
+      "avg_sentiment": 0.952
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Thank you, and happy new year.",
+        "likes": 1,
+        "score": 0.994,
+        "label": "positive",
+        "date": "2026-01-24"
+      },
+      {
+        "text": "I enjoyed this class",
+        "likes": 2,
+        "score": 0.9933,
+        "label": "positive",
+        "date": "2026-03-24"
+      },
+      {
+        "text": "CS50 man pages is an amazing resource. Thank you!",
+        "likes": 1,
+        "score": 0.9929,
+        "label": "positive",
+        "date": "2026-03-24"
+      },
+      {
+        "text": "Gracias por la leccion.",
+        "likes": 1,
+        "score": 0.9927,
+        "label": "positive",
+        "date": "2026-03-24"
+      },
+      {
+        "text": "Happy new year..",
+        "likes": 44,
+        "score": 0.9924,
+        "label": "positive",
+        "date": "2026-01-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "25:29 goddamn anvil scare me",
+        "likes": 1,
+        "score": -0.9276,
+        "label": "negative",
+        "date": "2026-03-24"
+      },
+      {
+        "text": "1:54:24\n“Error cat.oh_sorry” got me",
+        "likes": 0,
+        "score": -0.8755,
+        "label": "negative",
+        "date": "2026-09-24"
+      },
+      {
+        "text": "16:22  here i left. Coz my laptop isn’t workingggg😭😭",
+        "likes": 1,
+        "score": -0.8281,
+        "label": "negative",
+        "date": "2026-11-24"
+      },
+      {
+        "text": "I have given up on cs50, it is cs50 difficult cource. The mario, cash, caesar, plurarity, Readability task difficult for me. C is very difficult language programming and i hate programming because of cs50 cource. This cource for those to write video game and operating system",
+        "likes": 1,
+        "score": -0.8234,
+        "label": "negative",
+        "date": "2026-04-24"
+      },
+      {
+        "text": "Guys I’m not gonna lie…. I am SO lost.",
+        "likes": 39,
+        "score": -0.8163,
+        "label": "negative",
+        "date": "2026-06-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "Thanks to Harvard for their efforts in offering cs50 each year without requiring any kind of subscription, allowing anyone from any background to learn",
+        "likes": 1000,
+        "score": 0.9537,
+        "label": "positive",
+        "date": "2026-01-24"
+      },
+      {
+        "text": "Why is there an anvil falling from the sky at 25:29? 😭",
+        "likes": 354,
+        "score": -0.6294,
+        "label": "negative",
+        "date": "2026-01-24"
+      },
+      {
+        "text": "25:29\nbro why's there a freakin anvil fallinn\n😭😭😂😂😂😂",
+        "likes": 258,
+        "score": -0.491,
+        "label": "negative",
+        "date": "2026-06-24"
+      },
+      {
+        "text": "This legend's birthday is today. Happy birthday to the professor who left a unique impression on many students, including me, and on people in general. 🎉 We wish that your years are filled with success, and we hope all the good things you have done come back to you in even greater ways.",
+        "likes": 184,
+        "score": 0.9894,
+        "label": "positive",
+        "date": "2026-06-24"
+      },
+      {
+        "text": "Babe get up. CS50 uploaded a new set of lectures.",
+        "likes": 171,
+        "score": 0.0542,
+        "label": "neutral",
+        "date": "2026-01-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "Thanks to Harvard for their efforts in offering cs50 each year without requiring any kind of subscription, allowing anyone from any background to learn",
+      "likes": 1000,
+      "label": "positive",
+      "score": 0.9537,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Why is there an anvil falling from the sky at 25:29? 😭",
+      "likes": 354,
+      "label": "negative",
+      "score": -0.6294,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29\nbro why's there a freakin anvil fallinn\n😭😭😂😂😂😂",
+      "likes": 258,
+      "label": "negative",
+      "score": -0.491,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This legend's birthday is today. Happy birthday to the professor who left a unique impression on many students, including me, and on people in general. 🎉 We wish that your years are filled with success, and we hope all the good things you have done come back to you in even greater ways.",
+      "likes": 184,
+      "label": "positive",
+      "score": 0.9894,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I absolutely love the professor's sense of humor and the way he delivers basic concepts of programming and C. Even though I have 4 years of experience as a C# software developer, I'm determined to finish the entire course. My goal is not only to get familiar with the other languages covered in CS50x but also to learn his incredible way of explaining complex concepts so clearly to others.",
+      "likes": 108,
+      "label": "positive",
+      "score": 0.9782,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "David Mallan is the best teacher. Your lectures are bestest. Thanks all for ur efforts.",
+      "likes": 90,
+      "label": "positive",
+      "score": 0.9922,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Why am I watching a Harvard proffessor meow for 2 hours",
+      "likes": 51,
+      "label": "neutral",
+      "score": -0.2773,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Twenty years ago, studying at Harvard while living in Chechnya would have sounded like pure science fiction. Now here I am. The world is just incredible",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9632,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Having a great teaching style and offering it for no charge is such a blessing. This is my first time through Cs50x and I'm loving it so far. So nice to be able to rewind over and over to truly grasp what is being explained and having all the slides on the website to check back. I have 0 experience at all and truly feel like I'm understanding what I've learned so far. Thanks again Harvard crew.",
+      "likes": 35,
+      "label": "positive",
+      "score": 0.9864,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Having the student study/learn Scratch first before C is a great idea. C is really cryptic compared to Python, etc.",
+      "likes": 25,
+      "label": "positive",
+      "score": 0.7966,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Babe get up. CS50 uploaded a new set of lectures.",
+      "likes": 171,
+      "label": "neutral",
+      "score": 0.0542,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These lessons have made coding enjoyable enough that I opt to do PSets instead of kicking back and gaming after a day of work. Great stuff.\nEdit: 25:29 Whoever edited this did a good job syncing the water bottle and anvil. LOL.",
+      "likes": 71,
+      "label": "positive",
+      "score": 0.9734,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Watching him go through the Linux commands reminded me when I was a kid and having to run commands to play my pc games because windows didn’t have a gui yet. The nostalgia is crazy 😅",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.7808,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Glad to know that C is still being taught these days ❤",
+      "likes": 35,
+      "label": "positive",
+      "score": 0.9805,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i didn't get a muffin",
+      "likes": 29,
+      "label": "neutral",
+      "score": -0.416,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This guy is really a good teacher.",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.985,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Understanding Nested Loops (The \"Manager & Worker\" Logic):\r\n\r\nIf you are confused about how nested loops work (like in the Mario exercise, 2:07:36), think of it as a hierarchy of instructions:\r\n\r\nThe Hierarchy: The outer for loop acts as the Manager, and the inner for loop acts as the Worker. The printf command is the task.\r\n\r\nThe Logic: When you nest the inner loop inside the outer loop, the outer loop no longer prints bricks itself. Instead, it gives an order to the inner loop: \"Run your entire sequence 3 times.\"\r\n\r\nWhy 3x3=9? Because the outer loop (the manager) tells the inner loop (the worker) to perform its 3-hash task exactly 3 times. Since there is no \\n (newline) instruction between those repetitions, the computer just continues printing them in one long, continuous row, resulting in 9 hashes.\r\n\r\nThe Role of \\n: The \\n is not just a character; it is a carriage return. By placing printf(\"\\n\"); inside the outer loop (after the inner loop finishes), you are giving the manager an extra instruction: \"After the worker finishes their 3 hashes, move to the next line before starting the next row.\" That is exactly what creates the 3x3 grid! (2:09:44)",
+      "likes": 7,
+      "label": "neutral",
+      "score": 0.0508,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Well I watched this whole thing, was confused the whole time while the students have great questions that clearly showed they have a baseline understanding. I'm cooked, chat.",
+      "likes": 28,
+      "label": "neutral",
+      "score": 0.1132,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's because of David that I didn't get scared to get into CS. This course has done wonders for people like me, although I was watching the older ones. However they have just got better and better.",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.7438,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This professor is so incredibly good that time doesn't even seem to pass while he teaches. There were almost no questions today because people were so focused on him that they understood most of the content just by paying attention.\n\nIt also applies to me; sometimes I rewind a few seconds just to re-listen to something, and then, BOOM, two hours have passed, and I had no idea.",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.9451,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Guys I’m not gonna lie…. I am SO lost.",
+      "likes": 39,
+      "label": "negative",
+      "score": -0.8163,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Coded C for a rather looong time now, it feels great, real af, 10000X better than vibe coding bs.",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.9535,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When the professor/lecturer is engaged and excited about the material, so am I! \nThank you so much for offering these lectures for free! 🙏",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9918,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is amazing, no doubt. At 2 hours in, during the style portion, I started to get a little lost. I thought it wasn't really being explained fully, but that it was expected that you'd have intuitively understood everything he was then writing down based on his examples earlier. I had to pause and play until I understood why he was removing and rewriting things in a different way, and then once I understood the *why*, then the meaning of what he was writing became apparent.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.8111,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Recién terminé la semana 4 del 2025, me alegra ver que siempre tienen la disposición para ir renovando el curso año con año",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.9799,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I would like to send my special thanks to Professor David for this amazing lecture and will be enthusiastically continuing the rest of the course",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9875,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My favorite part of this week's lecture was when young marc zuckerberg dropped his waterbottle  at 25:20.",
+      "likes": 26,
+      "label": "positive",
+      "score": 0.9518,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Professor's explanation is just commendable and is the key to the success of all these lectures. Never thought coding to be this interesting and engaging.",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9181,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you Harvard for providing this lecture through online for free😇😇😇",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.9866,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Huge thank you! \nWhere is the Scratch video though? Watched the VOD of the livestream on \"Scratch\". Now I've found out that there is no \"Lecture 0. Scratch\" edited video",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9488,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is also a masterclass on how to TEACH! Bravo!",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.9739,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "One thing i love about the professor is how he teaches everything as \"problem solving.\"\nIn programming, this is the key skill. He teaches everything by first showing us problems and then asking how can we solve it, so he teaches a new concept, saying this is how we solve it.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9582,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "int main(void) {\n  printf(\"see you in the next one/n\");\n}",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0611,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am starting this Journey today!",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.3481,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i don't know why but i am understanding everything even after not knowing a single basic ,it is like learning a new language ,and giving computer some commands that it needs to follow",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.1002,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Made it to Lecture 1! Excited to be here!",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.9821,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hello from Thailand, Prof. David! Thank you for all your effort, every example, and every slide. I really appreciate them all.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9919,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Did they finally remove scratch",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0132,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’ve been learning to program for a while, but I’m still a beginner. I struggled with the practice exercises because I found the system difficult to use as a blind person. I’ve now learned that we can connect remotely using VS Code on our own computers, and I’m very excited to build a solid foundation in programming. anyoye starting the cource recently? We can work together?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9182,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "20th time taking this course ❤️",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.7194,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The production quality is really helpful I really appreciate the effort.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9919,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "These profs are brilliant, I remember following the 2013 version online in my undergrad year, it helped me so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9907,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what a wonderful lecture it was. he taught us programming like a movie",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9869,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks a lot for Harvard university to introduce CS 50 every year for us in YouTube channel so that ever person weather he belongs to rich or poor family he or she can get education by this heaven university and also thanks to professor David Milan for his very hard effort for young generation I really appreciate to him for his hard work thank you again",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9878,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This channel is well made I did not expect it to be this good.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9219,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy new year..",
+      "likes": 44,
+      "label": "positive",
+      "score": 0.9924,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your content delivery is best.  I still have some difficulties in catching up but I remain very  optimistic that with time things will be better. At least for now I  understand were 'hello world' is coming from😅. Before, I was very confused and becoming impatient every time I tried to read about computer programming and I come across ''hello world''.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9312,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “The Complete Loop (Master Execution Diagram)”.\r\n\r\nThe last diagram in the notes ties everything together into a single master flow. The full chain starts with a human typing a command in the terminal. The shell receives that input and starts the program by asking the OS to run it. The OS finds the executable file on disk, loads it into RAM, and creates a process with its own virtual address space. The CPU then begins fetching instructions from memory, decoding them with the control unit, and executing them through the datapath and ALU. The hardware computes the result, which is written back to registers and memory.\r\n\r\nWhen the program needs to show something, it makes a system call; the OS takes over, talks to the device driver, and the hardware performs the physical action, such as updating the screen. The terminal displays the output, and the human sees the result. The key insight is that this is one continuous, deterministic chain: every step is just a handoff from one layer to the next. The software is built on the machine code format, which is defined by the ISA, which is implemented by CPU circuits, which are made of gates, which are built from transistors, which operate on voltage levels. When you understand this chain from text in your editor all the way down to silicon and back up to the words on your screen, you start to see how every part of a computer is actually connected.",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.0674,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first programming language I learnt . After that I learnt about C++ Java C# JavaScript python it really opened a door for me",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.3672,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "A very good explanation. I really liked the dynamics and how the teacher speaks; I think that because I know programming, this ends up helping me!😄👏👏",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9878,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The content is outstanding I really appreciate the effort.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9922,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Constantly waiting for CS50W and while it will be uploaded, I am passing my time with CS50x and it is amazing.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9709,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi, I am 17 years old class 12th science student from Bihar, India .I was interested to learn how to do coding but I  didn't had even basic knowledge of it so asked about this to chatGPT and it recommended this course . i have watched lec.-0 it was interesting and interacting. So, I would like to thanks Proffesor David Malon and Harvard University for providing this wonderful opportunity .",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9441,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks Harvard best ever lecture for starter on programming and worth it to watch and learn.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.991,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "CS50 man pages is an amazing resource. Thank you!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9929,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The lecturer is very happy to be learning this science. ❤❤",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9847,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This Teacher is indeed the best. Bravo 🎉Sir",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New Year Professor, going forward am going to learn with you",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9916,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Why is it making me recompile (world/ $make hello) everytime to run program, which then leads to a new folder name (hello)? That's the only way im able to get it to run and print \"hello, world\". If i dont recompile it everytime i run it then i will get error stating \" No such file or directory\" or \"bash: to: command not found\"",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1929,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "WOW, no joke! Simply superb! Par excellence Sir! Happy New Year to one and all!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9914,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When i study c in 2nd yea it takes 1 year and i understood it all. for cplus it also takes 6 months and then we cover all thee concept. What i want to say actually is in this 1 lecture they cover complete 6 months loops, condition,parameters,functions . So for a person with 0 knowledge this is extremely much. I want to learn python but i'm scared now bcz the way they are covering this . I don't know if I'll waste my time on python or ..",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.4242,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "THANK YOU sir for teaching us without anything",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9852,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this was a lot to take on in a one go.\nughh!\n need some time to digest or maybe rewatch it again\nbut thanks professor david and harvard  \nfor this wonderfull course.\nthankssss",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It's almost 2026...",
+      "likes": 12,
+      "label": "neutral",
+      "score": 0.3325,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the agree.c program has a problem, if you type in any other single letter, it's gonna say not agreed.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5237,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 2: The Translation Layer (Source to Binary)”.\r\n\r\nThis flow answers: how does your readable code become something the CPU can actually run? The CPU only understands its own Instruction Set Architecture (ISA), which is a fixed set of machine instructions encoded as binary numbers. So, source code written in C or similar cannot be executed directly and must be translated into that machine code.\r\n\r\nThe translation happens in a pipeline: the compiler first converts source code into assembly language, which is a human‑readable version of the machine instructions. For example, a line like `int sum = a + b;` becomes something like loading values into registers, adding them, and storing the result. Then an assembler converts each assembly line into raw machine code, typically stored in an object file (`.o`). Finally, the linker takes multiple object files and libraries, resolves references between them, assigns final memory addresses, and produces a complete executable file. The whole pipeline looks like: source → assembly → object file → executable. After this step you have a binary file on disk, still not running; it only becomes active when the OS loads it into memory.",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.0192,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "stdio meaning standard io reminds me of C++ where most of the stuff like strings, for example, are std::string because they are in the standard (std) library. (also i use arch so i had to install those header files via git since the kernel of arch is linux, obviously- i was doing it locally btw)\nedit: you can also ls the hello folder by using \"ls hello\" instead of changing your directory.\nedit 2: doesnt the == operator ask if its in the same memory location rather than the values being equal?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2733,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i was so excited to learn programming and taking this course, sadly I think I'm too late thanks to AI and most of the IT jobs wont exist in a 5 year gap, do you guys think it's still worth it to enter this industry?",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4769,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:31 oops the anvil!",
+      "likes": 42,
+      "label": "negative",
+      "score": -0.5176,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New year fellow aspiring Coders",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks for this training series Sir!",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9918,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The timing of this video being uploaded must be calculated",
+      "likes": 8,
+      "label": "neutral",
+      "score": 0.0389,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you, and happy new year.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.994,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wonder why our colleges don't include CS50 in the course or simply add similar lectures in course or something? \nI studied C in college (more than 6 years ago), and i was excellent at it (even though it was all hand written code and not done on computer).\nBut today, I'm learning about C as much as I've not learnt in college.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5089,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I came here knowing that CS is counter strike.",
+      "likes": 13,
+      "label": "neutral",
+      "score": 0.0031,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks you for the free lectures 🙏",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9912,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Crazy how Boeings mistakes are so great they are used as examples in Harvard yet spirit with no issues ever is gone",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4479,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Perhaps instead of using `mv hello.c backup.c` it might be clearer if you did `mv hello.c hello.c.bak` ? It's a small thing, but it might be clearer and would give you the opportunity to point out that not all OSes restrict you to 'filename.extension'. Thanks for this class !",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9324,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 6: The Logic Layer (Digital Hardware & Physics)”.\r\n\r\nSo far we have talked about instructions and registers, but behind those abstractions is the physical layer of transistors and logic gates. At this level, there is no software anymore; there is only electricity. Binary is not something added on top; bits are directly represented by voltage levels: low voltage for 0 and higher voltage for 1. Transistors act as electrically controlled switches that can turn current on or off, and they are wired together to form logic gates like AND, OR, NOT, and NAND.\r\n\r\nGates are combined into larger circuits. For example, a half adder adds two single bits using an XOR and an AND gate; a full adder adds three bits and can be chained into multi‑bit adders that handle 32‑ or 64‑bit numbers. The decoder inside the CPU is a circuit that recognizes a specific opcode pattern and activates a corresponding control line. If the opcode bits match “ADD,” the decoder outputs a high voltage on the ADD control line, which in turn enables the ALU’s adder circuit. The ALU’s internal multiplexer selects which of its many sub‑circuits (adders, shifters, logic units) should pass its output. So when we say “opcode 0001 means ADD,” we really mean the hardware is wired so that this exact bit pattern routes electricity through the adder chain. The CPU does not “understand” your program; it mechanically follows the pattern‑matched wiring.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.1012,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "alright! feeling good so far, good luck to everyone else watching",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.986,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "can you bring out an cs50 hindi for indian also one more suggestion if you do so the dubb should like all the technical terminology and terms should be in english and the explanation should be in hindi",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0753,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1st time taking this course",
+      "likes": 9,
+      "label": "neutral",
+      "score": 0.1205,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy new year 🎉",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:55:35 i don't understand, how do the 2 functions know \"n == times\" when that's never been explicitly defined?\n\nis it because function meow only takes the integer \"times\" so on main function \"n\" or whatever turns into times?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0211,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This video is outstanding I really appreciate the effort.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9923,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 3: Program Loading and Process Creation”.\r\n\r\nUp to this point, your program is just a static file on disk. Flow 3 explains how the operating system turns that file into a living, running program in memory. The CPU cannot execute directly from disk because reading from disk is extremely slow compared to RAM, and the CPU operates on explicit memory addresses, so the OS must load the executable into RAM and prepare it for execution.\r\n\r\nWhen you run something like `./hello`, the shell makes a system call to the OS, which locates the file, checks its format (for example, ELF on Linux), and creates a Process. A process is an active instance of a program that includes its code, data, stack, heap, and a process ID (PID). The OS also gives the process a Virtual Address Space, which is the memory layout the process “sees,” even though the OS secretly maps those virtual addresses to real physical RAM. Inside this layout, the code segment holds the executable instructions, the data and BSS segments hold global variables, the heap grows upward for dynamic allocation, and the stack grows downward for function calls and local variables. The OS then sets the CPU’s Program Counter (PC) to the program’s entry point and starts the fetch‑decode‑execute cycle, so the CPU begins executing the program in memory.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0143,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Olá... Como colocar a biblioteca <cs50.h> no VsCode da máquina?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0095,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am 16 and this Cource ist very nice. Its what I need and now I found.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9759,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Is this gonna be uploaded afterwards, like immediately after the live session?",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0061,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 4: Instruction Execution Control Flow”.\r\n\r\nThis flow describes how the CPU decides what to do next. The core idea is the Fetch‑Decode‑Execute‑Update cycle, which runs in lockstep with the CPU clock billions of times per second. The Program Counter (PC) holds the address of the next instruction. The CPU fetches that instruction from memory into the Instruction Register (IR), then increments the PC to point to the next one. Next, the Control Unit decodes the instruction, breaking it into an opcode and operands, and generates control signals that tell other parts of the CPU what to do. Then the execute stage actually performs the operation, and finally the PC is updated for the next cycle.\r\n\r\nModern CPUs use pipelining to speed this up: while one instruction is still being executed, the next one is already being decoded, and the one after that is being fetched. The Control Unit does not “think”; it is a hardware circuit that mechanically responds to the bit pattern of the instruction. For example, if the opcode is the pattern for ADD, the decoder circuit activates the control lines that enable the ALU’s adder and the paths to the source and destination registers. Branch and jump instructions overwrite the PC, so instead of just incrementing, the CPU jumps to a different address, which is how loops and function calls work. The clock ensures that each step happens in a precise, synchronized order.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.1127,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks a lot cs50 team!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9901,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "tehanks so much for yours efforts, excelent work",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9821,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 5: The Datapath Layer (Data Movement & Computation)”.\r\n\r\nIn Flow 4, the Control Unit decides what will happen; in Flow 5, the Datapath actually moves and transforms the data. The datapath is made of components like registers, buses, and the Arithmetic Logic Unit (ALU). Registers are tiny, extremely fast storage locations inside the CPU, each holding a fixed number of bits (for example, 32 or 64). The processor uses general‑purpose registers to hold data and addresses, and special‑purpose ones like the PC, IR, and stack pointer to manage execution state.\r\n\r\nThe CPU is surrounded by a memory hierarchy: registers are the fastest, then various levels of cache (L1, L2, L3), then slower but larger RAM, and then much slower disk storage. Buses are sets of wires that connect everything: the data bus carries values between registers and memory, the address bus carries the memory addresses, and the control bus carries signals like read or write. The ALU is the part that actually computes: it has two inputs, an operation control signal, and one output. Inside are circuits for addition, subtraction, logical operations, shifts, and so on. When the control signals say “ADD,” the ALU’s adder circuit runs, and the result is written back to a register, with flags updated to record information like whether the result was zero or negative. This is where the actual math and logic of your program physically happen.",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0931,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "what is the matter with that anvil?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0062,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Having some knowledge of the terminal the beginning felt like him rage baiting me",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.0521,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Excited to be learning some programming.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.985,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Does anyone know of a way to access or find the CS50 homework assignments?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0059,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New Years!",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9913,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I don't think my brain works. The concepts make logical sense, but trying to implement them outside of the examples shown feels impossible. Even with rubberducking using the CS50 AI...",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7299,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "how can we use the libraries, such as those of CS50, in other compilers?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0105,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I do my codes on my android phone and m not able to do the check 50 code what's the code for that pls help me",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0413,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "41:03  how does %s that answer is the variable it is supposed to show? I mean we haven’t written %s=answer for it to know what the variable is, we just wrote answer. How does that work?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0114,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29 ANVIL!!!",
+      "likes": 13,
+      "label": "neutral",
+      "score": -0.0399,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I enjoyed this class",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9933,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How do the programmers make the codes they've written to appear in graphical user interface form",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0148,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:28 what was that ?",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0003,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:46:00  okay i got it.. now we can bring the libraries and use the conditional, for loop, while loop.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5813,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is day 2 of me learning cs50, hope patience get me going",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8836,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Is it just me or there is not a Week 0?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.007,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "OKAY I BET THIS WAS THE HARDEST TRANSITION OF CS50 😂😂😂",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.611,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New Year 🎊",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9896,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "how to get problem set 1",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0262,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New Year",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9907,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Week 1 done✅",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.0467,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wish i could study in harvard, great lecture !",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9828,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Alr starting this lesson at 23 july 2k26 and im hoping i can go to harvard University. Best hope for everyone here",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9791,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Lost me around the 2 hour mark.",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.331,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you very much 🙏",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.992,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 1: The Interface & Entry Layer (Human to Software)”.\r\n\r\nThis flow is where the human meets the machine. The very beginning is always a person creating source code in a text editor or an IDE. That source code is just plain text, like a recipe written in a high‑level language (for example, C, Python, or Java). The computer cannot run this text directly; it’s only for humans to read and write. The editor’s job is simple: save this human‑readable text to a file on disk so later tools can open it.\r\n\r\nThen you usually type a command in a Terminal or a shell, such as `gcc hello.c -o hello` or `./hello`. The Terminal is just the visual window: it captures your keystrokes and shows output. The real logic is inside the Shell (like Bash, Zsh, or PowerShell). The shell reads your command, figures out which program you want to run (for example, `gcc` or `hello`), and asks the operating system to start that program. The shell is like a conductor, not the orchestra; it orchestrates other programs but does not itself do the heavy execution. Everything at this stage is still just files on disk; the source file and the compiled executable are passive data, not “running” programs yet.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0537,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I liked your lessons and that minecraft boxes too😄😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9893,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Gracias por la leccion.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9927,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Whose anvil was that ?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0621,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "🕛The End Itself Becomes the Beginning ♾️\n✨Happy New Beginnings 2026🌀",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9733,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am trying to submit my solution, but i am getting invalid <slug>    (for pset 1). Could anyone please tell me what I should do to submit it?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2215,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm starting from scratch and need some guidance. I'm not familiar with computer science, but I have a strong interest in tech. Can someone help me figure out what kind of computer I should get or which OS would be best?",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5468,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I tried running rm -rf /* in the codespace. That's a mistake I'm only making once.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.3411,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you, sir",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9878,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Where to get problem sheets",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0256,
+      "date": "2026-12-14",
+      "is_toxic": false
+    },
+    {
+      "text": "does this course based on C?",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0008,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "How do I get the problem sets ??",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0007,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "can any one help where  can i find the problem set",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0112,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Coding is tough but well worth it",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.7348,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Which compiler is used by him",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0047,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What is CS50please?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0052,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Why is make not a command?? How do I make it a command??",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0672,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What's up with 25:30 so random lol",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9174,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What does the .c does when creating the file ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0024,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Absolute Lunacy <3",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8508,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you!",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9915,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:30 why is there an anvil lol",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6992,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "great teaching ❤",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.991,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:02:48 data types",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.007,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "#include <stdio.h>\n#include <cs50.h>\n\nint main(void)\n{\nstring a = get_string(\"are you ready for the next lecture?\\n\");\n{\nprintf(\"i am ready\\n\");\n}\n}",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1993,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "why do yall pronounce GUI as \"gooey\" but CLI isnt pronounced as \"klee\" or something",
+      "likes": 2,
+      "label": "neutral",
+      "score": -0.1665,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "did anyone got CORRECT here?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.02,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Nice one",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9411,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29 wtf ?? anvil ?",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.0624,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Lecture 1 Done ✅, now go ahead and solve the problem set 🔥",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3021,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "can I use chat gpt for asking doubts as I have no one to ask for . I know David Mallen didn't recommended that but I'm stuck ??",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1619,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i love ❤️ CS50",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.991,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Second week (Well, week 0 -> week 1) working on back to my prime. Wish me luck :)",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9761,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Day 1 completed",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.2851,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "CS50 Is prolly the Best CS Course For General Programming Thats FREE too",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.8797,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "First lecture of 2026 🙂‍↕️",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.4377,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "even tho i'm 14, this is just insanely good",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9807,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "where do i find the problem set",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0093,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "July 19, 2026\n\nDay 1: 00:00 to 30:58 ✅\n\n\nJuly 21, 2026( Got busy and lost on july 20)\n\nDay 2: 30:59 to 56:01\n\n\nJuly 24, 2026( got busy in life again)\nDay 3:  56:01 to 1:30:51",
+      "likes": 6,
+      "label": "neutral",
+      "score": 0.1088,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“It just works” - Todd Howard",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5187,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:29:15 just reset everything like you could do with the airplane",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.1601,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29 what was that anvil?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0123,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:08:05 Visual Code",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0217,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "not gonna lie, im actually getting it",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.5347,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Let’s all get through this before ai takes our jobs",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1754,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "is it just me or does hello not feel like a word anymore? ;-;",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0604,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Informative. But the pace is too fast",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6982,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The certificate for this course is free or paid ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0015,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dude is on speed",
+      "likes": 3,
+      "label": "neutral",
+      "score": 0.1704,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "16:22  here i left. Coz my laptop isn’t workingggg😭😭",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8281,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:44:35 tough crowd david",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.0277,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "thank you so much",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.99,
+      "date": "2026-12-22",
+      "is_toxic": false
+    },
+    {
+      "text": "Just starting out. Please don’t bash me. What program is he using? I cannot find it.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.457,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow pretty cool",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9884,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "هل يوجد عرب هنا😢😊❤",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0115,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "While — 1:24:13\nFor — 1:24:59\nDesign — 2:00:04",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0221,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hocam türk var mı?",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.2807,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "the word meow has lost all of its meaning",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.2748,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "started in 2026",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0782,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It is not good to baby things down because it abstracts away how C was intended. The language is explicit and does not hold anyone's hand, and programmers need this tough love to develop as a programmer. I appreciate the material though, it's an entertaining watch even for people who know a lot of this already.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.6986,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Infinite loop :timestamp",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0109,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "From 1:37:29 it all went wrong here. Bad example \nBad premise to show usecase of : Do While 1:42:20",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7736,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My second lecture and I am 18",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0948,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Harvard students and teachers don’t get Xmas new years break 😮",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.3362,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am brand new to cs, on week 7/10 for cs50p, and still find myself struggling at times. Is it normal or common to hit walls in cs early on?",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.2049,
+      "date": "2026-12-03",
+      "is_toxic": false
+    },
+    {
+      "text": "25:28 oh look at that anvil",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.6374,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29 goddamn anvil scare me",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9276,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who's at week1 ?",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0042,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "44:13 iandroid devices? 🥀🥀🥀",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0245,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "... . did a cartoon anvil  fall from the sky at aroumd 25:34 or am i crazy 😂",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5379,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Gracias por leer 🙏\nSi puedes, te recomiendo leer la Biblia 📖. A veces pasamos por momentos difíciles, pero lo importante es seguir adelante y no darle tantas vueltas a la cabeza 💭➡️🚫\nPuedes empezar por el Nuevo Testamento, en el Evangelio de Mateo, e ir avanzando poco a poco ✨.\nPídele a \"DIOS!!!\" ❤️ que te guíe en la lectura y te dé paz y claridad 🙏.\nTambién, si tienes la oportunidad, asistir a una iglesia cristiana que sea amable, gentil, justa y amorosa 🤍 puede ayudarte mucho.\nLo más importante es buscar a \"DIOS!!!\" con un corazón sincero 🎉.\nGracias \"DIOS!!!\" por todo 🙌\nGracias por tomarte el tiempo de leer este mensaje 😊\nCuídate y que tengas un buen día 🌤️",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9832,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "D # 01 of commenting until david malan reply...",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0028,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ok but what about my muffin...",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.175,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm from Bangladesh",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.0136,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Tough crowd",
+      "likes": 4,
+      "label": "neutral",
+      "score": -0.205,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Fortunately that anvil didn't hit David",
+      "likes": 4,
+      "label": "neutral",
+      "score": 0.359,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i didn't wanna use cs50.h (idk why) and i tried learning and figuring out how to replicate these functions without using their .h and ended up spending 10 hours and i  missed some oftheir features (got most of them) and now i think i shouldve just used cs50.h lol",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.2441,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "50:08 Wow, I never knew this. I thought I had to write the full path, i.e. `mv hello.c hello/hello.c`. 🤦",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.4865,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Happy New year 🎉",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9893,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "scratch is made by MIT btw",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0134,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sir David was looking like joker 26:51",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0367,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ya got me crine unc im back in youtube purgatory",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1217,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "انا من السودان ❤",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1431,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My bookmark 1:47:00",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0264,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:54:24\n“Error cat.oh_sorry” got me",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.8755,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hell yeah.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.558,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "IMO, you should start with git.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3021,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "am i too early",
+      "likes": 3,
+      "label": "neutral",
+      "score": -0.0444,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:44:12 I think it might be funnier for us millennials. Younger people might not have as many memories with these characters as we have.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.6426,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "7 JAN 1:09:10",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0419,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "In contrast, the individual in question exhibits a profound lack of understanding. It appears that neither you nor he comprehends the concept of externality XY. If anything is perplexing, I apologize for discussing the value of externality XY. Please delete the previous words, one word at a time, or two words at a time. This is truly remarkable. The individual in question is exceptionally eccentric, and I suggest that you adopt a different approach. Instead of engaging in the previous conversation, I propose that you simply gofjfj. I will follow your instructions. You are doing well.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.6416,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "❤",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.3869,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "allahuma sabarny al talab al ilm",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.0809,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "❤❤",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.2002,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "❤",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.3869,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Better Call David",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.3155,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:44:00 😅",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0566,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "see you on 19th jan 2038 david haha!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9043,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I dont get it. Why to teach their own cs50 functions like string, instead of the normal scanf first",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.4222,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Macbook user / lecturer. Totally tracks",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1778,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:10 the SIMPLEST program? This program includes a giant header and uses a standard library function that will eventually make a system call (if in a normal OS environment, not bare metal). The simplest would be an empty main, and even that's a complicated thing, setting up the runtime, clearing eax, and tearing down the runtime.\n21:50 what? Line based? No, that's just strings. You can break the lines however you want normally, whitespace is thrown away by the lexer anyways. I understand when you simplify something for new students, but this is a pointless and misleading sentence.\n2:08:49 no, at that point you are way too deep in loops. You don't need variable names, you need functions or better algorithms.\n2:20:56 would like to point out that signed over- and underflow and UB in C (and C++).\n2:27:40 there IS a solution. Keep your rational numbers rational, as ratios. Only convert (smartly) when printing. Not a good solution in most cases, but a solution.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.0909,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2038 😂",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.3449,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi, I'm Debarpon, an EEE undergrad! After finishing Lecture 0 with Scratch, I'm completing Lecture 1 - C 🚀\r\n\r\n📅 Date: September 28, 2026\r\n⏱ Watch Time: 40 mins | 0:00:00 to 0:43:30\n\n📅 Date: September 29, 2026\r\n⏱ Watch Time: 110 mins | 0:43:30 to 2:30:17",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.1625,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "tf was that 25:29",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0116,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "hey",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.5426,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "DAVID J MALLAN IS THE BEST!!!! 🐤🐤🐥🐥",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9877,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "yippee",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7744,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Professor meow mallan",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.5696,
+      "date": "2026-03-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have given up on cs50, it is cs50 difficult cource. The mario, cash, caesar, plurarity, Readability task difficult for me. C is very difficult language programming and i hate programming because of cs50 cource. This cource for those to write video game and operating system",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.8234,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2:21:44 🗿",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.005,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Flow 7: System Interaction & Termination (The Output Layer)”.\r\n\r\nUp to this point, the CPU is working inside its own loop of instructions, registers, and memory. Flow 7 explains how the result of that computation actually leaves the machine and reaches the user. After the ALU produces a result, that value is written back to a register, then possibly stored in memory. But if the program wants to show something on the screen, write to a file, or send data over the network, it cannot talk directly to devices like monitors or network cards. Instead, it makes a system call, which is a special instruction that switches the CPU into a privileged mode and transfers control to the operating system.\r\n\r\nWhen a system call runs, the CPU saves the current state (registers, PC), switches from user mode to kernel mode, and hands control to the OS. The OS then routes the request to the appropriate device driver, which in turn sends electrical signals to the hardware. For example, a `printf()` in C eventually triggers a write system call that the OS sends to the terminal or display driver, which lights up the correct pixels so you see the text. Finally, when the program finishes, it calls `exit()` or returns from `main`, the OS reads the exit code, reclaims all the memory used by the process (stack, heap, data, BSS), destroys the process control block, and returns the system to an idle state, ready for the next command. This closes the loop from the human typing at the terminal all the way back to the human seeing the output.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0533,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “Common Confusions Clarified”.\r\n\r\nThis final section tackles several frequent misunderstandings that can block clear understanding. One common confusion is thinking that the CPU can run directly from disk. It cannot; disk is far too slow. The OS must load the executable into RAM first, and the CPU then fetches instructions from memory, not from the disk file. Another confusion is believing that the shell is the execution engine. The shell only interprets commands and launches programs; it does not execute the CPU’s instructions.\r\n\r\nPeople sometimes imagine that the Control Unit “thinks” or understands the program. In reality, it is fixed hardware logic that responds mechanically to instruction bit patterns. It does not control each transistor individually; instead, it generates control signals that activate predefined paths. Another mix‑up is equating transistors with gates or gates with circuits. Transistors are the basic switches, gates are small circuits built from several transistors, and larger circuits (like adders or decoders) are built from many gates. The ALU is not just one gate; it is a big block containing many sub‑circuits, each handling different operations. Finally, loops and function calls work simply because control‑flow instructions overwrite the Program Counter, so the CPU jumps to a different memory address rather than just marching forward. The process concept matters because a running program is not just a file—it is code plus memory, plus execution state, plus resources, all managed by the OS.",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1216,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "#include < 31-July-2026 >\n\nint main{\n\n     printf ( \" Morning... \" ) ;\n\n        printf ( \"         This is    \\*SHREYAN ANARASE*\\ ,     from INDIA          \" ) ;\n\n           printf ( \"           this is my Lec-01 and i am gonna complete it anyhow ..!         \" ) ;\n\n                   printf ( \"                    MARK MY WORD ,...HARWARD                                                 \" ) ;\n\nreturn 0;\n\n}",
+      "likes": 1,
+      "label": "neutral",
+      "score": 0.153,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the first comment for the topic “The System Core: How Software Actually Runs”.\r\n\r\nThis whole document is trying to answer one simple question: how does the text you type in an editor end up as a result on your screen? The answer is not a single step; it is a chain of layers. On one side, you have a human typing source code in a language like C or Python. On the other side, you have electrons and voltage levels inside silicon, moving through tiny wires and logic gates. The “system core” idea is that software and hardware are connected by a clear, repeatable flow: source code → machine code → loaded process → CPU execution → hardware computation → output.\r\n\r\nThe key mental model is that this is not magic. At every stage, one layer just hands off work to the next. The human writes a file, the compiler turns it into a binary, the OS loads that binary into memory, the CPU fetches instructions, the ALU does the math, the OS calls the display driver, and the screen shows the result. Each concept in standard computer science—computer architecture, operating systems, Von Neumann architecture, the fetch‑decode‑execute cycle—corresponds to one part of that chain. When you understand this big picture, you stop seeing “the computer” as a black box and start seeing it as a connected pipeline of steps.",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0367,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "25:29 was that an alarm for the sleepyheads ??",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.0067,
+      "date": "2026-02-24",
+      "is_toxic": false
+    },
+    {
+      "text": "skibididi dop dop",
+      "likes": 0,
+      "label": "neutral",
+      "score": -0.1064,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm sorry I can't help but laugh at the concept of a computer science lecturer explaining to an audience of young compsci majors the concept of autocomplete as if it isn't already a part of their daily life whether they're coding or not.",
+      "likes": 0,
+      "label": "negative",
+      "score": -0.7202,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:44:38 😂 when you explain a joke",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.4763,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "meow meow meow",
+      "likes": 1,
+      "label": "neutral",
+      "score": -0.1719,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "oie",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0756,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "1:44:03 zoomers, i stg",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0355,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "😳😳😳",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.431,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Lol",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9729,
+      "date": "2026-09-24",
+      "is_toxic": false
+    }
+  ]
+}
