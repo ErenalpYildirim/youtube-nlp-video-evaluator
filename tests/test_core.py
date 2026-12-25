@@ -52,7 +52,7 @@ def test_scoring_polarized_and_empty_edge_cases():
         meta, {"total_fetched": 0, "spam_filtered": 0, "toxic_count": 0}, []
     )
     assert empty["evaluation"]["overall_score"] == 0.0
-    assert empty["evaluation"]["verdict"] == "Yetersiz Veri"
+    assert empty["evaluation"]["verdict"] == "Insufficient Data"
 
     # Polarized comments (50% pos, 50% neg)
     analyzed = []
@@ -86,4 +86,4 @@ def test_scoring_polarized_and_empty_edge_cases():
         meta, {"total_fetched": 40, "spam_filtered": 0, "toxic_count": 0}, analyzed
     )
     assert pol["evaluation"]["polarization_index"] == 1.0
-    assert "Kutuplaşmış" in pol["evaluation"]["verdict"]
+    assert "Polarized" in pol["evaluation"]["verdict"]

@@ -1,4 +1,4 @@
-"""Streamlit interactive dashboard for YouTube NLP Video Evaluator."""
+"""Streamlit interactive dashboard for YouTube NLP Video Evaluator (English UI + Multi-Model Switcher)."""
 
 from __future__ import annotations
 
@@ -13,11 +13,11 @@ from wordcloud import WordCloud
 
 from src.fetcher import list_cached_videos, load_cached_analysis
 from src.mock_data import MOCK_ANALYSIS_RESULT
-from src.nlp_engine import DEFAULT_MODEL_NAME, STOPWORDS_TR_EN, SentimentEngine
+from src.nlp_engine import MODEL_REGISTRY, STOPWORDS_EN_TR, SentimentEngine, get_available_models
 from src.scorer import analyze_youtube_video
 
 st.set_page_config(
-    page_title="YouTube NLP Video Değerlendirme Sistemi",
+    page_title="YouTube NLP Video Evaluator",
     page_icon="🎬",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -25,6 +25,16 @@ st.set_page_config(
 
 CUSTOM_CSS = """
 <style>
+[data-testid="stAppDeployButton"],
+[data-testid="stDeployButton"],
+.stAppDeployButton,
+[data-testid="stMainMenu"],
+[data-testid="stToolbarActions"],
+#MainMenu,
+footer {
+    display: none !important;
+    visibility: hidden !important;
+}
 .verdict-badge {
     display: inline-block;
     padding: 0.4rem 0.9rem;
@@ -50,34 +60,34 @@ CUSTOM_CSS = """
 st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
 
-@st.cache_resource(show_spinner="Transformer NLP modeli belleğe yükleniyor (ilk açılışta ~15-30 sn)...")
-def get_sentiment_engine(model_name: str = DEFAULT_MODEL_NAME) -> SentimentEngine:
-    return SentimentEngine(model_name=model_name)
+@st.cache_resource(show_spinner="Loading trained NLP model into memory...")
+def get_sentiment_engine(model_key: str) -> SentimentEngine:
+    return SentimentEngine(model_key=model_key)
 
 
 def verdict_colors(verdict: str) -> tuple[str, str]:
     low = verdict.lower()
-    if "yüksek" in low:
+    if "highly" in low:
         return ("#14532d", "#dcfce7")
-    if "olumlu" in low:
+    if "positive" in low:
         return ("#1e3a8a", "#dbeafe")
-    if "kutuplaş" in low or "tartışma" in low:
+    if "polarized" in low or "controversial" in low:
         return ("#78350f", "#fef3c7")
-    if "düşük" in low:
+    if "low" in low:
         return ("#7f1d1d", "#fee2e2")
     return ("#334155", "#e2e8f0")
 
 
 def render_gauge(score: float) -> go.Figure:
     bar_color = (
-        "#16a34a" if score >= 75 else ("#2563eb" if score >= 60 else ("#f59e0b" if score >= 45 else "#dc2626"))
+        "#16a34a" if score >= 80 else ("#2563eb" if score >= 65 else ("#f59e0b" if score >= 45 else "#dc2626"))
     )
     fig = go.Figure(
         go.Indicator(
             mode="gauge+number",
             value=score,
             number={"suffix": " / 100", "font": {"size": 30}},
-            title={"text": "Genel Video Değerlendirme Skoru", "font": {"size": 16}},
+            title={"text": "Overall Video Evaluation Score", "font": {"size": 16}},
             gauge={
                 "axis": {"range": [0, 100], "tickwidth": 1},
                 "bar": {"color": bar_color},
@@ -95,7 +105,7 @@ def render_gauge(score: float) -> go.Figure:
 
 
 def render_sentiment_donut(dist: dict[str, float]) -> go.Figure:
-    labels = ["Pozitif", "Nötr", "Negatif"]
+    labels = ["Positive", "Neutral", "Negative"]
     values = [dist["positive"], dist["neutral"], dist["negative"]]
     colors = ["#22c55e", "#94a3b8", "#ef4444"]
     fig = go.Figure(
@@ -110,7 +120,7 @@ def render_sentiment_donut(dist: dict[str, float]) -> go.Figure:
         ]
     )
     fig.update_layout(
-        title="Duygu Dağılımı",
+        title="Sentiment Distribution",
         height=310,
         margin=dict(l=15, r=15, t=45, b=15),
         showlegend=False,
@@ -129,12 +139,12 @@ def render_aspect_chart(aspects: list[dict]) -> go.Figure:
         color_continuous_scale=["#ef4444", "#f59e0b", "#22c55e"],
         range_color=[0, 100],
         text=df.apply(lambda r: f"{r['score']:.0f}/100 ({r['mentions']})", axis=1),
-        labels={"score": "Memnuniyet Puanı (0-100)", "aspect": "Değerlendirme Boyutu"},
-        title="Boyut Bazlı Video Memnuniyeti",
+        labels={"score": "Satisfaction Score (0-100)", "aspect": "Video Quality Aspect"},
+        title="Aspect-Based Video Satisfaction",
     )
     fig.update_layout(
         height=310,
-        xaxis_range=[0, 105],
+        xaxis_range=[0, 108],
         coloraxis_showscale=False,
         margin=dict(l=15, r=15, t=45, b=15),
     )
@@ -154,11 +164,11 @@ def render_topics_chart(topics: list[dict]) -> go.Figure:
         range_color=[-1, 1],
         hover_data={"avg_sentiment": ":.2f", "count": True},
         labels={
-            "count": "Geçtiği Yorum Sayısı",
-            "term": "Konu / Kavram",
-            "avg_sentiment": "Ort. Duygu",
+            "count": "Comment Mentions",
+            "term": "Topic / Keyphrase",
+            "avg_sentiment": "Avg Sentiment",
         },
-        title="Yorumlarda Öne Çıkan Kavramlar ve Duygu Yönü",
+        title="Top Extracted Keyphrases & Sentiment Polarity",
     )
     fig.update_layout(
         height=380,
@@ -176,7 +186,7 @@ def render_wordcloud(comments: list[dict]) -> plt.Figure | None:
         width=900,
         height=420,
         background_color="white",
-        stopwords=STOPWORDS_TR_EN,
+        stopwords=STOPWORDS_EN_TR,
         colormap="viridis",
         max_words=80,
         collocations=False,
@@ -189,20 +199,42 @@ def render_wordcloud(comments: list[dict]) -> plt.Figure | None:
 
 
 def render_comment_card(item: dict) -> None:
-    label_tr = {"positive": "Pozitif", "neutral": "Nötr", "negative": "Negatif"}.get(
-        item.get("label", ""), item.get("label", "")
-    )
+    label_cap = str(item.get("label", "")).capitalize()
     date_part = f" · 📅 {item['date']}" if item.get("date") else ""
     st.markdown(
         f"""
         <div class="comment-card">
             <div>{item.get('text', '')}</div>
             <div class="comment-meta">
-                👍 {item.get('likes', 0)} beğeni · 🏷️ {label_tr} (skor: {item.get('score', 0):+.2f}){date_part}
+                👍 {item.get('likes', 0)} likes · 🏷️ {label_cap} (score: {item.get('score', 0):+.2f}){date_part}
             </div>
         </div>
         """,
         unsafe_allow_html=True,
+    )
+
+
+def render_welcome() -> None:
+    st.markdown(
+        """
+        ### Welcome
+        This application evaluates **YouTube videos** by analyzing viewer comments with **Natural Language Processing (NLP)**.
+        Instead of relying on simple positive/negative counts, it combines comment sentiment, viewer likes, spam & toxicity filtering,
+        and topic extraction into a clear **0–100 Video Evaluation Scorecard**.
+
+        #### What It Provides
+        - **Overall Video Score (0–100) & Verdict:** Like-weighted sentiment with Bayesian confidence smoothing, polarization detection, and community health.
+        - **Aspect & Topic Insights:** Breakdown across *Explanation & Clarity, Content & Accuracy, Audio & Visuals, Pacing & Editing,* and *Usefulness & Value*, plus top keyphrases and a word cloud.
+        - **Highlighted Moments & Comments:** Most discussed video timestamps (`mm:ss`), top positive/negative/most-liked comments, and CSV/JSON export.
+        - **Multi-Model & Video Comparison:** Switch between locally trained NLP models (supporting **English & Turkish**) and compare analyzed videos side by side.
+
+        #### How to Start
+        1. Paste a **YouTube video URL or ID** in the left sidebar.
+        2. Choose your preferred **NLP Sentiment Model** and maximum comment count.
+        3. Click **🚀 Analyze Video** — or load one of the cached demos from the sidebar.
+
+        > **Tip:** If you re-analyze the **same video with different settings** (such as a different comment limit or sort order), uncheck **Use local cache (if available)** in the sidebar so the video is fetched and analyzed fresh instead of loading the previously saved result.
+        """
     )
 
 
@@ -211,33 +243,36 @@ def render_dashboard(data: dict) -> None:
     stats = data["stats"]
     ev = data["evaluation"]
 
-    # Header video card
     col_thumb, col_info = st.columns([1.2, 3.2], gap="medium")
     with col_thumb:
         if video.get("thumbnail"):
             st.image(video["thumbnail"], use_container_width=True)
     with col_info:
-        st.subheader(video.get("title", "Video Başlığı"))
-        st.caption(f"📺 Kanal: **{video.get('channel', 'Bilinmiyor')}** · 🔗 [YouTube'da Aç]({video.get('url', '')})")
+        st.subheader(video.get("title", "Video Title"))
+        st.caption(
+            f"📺 Channel: **{video.get('channel', 'Unknown')}** · "
+            f"🤖 Model: **{data.get('model_name', 'N/A')}** · "
+            f"🔗 [Watch on YouTube]({video.get('url', '')})"
+        )
         fg, bg = verdict_colors(ev["verdict"])
         st.markdown(
             f'<span class="verdict-badge" style="color:{fg}; background:{bg};">{ev["verdict"]}</span>',
             unsafe_allow_html=True,
         )
         m1, m2, m3, m4 = st.columns(4)
-        m1.metric("Çekilen Yorum", stats["total_fetched"])
-        m2.metric("Geçerli Yorum", stats["valid_comments"])
-        m3.metric("Filtrelenen Spam", stats["spam_filtered"])
-        m4.metric("Toksik Yorum", stats["toxic_count"])
+        m1.metric("Fetched Comments", stats["total_fetched"])
+        m2.metric("Valid Comments", stats["valid_comments"])
+        m3.metric("Spam Filtered", stats["spam_filtered"])
+        m4.metric("Toxic Flagged", stats["toxic_count"])
 
     st.divider()
 
     tab1, tab2, tab3, tab4 = st.tabs(
         [
-            "📊 Video Değerlendirme Karnesi",
-            "🔍 Konu & Zaman Analizi",
-            "💬 Öne Çıkan Yorumlar & Veri",
-            "⚖️ Video Karşılaştır",
+            "📊 Video Scorecard",
+            "🔍 Topics & Timestamps",
+            "💬 Top Comments & Data",
+            "⚖️ Compare Videos",
         ]
     )
 
@@ -247,13 +282,13 @@ def render_dashboard(data: dict) -> None:
             st.plotly_chart(render_gauge(ev["overall_score"]), use_container_width=True)
         with kpi_col:
             k1, k2 = st.columns(2)
-            k1.metric("Duygu Puanı (Beğeni Ağırlıklı)", f"{ev['sentiment_score']:.1f} / 100")
-            k2.metric("Topluluk Sağlığı", f"{ev['community_health_score']:.1f} / 100")
+            k1.metric("Like-Weighted Sentiment", f"{ev['sentiment_score']:.1f} / 100")
+            k2.metric("Community Health", f"{ev['community_health_score']:.1f} / 100")
             k3, k4 = st.columns(2)
-            k3.metric("Kutuplaşma Endeksi", f"{ev.get('polarization_index', 0.0):.2f}")
-            k4.metric("Örneklem Güven Düzeyi", ev.get("confidence_level", "Orta"))
+            k3.metric("Polarization Index", f"{ev.get('polarization_index', 0.0):.2f}")
+            k4.metric("Sample Confidence", ev.get("confidence_level", "Medium"))
 
-            st.markdown("#### Değerlendirme Özeti")
+            st.markdown("#### Evaluation Summary")
             for bullet in ev.get("summary_bullets", []):
                 st.markdown(f"- {bullet}")
 
@@ -265,7 +300,7 @@ def render_dashboard(data: dict) -> None:
             if aspects:
                 st.plotly_chart(render_aspect_chart(aspects), use_container_width=True)
             else:
-                st.info("Bu videodaki yorumlarda tanımlı kalite boyutlarına (ses, anlatım, kurgu vb.) yeterli doğrudan atıf bulunamadı.")
+                st.info("Insufficient explicit mentions of predefined video quality aspects in this sample.")
 
     with tab2:
         t_left, t_right = st.columns([1.2, 1.0], gap="medium")
@@ -274,34 +309,34 @@ def render_dashboard(data: dict) -> None:
             if topics:
                 st.plotly_chart(render_topics_chart(topics), use_container_width=True)
             else:
-                st.info("Konu çıkarımı için yeterli kelime yoğunluğu oluşmadı.")
+                st.info("Insufficient term frequency to extract key topics.")
         with t_right:
-            st.markdown("#### Kelime Bulutu")
+            st.markdown("#### Word Cloud")
             wc_fig = render_wordcloud(data.get("comments", []))
             if wc_fig is not None:
                 st.pyplot(wc_fig, use_container_width=True)
                 plt.close(wc_fig)
             else:
-                st.info("Kelime bulutu oluşturulamadı.")
+                st.info("Could not generate word cloud.")
 
         st.divider()
         ts_col, trend_col = st.columns(2, gap="medium")
         with ts_col:
-            st.markdown("#### ⏱️ Videonun En Çok Konuşulan Anları")
+            st.markdown("#### ⏱️ Most Discussed Video Moments")
             timestamps = data.get("timestamps", [])
             if timestamps:
                 for ts in timestamps:
-                    emoji_icon = "🟢" if ts["avg_sentiment"] > 0.15 else ("🔴" if ts["avg_sentiment"] < -0.15 else "⚪")
+                    icon = "🟢" if ts["avg_sentiment"] > 0.15 else ("🔴" if ts["avg_sentiment"] < -0.15 else "⚪")
                     link = f"{video['url']}&t={ts['seconds']}s"
                     st.markdown(
-                        f"- {emoji_icon} **[{ts['time']}]({link})** — {ts['mentions']} yorum "
-                        f"(ort. duygu: `{ts['avg_sentiment']:+.2f}`)"
+                        f"- {icon} **[{ts['time']}]({link})** — {ts['mentions']} mentions "
+                        f"(avg sentiment: `{ts['avg_sentiment']:+.2f}`)"
                     )
             else:
-                st.info("Yorumlarda belirgin zaman damgası (`mm:ss`) referansı bulunmadı.")
+                st.info("No frequent timestamp (`mm:ss`) references detected in this comment sample.")
 
         with trend_col:
-            st.markdown("#### 📈 Tarihe Göre Duygu Eğilimi")
+            st.markdown("#### 📈 Sentiment Trend Over Time")
             df_c = pd.DataFrame(data.get("comments", []))
             if not df_c.empty and "date" in df_c.columns and df_c["date"].notna().sum() >= 5:
                 df_dated = df_c.dropna(subset=["date"]).copy()
@@ -318,35 +353,35 @@ def render_dashboard(data: dict) -> None:
                     y="mean",
                     markers=True,
                     hover_data={"count": True, "mean": ":.2f"},
-                    labels={"month": "Ay", "mean": "Ortalama Duygu (-1 ile +1)"},
+                    labels={"month": "Month", "mean": "Mean Sentiment (-1 to +1)"},
                 )
                 fig_trend.update_layout(height=280, yaxis_range=[-1.05, 1.05], margin=dict(l=10, r=10, t=20, b=10))
                 st.plotly_chart(fig_trend, use_container_width=True)
             else:
-                st.info("Zaman serisi grafiği için yeterli tarihli yorum yok.")
+                st.info("Not enough dated comments to plot sentiment over time.")
 
     with tab3:
         highlights = data.get("highlights", {})
         h1, h2, h3 = st.columns(3, gap="medium")
         with h1:
-            st.markdown("#### 💚 En Pozitif Yorumlar")
+            st.markdown("#### 💚 Most Positive Comments")
             for item in highlights.get("top_positive", []):
                 render_comment_card(item)
         with h2:
-            st.markdown("#### ❤️‍🩹 En Negatif Yorumlar")
+            st.markdown("#### ❤️‍🩹 Most Negative Comments")
             for item in highlights.get("top_negative", []):
                 render_comment_card(item)
         with h3:
-            st.markdown("#### 🔥 En Çok Beğenilen Yorumlar")
+            st.markdown("#### 🔥 Most Liked Comments")
             for item in highlights.get("top_liked", []):
                 render_comment_card(item)
 
         st.divider()
-        st.markdown("#### 📋 Tüm Analiz Edilen Yorumlar")
+        st.markdown("#### 📋 All Analyzed Comments")
         df_all = pd.DataFrame(data.get("comments", []))
         if not df_all.empty:
             filter_label = st.multiselect(
-                "Duygu filtresi",
+                "Filter by predicted sentiment",
                 options=["positive", "neutral", "negative"],
                 default=["positive", "neutral", "negative"],
             )
@@ -356,32 +391,30 @@ def render_dashboard(data: dict) -> None:
             d1, d2 = st.columns(2)
             with d1:
                 st.download_button(
-                    "📥 Yorumları CSV Olarak İndir",
+                    "📥 Download Comments (CSV)",
                     data=filtered.to_csv(index=False).encode("utf-8-sig"),
-                    file_name=f"{video['id']}_yorum_analizi.csv",
+                    file_name=f"{video['id']}_comment_analysis.csv",
                     mime="text/csv",
                 )
             with d2:
                 st.download_button(
-                    "📥 Tam Raporu JSON Olarak İndir",
+                    "📥 Download Full Report (JSON)",
                     data=json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"),
-                    file_name=f"{video['id']}_video_raporu.json",
+                    file_name=f"{video['id']}_video_report.json",
                     mime="application/json",
                 )
 
     with tab4:
-        st.markdown("#### İki Videoyu Yan Yana Karşılaştır")
+        st.markdown("#### Side-by-Side Video Comparison")
         cached_list = list_cached_videos()
         if len(cached_list) < 2:
-            st.info(
-                "Karşılaştırma yapabilmek için en az 2 farklı videoyu analiz edip önbelleğe kaydedin."
-            )
+            st.info("Analyze and cache at least 2 videos to compare them side by side.")
         else:
-            options = {f"{c['title'][:55]} ({c['score']}/100)": c["id"] for c in cached_list}
+            options = {f"{c['title'][:45]} [{c['model'][:18]}] ({c['score']}/100)": c["cache_key"] for c in cached_list}
             labels_list = list(options.keys())
             c_sel1, c_sel2 = st.columns(2)
-            v1_label = c_sel1.selectbox("1. Video", labels_list, index=0)
-            v2_label = c_sel2.selectbox("2. Video", labels_list, index=min(1, len(labels_list) - 1))
+            v1_label = c_sel1.selectbox("Video 1", labels_list, index=0)
+            v2_label = c_sel2.selectbox("Video 2", labels_list, index=min(1, len(labels_list) - 1))
 
             d1 = load_cached_analysis(options[v1_label])
             d2 = load_cached_analysis(options[v2_label])
@@ -389,36 +422,35 @@ def render_dashboard(data: dict) -> None:
                 cmp_df = pd.DataFrame(
                     [
                         {
-                            "Video": d1["video"]["title"][:40],
-                            "Genel Skor": d1["evaluation"]["overall_score"],
-                            "Duygu Puanı": d1["evaluation"]["sentiment_score"],
-                            "Topluluk Sağlığı": d1["evaluation"]["community_health_score"],
-                            "Pozitif (%)": d1["evaluation"]["distribution"]["positive"],
-                            "Negatif (%)": d1["evaluation"]["distribution"]["negative"],
-                            "Karar": d1["evaluation"]["verdict"],
+                            "Video": f"{d1['video']['title'][:35]} ({d1.get('model_name', '')[:16]})",
+                            "Overall Score": d1["evaluation"]["overall_score"],
+                            "Sentiment Score": d1["evaluation"]["sentiment_score"],
+                            "Community Health": d1["evaluation"]["community_health_score"],
+                            "Positive (%)": d1["evaluation"]["distribution"]["positive"],
+                            "Negative (%)": d1["evaluation"]["distribution"]["negative"],
+                            "Verdict": d1["evaluation"]["verdict"],
                         },
                         {
-                            "Video": d2["video"]["title"][:40],
-                            "Genel Skor": d2["evaluation"]["overall_score"],
-                            "Duygu Puanı": d2["evaluation"]["sentiment_score"],
-                            "Topluluk Sağlığı": d2["evaluation"]["community_health_score"],
-                            "Pozitif (%)": d2["evaluation"]["distribution"]["positive"],
-                            "Negatif (%)": d2["evaluation"]["distribution"]["negative"],
-                            "Karar": d2["evaluation"]["verdict"],
+                            "Video": f"{d2['video']['title'][:35]} ({d2.get('model_name', '')[:16]})",
+                            "Overall Score": d2["evaluation"]["overall_score"],
+                            "Sentiment Score": d2["evaluation"]["sentiment_score"],
+                            "Community Health": d2["evaluation"]["community_health_score"],
+                            "Positive (%)": d2["evaluation"]["distribution"]["positive"],
+                            "Negative (%)": d2["evaluation"]["distribution"]["negative"],
+                            "Verdict": d2["evaluation"]["verdict"],
                         },
                     ]
                 )
                 st.dataframe(cmp_df, use_container_width=True, hide_index=True)
-
                 fig_cmp = px.bar(
                     cmp_df.melt(
                         id_vars="Video",
-                        value_vars=["Genel Skor", "Duygu Puanı", "Topluluk Sağlığı"],
-                        var_name="Metrik",
-                        value_name="Puan",
+                        value_vars=["Overall Score", "Sentiment Score", "Community Health"],
+                        var_name="Metric",
+                        value_name="Score",
                     ),
-                    x="Metrik",
-                    y="Puan",
+                    x="Metric",
+                    y="Score",
                     color="Video",
                     barmode="group",
                     range_y=[0, 105],
@@ -427,58 +459,81 @@ def render_dashboard(data: dict) -> None:
 
 
 def main() -> None:
-    st.title("🎬 Doğal Dil İşleme Tabanlı YouTube Yorum Analizi ve Video Değerlendirme Sistemi")
+    st.title("🎬 NLP-Based YouTube Comment Analysis & Video Evaluation System")
+
+    available_models = get_available_models()
+    model_labels = {display: key for key, display in available_models}
 
     with st.sidebar:
-        st.header("Analiz Ayarları")
+        st.header("Analysis Settings")
         url_input = st.text_input(
-            "YouTube Video URL veya ID",
+            "YouTube Video URL or ID",
             placeholder="https://www.youtube.com/watch?v=...",
         )
+        selected_model_label = st.selectbox(
+            "NLP Sentiment Model",
+            options=list(model_labels.keys()),
+            index=0,
+            help="Select an NLP sentiment model to compare predictions across architectures.",
+        )
+        selected_model_key = model_labels[selected_model_label]
+        model_info = MODEL_REGISTRY.get(selected_model_key, {})
+        if model_info.get("description"):
+            badge = model_info.get("badge", "")
+            msg = f"**{badge}**\n\n{model_info['description']}" if badge else model_info["description"]
+            if selected_model_key == "finetuned_xlmr_multilingual":
+                st.success(msg)
+            else:
+                st.info(msg)
+
         max_comments = st.slider(
-            "Maksimum Yorum Sayısı",
+            "Max Top-Level Comments",
             min_value=50,
             max_value=500,
             value=150,
             step=50,
-            help="CPU üzerinde hızlı analiz için 100-250 arası önerilir.",
         )
         sort_choice = st.radio(
-            "Yorum Sıralaması",
-            options=["En Popüler", "En Yeni"],
+            "Comment Sort Order",
+            options=["Most Popular", "Most Recent"],
             horizontal=True,
         )
-        use_cache = st.checkbox("Önbellekten kullan (varsa)", value=True)
-        run_btn = st.button("🚀 Videoyu Analiz Et", type="primary", use_container_width=True)
+        use_cache = st.checkbox(
+            "Use local cache (if available)",
+            value=True,
+            help="Uncheck this when re-analyzing the same video with different settings (e.g., max comments or sort order) to run a fresh analysis.",
+        )
+        st.caption(
+            "💡 Uncheck **Use local cache** to get fresh results when re-analyzing the same video with different settings."
+        )
+        run_btn = st.button("🚀 Analyze Video", type="primary", use_container_width=True)
 
         st.divider()
-        st.subheader("⚡ Kayıtlı / Demo Videolar")
+        st.subheader("⚡ Cached Demo Analyses")
         cached = list_cached_videos()
         if cached:
-            selected_cached = st.selectbox(
-                "Önbellekten hızlı yükle",
-                options=["-- Seçin --"] + [f"{c['title'][:42]} ({c['score']})" for c in cached],
-            )
-            if selected_cached != "-- Seçin --":
-                idx = [f"{c['title'][:42]} ({c['score']})" for c in cached].index(selected_cached)
-                if st.button("📂 Seçili Analizi Göster", use_container_width=True):
-                    loaded = load_cached_analysis(cached[idx]["id"])
+            cache_display = [f"{c['title'][:34]} ({c['score']})" for c in cached]
+            selected_cached = st.selectbox("Quick-load cached video", options=["-- Select --"] + cache_display)
+            if selected_cached != "-- Select --":
+                idx = cache_display.index(selected_cached)
+                if st.button("📂 Load Selected Analysis", use_container_width=True):
+                    loaded = load_cached_analysis(cached[idx]["cache_key"])
                     if loaded:
                         st.session_state["analysis_result"] = loaded
         else:
-            st.caption("Henüz önbelleğe alınmış video yok.")
+            st.caption("No cached analyses yet.")
 
-        if st.button("🧪 Örnek (Mock) Veri ile Önizle", use_container_width=True):
+        if st.button("🧪 Preview with Mock Data", use_container_width=True):
             st.session_state["analysis_result"] = MOCK_ANALYSIS_RESULT
 
     if run_btn:
         if not url_input.strip():
-            st.warning("Lütfen bir YouTube video bağlantısı girin.")
+            st.warning("Please enter a valid YouTube video URL or ID.")
         else:
-            progress_bar = st.progress(0.0, text="Başlatılıyor...")
+            progress_bar = st.progress(0.0, text="Initializing...")
             try:
-                engine = get_sentiment_engine(DEFAULT_MODEL_NAME)
-                sort_key = "popular" if sort_choice == "En Popüler" else "recent"
+                engine = get_sentiment_engine(selected_model_key)
+                sort_key = "popular" if sort_choice == "Most Popular" else "recent"
 
                 def _update(frac: float, msg: str) -> None:
                     progress_bar.progress(min(1.0, max(0.0, frac)), text=msg)
@@ -488,6 +543,7 @@ def main() -> None:
                     max_comments=max_comments,
                     sort_by=sort_key,
                     use_cache=use_cache,
+                    model_key=selected_model_key,
                     engine=engine,
                     progress_callback=_update,
                 )
@@ -495,15 +551,12 @@ def main() -> None:
                 progress_bar.empty()
             except Exception as exc:
                 progress_bar.empty()
-                st.error(f"Analiz sırasında hata oluştu: {exc}")
+                st.error(f"Analysis failed: {exc}")
 
     if "analysis_result" in st.session_state:
         render_dashboard(st.session_state["analysis_result"])
     else:
-        st.info(
-            "Sol menüden bir **YouTube video bağlantısı** girip **Videoyu Analiz Et** butonuna basın "
-            "veya arayüzü incelemek için **Örnek (Mock) Veri ile Önizle** seçeneğini kullanın."
-        )
+        render_welcome()
 
 
 if __name__ == "__main__":

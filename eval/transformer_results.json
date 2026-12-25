@@ -1,0 +1,53 @@
+{
+  "model": "Fine-Tuned distilroberta-base",
+  "base_model": "distilroberta-base",
+  "selected_lr": 2e-05,
+  "epochs": 3,
+  "device": "cuda",
+  "fp16": true,
+  "train_seconds": 465.1,
+  "val": {
+    "loss": 0.6369,
+    "accuracy": 0.7255,
+    "macro_f1": 0.7121,
+    "weighted_f1": 0.726
+  },
+  "test": {
+    "loss": 0.6599,
+    "accuracy": 0.689,
+    "macro_f1": 0.6905,
+    "weighted_f1": 0.684
+  },
+  "youtube_test": {
+    "loss": 0.1354,
+    "accuracy": 0.9778,
+    "macro_f1": 0.9778,
+    "weighted_f1": 0.9778
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7305,
+      "val_loss": 0.6412,
+      "val_accuracy": 0.725,
+      "val_macro_f1": 0.7083,
+      "epoch_seconds": 113.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5701,
+      "val_loss": 0.6211,
+      "val_accuracy": 0.7135,
+      "val_macro_f1": 0.7017,
+      "epoch_seconds": 112.2
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.494,
+      "val_loss": 0.6369,
+      "val_accuracy": 0.7255,
+      "val_macro_f1": 0.7121,
+      "epoch_seconds": 113.4
+    }
+  ]
+}

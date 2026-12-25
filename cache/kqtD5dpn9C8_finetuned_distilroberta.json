@@ -1,0 +1,901 @@
+{
+  "video": {
+    "id": "kqtD5dpn9C8",
+    "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+    "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
+    "channel": "Programming with Mosh",
+    "thumbnail": "https://i.ytimg.com/vi/kqtD5dpn9C8/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned DistilRoBERTa (Ours)",
+  "stats": {
+    "total_fetched": 80,
+    "valid_comments": 78,
+    "spam_filtered": 2,
+    "toxic_count": 0
+  },
+  "evaluation": {
+    "overall_score": 72.5,
+    "sentiment_score": 68.1,
+    "community_health_score": 97.5,
+    "polarization_index": 0.051,
+    "confidence_level": "High",
+    "verdict": "Generally Positive",
+    "distribution": {
+      "positive": 52.6,
+      "neutral": 44.9,
+      "negative": 2.6
+    },
+    "summary_bullets": [
+      "Evaluated across 78 valid viewer comments with an overall score of **72.5/100 (Generally Positive)** — 52.6% positive, 44.9% neutral, and 2.6% negative.",
+      "Highest viewer satisfaction observed in **Content & Accuracy** (93.5/100 across 4 mentions).",
+      "Community Health rated **97.5/100** (2 spam filtered, 0 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 20,
+      "score": 86.2,
+      "avg_sentiment": 0.724,
+      "positive_ratio": 90.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 10,
+      "score": 80.8,
+      "avg_sentiment": 0.617,
+      "positive_ratio": 80.0,
+      "negative_ratio": 10.0
+    },
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 4,
+      "score": 93.5,
+      "avg_sentiment": 0.87,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 4,
+      "score": 91.8,
+      "avg_sentiment": 0.837,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "python",
+      "count": 16,
+      "avg_sentiment": 0.647,
+      "tfidf_weight": 0.0582
+    },
+    {
+      "term": "anyone",
+      "count": 15,
+      "avg_sentiment": 0.156,
+      "tfidf_weight": 0.122
+    },
+    {
+      "term": "learning",
+      "count": 15,
+      "avg_sentiment": 0.711,
+      "tfidf_weight": 0.055
+    },
+    {
+      "term": "print",
+      "count": 13,
+      "avg_sentiment": 0.167,
+      "tfidf_weight": 0.045
+    },
+    {
+      "term": "learn",
+      "count": 11,
+      "avg_sentiment": 0.559,
+      "tfidf_weight": 0.034
+    },
+    {
+      "term": "mosh",
+      "count": 10,
+      "avg_sentiment": 0.755,
+      "tfidf_weight": 0.033
+    },
+    {
+      "term": "age",
+      "count": 8,
+      "avg_sentiment": 0.252,
+      "tfidf_weight": 0.0328
+    },
+    {
+      "term": "want",
+      "count": 8,
+      "avg_sentiment": 0.65,
+      "tfidf_weight": 0.0311
+    },
+    {
+      "term": "name",
+      "count": 8,
+      "avg_sentiment": 0.244,
+      "tfidf_weight": 0.0288
+    },
+    {
+      "term": "programming",
+      "count": 7,
+      "avg_sentiment": 0.93,
+      "tfidf_weight": 0.0318
+    },
+    {
+      "term": "job",
+      "count": 7,
+      "avg_sentiment": 0.742,
+      "tfidf_weight": 0.0289
+    },
+    {
+      "term": "june",
+      "count": 5,
+      "avg_sentiment": 0.233,
+      "tfidf_weight": 0.0403
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "09:07",
+      "seconds": 547,
+      "mentions": 3,
+      "avg_sentiment": 0.032
+    },
+    {
+      "time": "15:00",
+      "seconds": 900,
+      "mentions": 2,
+      "avg_sentiment": 0.024
+    },
+    {
+      "time": "08:50",
+      "seconds": 530,
+      "mentions": 1,
+      "avg_sentiment": -0.044
+    },
+    {
+      "time": "14:50",
+      "seconds": 890,
+      "mentions": 1,
+      "avg_sentiment": -0.044
+    },
+    {
+      "time": "14:56",
+      "seconds": 896,
+      "mentions": 1,
+      "avg_sentiment": 0.043
+    },
+    {
+      "time": "18:02",
+      "seconds": 1082,
+      "mentions": 1,
+      "avg_sentiment": 0.043
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "Mosh is the best programming teacher on YouTube!❤",
+        "likes": 660,
+        "score": 0.9905,
+        "label": "positive",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "I have always been interested in coding but never have actually tried it, I'm 13 minutes into this video and I am practicing/learning for the first time & I am already learning and having fun, thank you so much man!",
+        "likes": 340,
+        "score": 0.9898,
+        "label": "positive",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "I love how every time he says \"Let me show you\" it's unlike any  other teacher trying to explain anything - he does such an good job!",
+        "likes": 309,
+        "score": 0.9895,
+        "label": "positive",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "I cant believe i spent up to 2 hours watching and practicing with this tutorial, and i enjoyed it. I love the exercise section, its inspiring. Thanks for taking your time to give this tutorial.",
+        "likes": 334,
+        "score": 0.9889,
+        "label": "positive",
+        "date": "2022-12-24"
+      },
+      {
+        "text": "I started learning Python a few days ago with his 6hour Tutorial (it's amazing.) I almost finished it and purchased his full course for a completed learning. I wanna learn Python and be able to make some money with it, also HTML and soon Go or JavaScript. Learning a programming language is a great decision to make, don't quit! \nI'll update this comment in 3 months to tell you guys about my progress in programming :) Hope you get started and complete the mastery of a programming language ;)",
+        "likes": 244,
+        "score": 0.9878,
+        "label": "positive",
+        "date": "2020-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "Me going through this asking why it kept saying I'm 25 years old when I'm 26. It's 2021 now. The bug was me all along.",
+        "likes": 136,
+        "score": -0.8323,
+        "label": "negative",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "I've taken a C++ in college years ago with a bad instructor that made me hate coding. Coming back with your simple and clear explanation to this nice language made me wanna learn more.\nThanks a lot, Mosh.",
+        "likes": 472,
+        "score": -0.6201,
+        "label": "negative",
+        "date": "2024-12-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "I'm learning because i want a better job than driving a school bus.\n\nFor many who keep asking, I did infact become a computer programmer. I started here learning Python. Then I moved to others like Java and c sharp and plus plus to name a few. I even learned Fortran because of a job needed it(very useful but not at the same time, lol). I've turned a page from working with a company and decided to design games a long time dream of mine. I hope wholeheartedly that this video helps all of you the same way it did for me. Thank you all for the best wishes. They've helped me push along even when I felt I couldn't go any further. You all are the best!",
+        "likes": 35000,
+        "score": 0.9125,
+        "label": "positive",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "This guy, sat for 1 hour and talked about python, and then released it for free. legend",
+        "likes": 31000,
+        "score": 0.2334,
+        "label": "neutral",
+        "date": "2021-12-24"
+      },
+      {
+        "text": "Three years ago, I viewed this video,and now,I hold the position of Sr.Python developer. Gratitude to Mosh for the guidance.",
+        "likes": 9800,
+        "score": 0.7591,
+        "label": "positive",
+        "date": "2023-12-24"
+      },
+      {
+        "text": "I just print \"Hello World\" in the terminal. I'm waiting for an email from Google Software Engineer.",
+        "likes": 3500,
+        "score": 0.0373,
+        "label": "neutral",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "I'm literally only like 5 minutes in and this is making more sense then my weeks of classes. Sir you are amazing. You need to win some sort of award for the service you are doing for the millions of people watching. You are opening doors and potential futures for people. This could be life changing. You gained a subscriber.",
+        "likes": 3300,
+        "score": 0.9656,
+        "label": "positive",
+        "date": "2022-12-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "I'm learning because i want a better job than driving a school bus.\n\nFor many who keep asking, I did infact become a computer programmer. I started here learning Python. Then I moved to others like Java and c sharp and plus plus to name a few. I even learned Fortran because of a job needed it(very useful but not at the same time, lol). I've turned a page from working with a company and decided to design games a long time dream of mine. I hope wholeheartedly that this video helps all of you the same way it did for me. Thank you all for the best wishes. They've helped me push along even when I felt I couldn't go any further. You all are the best!",
+      "likes": 35000,
+      "label": "positive",
+      "score": 0.9125,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This guy, sat for 1 hour and talked about python, and then released it for free. legend",
+      "likes": 31000,
+      "label": "neutral",
+      "score": 0.2334,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I just print \"Hello World\" in the terminal. I'm waiting for an email from Google Software Engineer.",
+      "likes": 3500,
+      "label": "neutral",
+      "score": 0.0373,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone watching in 2026 November.....",
+      "likes": 449,
+      "label": "neutral",
+      "score": 0.0294,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Three years ago, I viewed this video,and now,I hold the position of Sr.Python developer. Gratitude to Mosh for the guidance.",
+      "likes": 9800,
+      "label": "positive",
+      "score": 0.7591,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Just made my own calculator that can only do addition, now I am waiting for a response from Google to see if they will hire me.",
+      "likes": 792,
+      "label": "neutral",
+      "score": -0.0212,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm literally only like 5 minutes in and this is making more sense then my weeks of classes. Sir you are amazing. You need to win some sort of award for the service you are doing for the millions of people watching. You are opening doors and potential futures for people. This could be life changing. You gained a subscriber.",
+      "likes": 3300,
+      "label": "positive",
+      "score": 0.9656,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who's starting today, August 1st 2026 and how's it going? I just started",
+      "likes": 599,
+      "label": "neutral",
+      "score": 0.0391,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have decided to learn coding so I can improve my status in life.  I'm tired of being a laborer, unskilled and uneducated.  Today I take control of my life.  Thank you!",
+      "likes": 943,
+      "label": "positive",
+      "score": 0.8576,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thanks Mosh! ❤ After struggling for 1 year with complicated tutorials, I finally learned Javascript and Python! I did with the help of your videos and a few good books. I got hired this week and I'm here to say thank you!\nEdit: For those asking, I learned with the books 'Javascript In Less than 50 pages' for the basics of programming and 'Smarter Way to Learn Python\" to develop my knowledge on Python. \nLearning anything else becomes much easier after that.",
+      "likes": 3000,
+      "label": "positive",
+      "score": 0.9763,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm learning so I can teach my sister so she can pass her class.",
+      "likes": 1000,
+      "label": "positive",
+      "score": 0.845,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone watching in 10 December 🎉",
+      "likes": 37,
+      "label": "positive",
+      "score": 0.7449,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "I’ve been doing python classes for 4 weeks now and your 1 hour has taught me more than going to class for 4 hours",
+      "likes": 1500,
+      "label": "positive",
+      "score": 0.8776,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10 minutes in and i already learned more than i did from my high school teacher",
+      "likes": 610,
+      "label": "positive",
+      "score": 0.7567,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone from July 2026?",
+      "likes": 387,
+      "label": "neutral",
+      "score": 0.0157,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone at 2025 🤣",
+      "likes": 1000,
+      "label": "neutral",
+      "score": 0.3835,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:07 Exercise \nP_Name =\"john Smith\"\nP_age =20\nP_admit=\"New\"\nprint (P_Name ,P_age,p_admit)\n_______\n14:56 Exercise\nFirst_num=input(\"Enter Your First Num.  \")\nSec_num=input(\"Enter Your Sec Num\" \")\nSum =float(first_num+sec_num)\nPrint (\"sum is =\" + sum)\n.....Also that's can by use for - * /\n_____\n18:02 str () function is use For combine the str with floating number\n_____\nIn string 18:59 we have same Methods or Function \nName.find () =find Same Index of char\nName.uper() lower() =convert char to lower uper \nName.replace()=replace the Char or String in sentence !\nIn keyword =find is that available\n____\n34:50 endant also called Body or block\nAdd comment by #\n__ \n51:00 create A List ....this is Just like array \nName [\"BILAL\" , \"OSAMA\" , \"MAAZ\"]\n51:10 There are same methods like\nName.append (ali) =add name is last \nName.insert (index , value ) =add name any where\nName.remove(value ) = remove specific value \nName.clear (list) =clear all list\n(1 in list name ) = is that available\nLen() =length of list\n53:19 for loop\nSyntex \nFor data in Listname :\n      Print (data)\n_\n56:00 range(10) = add numbr from 0 to 10 use just these expiration\nRange(0 : 10 : 2) showe after 2 digit like 2 4 6 8",
+      "likes": 526,
+      "label": "neutral",
+      "score": 0.0433,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Name = \"John Smith\"\nage = 20\nStatus = \"New Patient\"\nprint(Name, age, Status)",
+      "likes": 561,
+      "label": "neutral",
+      "score": 0.021,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm homeless in my 20s currently learning in my tent in the forest hoping for a future career in software engineering, will update if I ever make it out the woods",
+      "likes": 23,
+      "label": "neutral",
+      "score": -0.3194,
+      "date": "2026-12-14",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone in Jan 2025?",
+      "likes": 954,
+      "label": "neutral",
+      "score": 0.0204,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you so much for the help Mosh!\nExcercise 1:\nprint (\"Check In\")\r\nprint(\"Data=\")\r\nfirst_name = \"John Smith\"\r\nage = 20\r\nnew_patient = True\r\nprint(\"Name:\",first_name)\r\nprint(\"Age:\",age,\"Years Old\")\r\nprint(\"New Patient?\",\"Yes\")\n\nExcercise 2:\nfirst = input(\"First: \")\r\nsecond = input(\"Second: \")\r\nsum = float(first) + float(second)\r\nstrsum = str(sum)\r\nprint(\"Sum: \" + strsum)\n\nif statements:\ntemperature = 25\r\nif temperature > 30:\r\n    print(\"It's a Hot Day\")\r\n    print(\"Drink plenty of water\")\r\nelif temperature > 20: # (20, 30]\r\n    print(\"It's a Nice Day\")\r\nelif temperature > 10: # (10, 20]\r\n    print(\"It's a bit cold\")\r\nelse:\r\n    print(\"It's Cold\")\r\nprint(\"Done\")\n\nExcercise 3:\nweight = input(\"Weight: \")\r\nunit = input (\"(K)g or (L)bs: \")\r\nif unit.upper() == \"L\":\r\n    weightk = float(weight)/2.205\r\n    print(\"Weight in Kg: \" + str(int(weightk)) + \" kg\") # (lbs to kg]\r\nelif unit.upper() == \"K\":\r\n    weightl = float(weight)*2.205\r\n    print(\"Weigth in Lbs: \" + str(int(weightl))+ \" lbs\") # (kg to lbs]",
+      "likes": 910,
+      "label": "positive",
+      "score": 0.9569,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I started learning Python a few days ago with his 6hour Tutorial (it's amazing.) I almost finished it and purchased his full course for a completed learning. I wanna learn Python and be able to make some money with it, also HTML and soon Go or JavaScript. Learning a programming language is a great decision to make, don't quit! \nI'll update this comment in 3 months to tell you guys about my progress in programming :) Hope you get started and complete the mastery of a programming language ;)",
+      "likes": 244,
+      "label": "positive",
+      "score": 0.9878,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who's here from FNB APP ACADEMY 😂❤️",
+      "likes": 296,
+      "label": "positive",
+      "score": 0.9227,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've taken a C++ in college years ago with a bad instructor that made me hate coding. Coming back with your simple and clear explanation to this nice language made me wanna learn more.\nThanks a lot, Mosh.",
+      "likes": 472,
+      "label": "negative",
+      "score": -0.6201,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "your english is really easy to understand for someone who is not a native speaker, thanks!!",
+      "likes": 781,
+      "label": "positive",
+      "score": 0.9257,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mosh is the best programming teacher on YouTube!❤",
+      "likes": 660,
+      "label": "positive",
+      "score": 0.9905,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Who is here June 10, 2026?",
+      "likes": 213,
+      "label": "neutral",
+      "score": 0.0249,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "first = input(\"First: \")\r\nsecond = input(\"Second: \")\r\nsum = float(first) + int(second)\r\nprint(\"Sum: \",sum)",
+      "likes": 724,
+      "label": "neutral",
+      "score": 0.0142,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm learning because I'm tired speaking with customers on the phone for 40hrs every week. I almost quite my job today, but I want to have an alternative. Coding is something I've always wanted to learn, so here I am. Thank you for sharing your knowledge",
+      "likes": 191,
+      "label": "positive",
+      "score": 0.6413,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"You don't need a degree to work at Tesla. If you want to work at Tesla, learn Python,\"  Elon Musk",
+      "likes": 413,
+      "label": "neutral",
+      "score": 0.4492,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I started learning today 19th September 2026 at 04:38AM because I love learning when the world is asleep and everything at night feels so peaceful",
+      "likes": 32,
+      "label": "positive",
+      "score": 0.9852,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As a programming newbie, I can say that this has simplified Python to a point that I am wholly interested. Awesome job, Mosh!!",
+      "likes": 870,
+      "label": "positive",
+      "score": 0.9856,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm here in 2022 and I'm learning this for the first time. Let's see how it goes. Wish me well folks! 🙂",
+      "likes": 171,
+      "label": "positive",
+      "score": 0.9731,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:00:00 Introduction \r\n0:00:30 What You Can Do With Python \r\n0:01:15 Your First Python Program \r\n0:05:30 Variables\r\n0:09:08 Receiving Input\r\n0:10:48 Type Conversion\r\n0:18:49 Strings\r\n0:23:41 Arithmetic Operators \r\n0:25:59 Operator Precedence \r\n0:27:11 Comparison Operators \r\n0:28:52 Logical Operators\r\n0:31:06 If Statements\r\n0:36:16 Exercise\r\n0:41:42 While Loops\r\n0:45:11 Lists\r\n0:48:47 List Methods\r\n0:52:16 For Loops\r\n0:54:54 The range() Function \r\n0:57:43 Tuples",
+      "likes": 784,
+      "label": "neutral",
+      "score": 0.0326,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone from June 23 2026?",
+      "likes": 88,
+      "label": "neutral",
+      "score": 0.0139,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ik he won’t see this, but this was such a clear display of how to understand the language at a base. Felt like my class expected us to juggle so much info at once without going over the basic lessons again. This is exactly what I needed as a refresher so thanks",
+      "likes": 652,
+      "label": "positive",
+      "score": 0.7513,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Now THIS is superlative instruction; teach a concept, and then demonstrate it. That you include errors is a stroke of genius! The nuances of programming languages can be difficult to understand at first, but by showing things going WRONG, you also show how to CORRECT the mistakes. This is just brilliant work. Thank you! Subscribed as hell!",
+      "likes": 712,
+      "label": "positive",
+      "score": 0.9659,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Exercise 8:50\n\nname = 'John Smith'\nage = '20 year old'\nstatus = 'New Patient'\nprint(name, age, status)\n\nExercise 14:50\n\nFirst = input('First number: ')\nSecond = input('second number: ')\nSum = float(First) + float(Second)\nprint(Sum)\n\nManaged this one after some try and error😅",
+      "likes": 342,
+      "label": "neutral",
+      "score": -0.0437,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone in july 22 2026, am starting now.",
+      "likes": 113,
+      "label": "neutral",
+      "score": 0.0718,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My tiny brain can't comprehend how you crammed so much information into such a short timespan and still made it easily understandable. Thank you so much for this tutorial and I hope this will be the start of a coding passion for me.",
+      "likes": 477,
+      "label": "positive",
+      "score": 0.9617,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’m a housewife but I also want to do some remote job in IT while caring for my family \nThanks for this mosh I hope to be a python expert one day",
+      "likes": 125,
+      "label": "positive",
+      "score": 0.9128,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "8:49\n\nPatient_Name = \"John Smith\"\r\nPatient_age = 20\r\nis_new = True\r\nprint(Patient_Name, Patient_age, is_new)\n\n15:00\nFirst_Number = input(\"First: \")\r\nSecond_Number = input(\"Second: \")\r\nFinal_Number = float(First_Number) + float(Second_Number)\r\nprint(\"Sum: \" + str(Final_Number))",
+      "likes": 270,
+      "label": "neutral",
+      "score": 0.0267,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "first_name = 'John'\r\nlast_name = 'Smith'\r\nage = 20\r\nnew_patient = True\r\n\r\nprint(first_name, last_name, age, new_patient)",
+      "likes": 51,
+      "label": "neutral",
+      "score": 0.0385,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone on 1 June 2026",
+      "likes": 196,
+      "label": "neutral",
+      "score": 0.0144,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Me going through this asking why it kept saying I'm 25 years old when I'm 26. It's 2021 now. The bug was me all along.",
+      "likes": 136,
+      "label": "negative",
+      "score": -0.8323,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "June 1st 2026\nLet mark our attendance",
+      "likes": 10,
+      "label": "neutral",
+      "score": 0.2088,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9:06 \nname = ‘John Smith’\nage = 20\npatient_status = ‘new’\nprint(name, age, patient_status)\n\n15:00\nnum1 = input(‘First’)\nnum2 = input(‘Second’)\nsum = int(num1) + int(num2)\nprint(sum)",
+      "likes": 319,
+      "label": "neutral",
+      "score": 0.0203,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm a 4th year Civil Engineering student and I feel like I should have choose my passion (programming) over my parents decision, but theres no way I would stop chasing my dreams. So here I am learning what I love to do. Best of luck.",
+      "likes": 122,
+      "label": "positive",
+      "score": 0.7238,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love how every time he says \"Let me show you\" it's unlike any  other teacher trying to explain anything - he does such an good job!",
+      "likes": 309,
+      "label": "positive",
+      "score": 0.9895,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am learning python because i have a passion in coding and want to be a software engineer, even if I'm still in high school.....",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.9626,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am a Big Picture high school student, and I am studying to be a game developer using Python. I was told to learn the basics first, I already knew a good bunch of the basic but still needed to learn, I found some websites and videos, but nothing was as good as this video. Even if it is 2 years old, it still helped a lot. It didn't take me an hour though, I was taking notes, I was coding at the same time he did, I was pausing and rewatching pieces and I rewatched the video more than once. This 1 hour video turned into 2 weeks for me. Worth it. Thanks a lot Mosh.",
+      "likes": 181,
+      "label": "positive",
+      "score": 0.6239,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I want to learn cuz i want to create a program for my children. Ive had a brain injury during a deployment an i find it very difficult to express my thoughts. An i feel if i can create a virtual environment where i can express and leave some learning experiences they might understand me a bit better 😊",
+      "likes": 107,
+      "label": "positive",
+      "score": 0.3869,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "14 years old, want to be a Maching Learning Engineer when I'm older and this seems like a great place to start.",
+      "likes": 110,
+      "label": "positive",
+      "score": 0.9474,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone 7th August 2026? I started few days ago.🎉",
+      "likes": 77,
+      "label": "neutral",
+      "score": 0.4141,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi, Mosh. Am an absolute beginner. Thank you for the amazing video.\nFirst Exercise :\nFirst_Name = \"John\"\r\nLast_Name = \"Smith\"\n\nage = 20\nPatient_Type = \"New\"\r\nprint(First_Name, Last_Name, age, Patient_Type)",
+      "likes": 129,
+      "label": "positive",
+      "score": 0.9844,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone starting today, May 20, 2026",
+      "likes": 299,
+      "label": "neutral",
+      "score": 0.0316,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Others:\nLearning python for getting a good Job, interest etc,\nMe: learning it for Understanding python because our teachers failed to teach",
+      "likes": 72,
+      "label": "neutral",
+      "score": -0.23,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Starting today 3rd, September 2026..Wish me luck 🤞 🤞",
+      "likes": 48,
+      "label": "positive",
+      "score": 0.982,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Any one watching this in 2026 for getting a great job  😂❤",
+      "likes": 113,
+      "label": "positive",
+      "score": 0.9832,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone nov2025",
+      "likes": 138,
+      "label": "neutral",
+      "score": 0.0261,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I have always been interested in coding but never have actually tried it, I'm 13 minutes into this video and I am practicing/learning for the first time & I am already learning and having fun, thank you so much man!",
+      "likes": 340,
+      "label": "positive",
+      "score": 0.9898,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I was trying to sleep one night and then remembered that i liked programming back in high school, but then got in medical university and forgot everything i knew about programming. Now it's my day 3 of learning programming just for fun, trying to make something. Thanks for the person who did this video so people can learn something new❤",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.877,
+      "date": "2026-12-13",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone in 2026",
+      "likes": 22,
+      "label": "neutral",
+      "score": 0.016,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone in 2024 december😎",
+      "likes": 268,
+      "label": "positive",
+      "score": 0.5186,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am taking a Data Science in Python for my next class in grad school. I am watching your videos to get a head start! Thank you for providing them!",
+      "likes": 277,
+      "label": "positive",
+      "score": 0.958,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "anyone from september 13th 3:44pm ??",
+      "likes": 52,
+      "label": "neutral",
+      "score": 0.0188,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "You're like one of those good teachers that lead your students towards a mistake to teach them what and how something could go wrong then, teach how to do it properly. Loving this.",
+      "likes": 398,
+      "label": "positive",
+      "score": 0.8012,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I cant believe i spent up to 2 hours watching and practicing with this tutorial, and i enjoyed it. I love the exercise section, its inspiring. Thanks for taking your time to give this tutorial.",
+      "likes": 334,
+      "label": "positive",
+      "score": 0.9889,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Everyone is making videos for begginers, but no one think about people who already know all the fundamentals. \nSo it's my humble request to make videos for people who have intermediate level in python. \nMake video on topics that are ahed on list, dictionary, classes",
+      "likes": 73,
+      "label": "neutral",
+      "score": -0.0596,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "exercise 2 \nweight = float(input(\"Weight: \"))\r\nunit = input(\"(K)g or (L)bs: \")\r\n\r\nif unit.upper() == \"K\":\r\n    converted= weight * 1\r\n    print( \"weight in (l)bs: \", converted)\r\nelif unit.upper() == \"L\":\r\n    converted = weight * 0.15\r\n    print( \"weight in (K)g: \", converted)\r\nelse :\r\n    print(\"Please enter a valid unit\")",
+      "likes": 0,
+      "label": "neutral",
+      "score": 0.0245,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "1:10 I honestly have nothing to do, so i want to learn this",
+      "likes": 50,
+      "label": "neutral",
+      "score": -0.011,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Anyone in 2025  ?",
+      "likes": 81,
+      "label": "neutral",
+      "score": 0.0244,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "What I got for the first exercise\n\nname = \"John Smith\"\nage = 20\nnew_patient = True\n\nprint(\"Name:\", name)\nprint(\"Age:\", age)\nprint(\"New Patient:\", new_patient)",
+      "likes": 94,
+      "label": "neutral",
+      "score": 0.0295,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ex 1:\r\nname=“john smith”\r\nage=“20”\r\nprint(“we check in a patient named”+name)\r\nprint(“He is”+age+”years old”)\r\nprint(“He is a new patient”) \r\n\r\nEx 2 :\r\nfirst =input(“first:”)\r\nsecond=input(“second:”)\r\nsum= float(first)+float(second)\r\nprint(sum)\nex 3:\nweight=float(input(\"enter the weight here : \"))\r\ntype=input(\"what unit your weight is ? (K) for kg or (l) for bs : \")\r\nif type.upper()==\"K\" :\r\n    convert= weight/0.45\r\n    print(\"weight in LBS : \" + str(convert))\r\nelif type.upper()==\"L\" :\r\n    convert= weight*0.45\r\n    print(\"weight in KGS : \"+ str(convert))\r\n\r\nprint(\"DONE\")",
+      "likes": 47,
+      "label": "neutral",
+      "score": 0.0116,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yes, Mosh is teaching python here too. But more importantly, he is teaching the basics of _programming_. He explains the concepts, WHY things are like how they are. Presented nicely, clearly, easy to follow and tries to engage you. A truly great video.",
+      "likes": 238,
+      "label": "positive",
+      "score": 0.9771,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Youngest here June 17 2026\n\nI decided to become better. Are you? Comment👇",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.9008,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm 32 and currently employed as a welder but I'm tired of dangerous conditions, long hours and low pay. I'm considering going to school but your videos have been the most helpful resource Ive found.",
+      "likes": 75,
+      "label": "positive",
+      "score": 0.4966,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I've been a cook for 18 years and I'm ready for something new and better. Can't wait to fully learn this!",
+      "likes": 70,
+      "label": "positive",
+      "score": 0.9837,
+      "date": "2024-12-24",
+      "is_toxic": false
+    }
+  ]
+}

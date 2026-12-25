@@ -1,0 +1,57 @@
+{
+  "models": [
+    {
+      "model": "Complement NB (Tuned)",
+      "tweeteval_test_f1": 0.5684,
+      "tweeteval_test_acc": 0.5662,
+      "youtube_test_f1": 0.7889,
+      "youtube_test_acc": 0.7889
+    },
+    {
+      "model": "TF-IDF + LinearSVC (Tuned)",
+      "tweeteval_test_f1": 0.6032,
+      "tweeteval_test_acc": 0.6215,
+      "youtube_test_f1": 0.7141,
+      "youtube_test_acc": 0.7222
+    },
+    {
+      "model": "TF-IDF + LogReg (Tuned)",
+      "tweeteval_test_f1": 0.6148,
+      "tweeteval_test_acc": 0.6152,
+      "youtube_test_f1": 0.7897,
+      "youtube_test_acc": 0.7889
+    },
+    {
+      "model": "BiLSTM + Attention (Scratch)",
+      "tweeteval_test_f1": 0.5834,
+      "tweeteval_test_acc": 0.586,
+      "youtube_test_f1": 0.7555,
+      "youtube_test_acc": 0.7556
+    },
+    {
+      "model": "Fine-Tuned DistilRoBERTa (FP32)",
+      "tweeteval_test_f1": 0.6905,
+      "tweeteval_test_acc": 0.689,
+      "youtube_test_f1": 0.9778,
+      "youtube_test_acc": 0.9778
+    }
+  ],
+  "quantization": {
+    "fp32": {
+      "accuracy": 0.9778,
+      "macro_f1": 0.9778,
+      "cpu_total_sec": 0.398,
+      "ms_per_comment": 4.43,
+      "size_mb": 313.3
+    },
+    "int8_dynamic": {
+      "accuracy": 0.9667,
+      "macro_f1": 0.9662,
+      "cpu_total_sec": 0.155,
+      "ms_per_comment": 1.73,
+      "size_mb": 190.1,
+      "speedup_x": 2.57,
+      "size_reduction_pct": 39.3
+    }
+  }
+}

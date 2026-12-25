@@ -1,0 +1,388 @@
+{
+  "status": "completed",
+  "model": "Stage 2B: XLM-RoBERTa + Human-Labeled GoEmotions (ACL 2020)",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "message": "Done in 10m 01s! GoEmotions F1: 0.626 -> 0.740 | 3Blue1Brown Neg: 27 -> 12 | TR F1: 0.913",
+  "epoch": 2,
+  "total_epochs": 2,
+  "global_step": 876,
+  "total_steps": 876,
+  "progress_pct": 100.0,
+  "elapsed_sec": 601.3,
+  "elapsed_str": "10m 01s",
+  "eta_sec": 0.0,
+  "eta_str": "00m 00s",
+  "current_loss": 0.4537,
+  "lr": 0.0,
+  "gpu_mem_mb": 4293.8,
+  "step_history": [
+    {
+      "step": 10,
+      "loss": 0.6595
+    },
+    {
+      "step": 20,
+      "loss": 0.5866
+    },
+    {
+      "step": 30,
+      "loss": 0.6262
+    },
+    {
+      "step": 40,
+      "loss": 0.5973
+    },
+    {
+      "step": 50,
+      "loss": 0.5263
+    },
+    {
+      "step": 60,
+      "loss": 0.5464
+    },
+    {
+      "step": 70,
+      "loss": 0.5131
+    },
+    {
+      "step": 80,
+      "loss": 0.5321
+    },
+    {
+      "step": 90,
+      "loss": 0.5625
+    },
+    {
+      "step": 100,
+      "loss": 0.5395
+    },
+    {
+      "step": 110,
+      "loss": 0.553
+    },
+    {
+      "step": 120,
+      "loss": 0.5126
+    },
+    {
+      "step": 130,
+      "loss": 0.4957
+    },
+    {
+      "step": 140,
+      "loss": 0.4868
+    },
+    {
+      "step": 150,
+      "loss": 0.5788
+    },
+    {
+      "step": 160,
+      "loss": 0.5192
+    },
+    {
+      "step": 170,
+      "loss": 0.5688
+    },
+    {
+      "step": 180,
+      "loss": 0.5474
+    },
+    {
+      "step": 190,
+      "loss": 0.509
+    },
+    {
+      "step": 200,
+      "loss": 0.5883
+    },
+    {
+      "step": 210,
+      "loss": 0.4838
+    },
+    {
+      "step": 220,
+      "loss": 0.5496
+    },
+    {
+      "step": 230,
+      "loss": 0.4854
+    },
+    {
+      "step": 240,
+      "loss": 0.5688
+    },
+    {
+      "step": 250,
+      "loss": 0.5509
+    },
+    {
+      "step": 260,
+      "loss": 0.543
+    },
+    {
+      "step": 270,
+      "loss": 0.4972
+    },
+    {
+      "step": 280,
+      "loss": 0.5259
+    },
+    {
+      "step": 290,
+      "loss": 0.6009
+    },
+    {
+      "step": 300,
+      "loss": 0.5644
+    },
+    {
+      "step": 310,
+      "loss": 0.5104
+    },
+    {
+      "step": 320,
+      "loss": 0.5291
+    },
+    {
+      "step": 330,
+      "loss": 0.548
+    },
+    {
+      "step": 340,
+      "loss": 0.4788
+    },
+    {
+      "step": 350,
+      "loss": 0.5034
+    },
+    {
+      "step": 360,
+      "loss": 0.4908
+    },
+    {
+      "step": 370,
+      "loss": 0.5343
+    },
+    {
+      "step": 380,
+      "loss": 0.5125
+    },
+    {
+      "step": 390,
+      "loss": 0.5164
+    },
+    {
+      "step": 400,
+      "loss": 0.508
+    },
+    {
+      "step": 410,
+      "loss": 0.5109
+    },
+    {
+      "step": 420,
+      "loss": 0.5324
+    },
+    {
+      "step": 430,
+      "loss": 0.4904
+    },
+    {
+      "step": 440,
+      "loss": 0.4701
+    },
+    {
+      "step": 450,
+      "loss": 0.4738
+    },
+    {
+      "step": 460,
+      "loss": 0.4796
+    },
+    {
+      "step": 470,
+      "loss": 0.4636
+    },
+    {
+      "step": 480,
+      "loss": 0.4972
+    },
+    {
+      "step": 490,
+      "loss": 0.4295
+    },
+    {
+      "step": 500,
+      "loss": 0.5034
+    },
+    {
+      "step": 510,
+      "loss": 0.4795
+    },
+    {
+      "step": 520,
+      "loss": 0.4932
+    },
+    {
+      "step": 530,
+      "loss": 0.4929
+    },
+    {
+      "step": 540,
+      "loss": 0.4509
+    },
+    {
+      "step": 550,
+      "loss": 0.4771
+    },
+    {
+      "step": 560,
+      "loss": 0.4772
+    },
+    {
+      "step": 570,
+      "loss": 0.5071
+    },
+    {
+      "step": 580,
+      "loss": 0.4624
+    },
+    {
+      "step": 590,
+      "loss": 0.4845
+    },
+    {
+      "step": 600,
+      "loss": 0.4744
+    },
+    {
+      "step": 610,
+      "loss": 0.4743
+    },
+    {
+      "step": 620,
+      "loss": 0.4469
+    },
+    {
+      "step": 630,
+      "loss": 0.4543
+    },
+    {
+      "step": 640,
+      "loss": 0.4884
+    },
+    {
+      "step": 650,
+      "loss": 0.455
+    },
+    {
+      "step": 660,
+      "loss": 0.4461
+    },
+    {
+      "step": 670,
+      "loss": 0.4859
+    },
+    {
+      "step": 680,
+      "loss": 0.421
+    },
+    {
+      "step": 690,
+      "loss": 0.4498
+    },
+    {
+      "step": 700,
+      "loss": 0.4426
+    },
+    {
+      "step": 710,
+      "loss": 0.5143
+    },
+    {
+      "step": 720,
+      "loss": 0.4627
+    },
+    {
+      "step": 730,
+      "loss": 0.4014
+    },
+    {
+      "step": 740,
+      "loss": 0.4404
+    },
+    {
+      "step": 750,
+      "loss": 0.4734
+    },
+    {
+      "step": 760,
+      "loss": 0.3883
+    },
+    {
+      "step": 770,
+      "loss": 0.4715
+    },
+    {
+      "step": 780,
+      "loss": 0.469
+    },
+    {
+      "step": 790,
+      "loss": 0.4824
+    },
+    {
+      "step": 800,
+      "loss": 0.4002
+    },
+    {
+      "step": 810,
+      "loss": 0.4531
+    },
+    {
+      "step": 820,
+      "loss": 0.4905
+    },
+    {
+      "step": 830,
+      "loss": 0.4631
+    },
+    {
+      "step": 840,
+      "loss": 0.4481
+    },
+    {
+      "step": 850,
+      "loss": 0.4693
+    },
+    {
+      "step": 860,
+      "loss": 0.4533
+    },
+    {
+      "step": 870,
+      "loss": 0.386
+    },
+    {
+      "step": 876,
+      "loss": 0.4537
+    }
+  ],
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5368,
+      "goemotions_val_f1": 0.734,
+      "tr_val_f1": 0.9139,
+      "combined_val_f1": 0.8239
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4622,
+      "goemotions_val_f1": 0.7331,
+      "tr_val_f1": 0.911,
+      "combined_val_f1": 0.822
+    }
+  ]
+}

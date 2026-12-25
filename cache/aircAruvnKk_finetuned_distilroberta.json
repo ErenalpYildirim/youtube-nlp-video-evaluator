@@ -1,0 +1,934 @@
+{
+  "video": {
+    "id": "aircAruvnKk",
+    "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+    "title": "But what is a neural network? | Deep learning chapter 1",
+    "channel": "3Blue1Brown",
+    "thumbnail": "https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned DistilRoBERTa (Ours)",
+  "stats": {
+    "total_fetched": 80,
+    "valid_comments": 80,
+    "spam_filtered": 0,
+    "toxic_count": 1
+  },
+  "evaluation": {
+    "overall_score": 76.9,
+    "sentiment_score": 73.2,
+    "community_health_score": 97.5,
+    "polarization_index": 0.175,
+    "confidence_level": "High",
+    "verdict": "Generally Positive",
+    "distribution": {
+      "positive": 80.0,
+      "neutral": 11.2,
+      "negative": 8.8
+    },
+    "summary_bullets": [
+      "Evaluated across 80 valid viewer comments with an overall score of **76.9/100 (Generally Positive)** — 80.0% positive, 11.2% neutral, and 8.8% negative.",
+      "Highest viewer satisfaction observed in **Pacing & Editing** (92.7/100 across 3 mentions).",
+      "Community Health rated **97.5/100** (0 spam filtered, 1 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Explanation & Clarity",
+      "mentions": 27,
+      "score": 86.4,
+      "avg_sentiment": 0.729,
+      "positive_ratio": 88.9,
+      "negative_ratio": 3.7
+    },
+    {
+      "aspect": "Usefulness & Value",
+      "mentions": 21,
+      "score": 91.2,
+      "avg_sentiment": 0.825,
+      "positive_ratio": 90.5,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 11,
+      "score": 71.2,
+      "avg_sentiment": 0.424,
+      "positive_ratio": 63.6,
+      "negative_ratio": 9.1
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 11,
+      "score": 92.4,
+      "avg_sentiment": 0.849,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Pacing & Editing",
+      "mentions": 3,
+      "score": 92.7,
+      "avg_sentiment": 0.854,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "learning",
+      "count": 11,
+      "avg_sentiment": 0.812,
+      "tfidf_weight": 0.0462
+    },
+    {
+      "term": "neural",
+      "count": 11,
+      "avg_sentiment": 0.766,
+      "tfidf_weight": 0.0331
+    },
+    {
+      "term": "ago",
+      "count": 8,
+      "avg_sentiment": 0.919,
+      "tfidf_weight": 0.0373
+    },
+    {
+      "term": "understand",
+      "count": 8,
+      "avg_sentiment": 0.763,
+      "tfidf_weight": 0.0273
+    },
+    {
+      "term": "best",
+      "count": 7,
+      "avg_sentiment": 0.945,
+      "tfidf_weight": 0.0406
+    },
+    {
+      "term": "neural networks",
+      "count": 7,
+      "avg_sentiment": 0.842,
+      "tfidf_weight": 0.0245
+    },
+    {
+      "term": "networks",
+      "count": 7,
+      "avg_sentiment": 0.842,
+      "tfidf_weight": 0.0245
+    },
+    {
+      "term": "good",
+      "count": 6,
+      "avg_sentiment": 0.407,
+      "tfidf_weight": 0.0336
+    },
+    {
+      "term": "explanation",
+      "count": 6,
+      "avg_sentiment": 0.925,
+      "tfidf_weight": 0.0234
+    },
+    {
+      "term": "believe",
+      "count": 5,
+      "avg_sentiment": 0.381,
+      "tfidf_weight": 0.0238
+    },
+    {
+      "term": "work",
+      "count": 4,
+      "avg_sentiment": 0.909,
+      "tfidf_weight": 0.0342
+    },
+    {
+      "term": "effort",
+      "count": 4,
+      "avg_sentiment": 0.802,
+      "tfidf_weight": 0.0247
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "14:48",
+      "seconds": 888,
+      "mentions": 2,
+      "avg_sentiment": 0.312
+    },
+    {
+      "time": "11:23",
+      "seconds": 683,
+      "mentions": 1,
+      "avg_sentiment": 0.983
+    },
+    {
+      "time": "15:06",
+      "seconds": 906,
+      "mentions": 1,
+      "avg_sentiment": -0.04
+    },
+    {
+      "time": "00:20",
+      "seconds": 20,
+      "mentions": 1,
+      "avg_sentiment": 0.025
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "I'm in my first year of engineering, looking to go into CS, and this video makes me extremely excited for my coming education. I've already watched so many of your videos, and they've all had a similar effect. Thank you so much!",
+        "likes": 98,
+        "score": 0.9917,
+        "label": "positive",
+        "date": "2022-12-24"
+      },
+      {
+        "text": "Humanity has benefited a lot from your work Grant. Eternally thankful for your extraordinary work 🙏🏼",
+        "likes": 809,
+        "score": 0.9905,
+        "label": "positive",
+        "date": "2024-12-24"
+      },
+      {
+        "text": "Our generation is lucky to have mentors like you, thank you so much sir!",
+        "likes": 288,
+        "score": 0.9889,
+        "label": "positive",
+        "date": "2020-12-24"
+      },
+      {
+        "text": "This is the kind of explanation that makes learning genuinely enjoyable. Great work! 🙌",
+        "likes": 0,
+        "score": 0.9879,
+        "label": "positive",
+        "date": "2026-07-24"
+      },
+      {
+        "text": "This channel and the visualizations it produces to teach subjects like this one is the best advance in the history of communicating mathematical ideas.  It's extraordinarily inspiring that one person can have such a large impact on the world today (and for generations to come).  Thank you, Grant Sanderson.",
+        "likes": 15,
+        "score": 0.986,
+        "label": "positive",
+        "date": "2023-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "Hi , a guy from the future here , AI has finally fucked us all .",
+        "likes": 1,
+        "score": -0.9682,
+        "label": "negative",
+        "date": "2026-12-23"
+      },
+      {
+        "text": "Brain: \"I'm a stupid human beeing..\"\nNeuron: \"Hold my 0 to 1!\"",
+        "likes": 1900,
+        "score": -0.9678,
+        "label": "negative",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "📂Documents\n  └📁Videos\n      └📁 3Blue1Brown\n          └📁 Bad Videos\n              └⚠️ This folder is empty",
+        "likes": 9700,
+        "score": -0.8821,
+        "label": "negative",
+        "date": "2017-12-24"
+      },
+      {
+        "text": "I used to believe rich people were lucky or corrupt. After reading Smart Broke Dumb Rich by Zor Veyl I see it is mostly financial literacy. The kind they deliberately keep out of schools so regular people stay stuck.",
+        "likes": 506,
+        "score": -0.7437,
+        "label": "negative",
+        "date": "2026-06-24"
+      },
+      {
+        "text": "This performance is underrated I did not expect it to be this good.",
+        "likes": 2,
+        "score": -0.6525,
+        "label": "negative",
+        "date": "2026-11-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "When your brain is smarter than you",
+        "likes": 16000,
+        "score": 0.376,
+        "label": "positive",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "I study mathematics, physics and architecture. By definition this man is an ORACLE in the strict meaning of the word. \n\nWith all honesty I never imagined someone explaining complex topics with the dexterity this man has. He is literally an institution and an outstanding teacher. \n\nThe computer graphics and the illustrations are simply perplexing. This guy never evades complexity. He never evades complex arguments. He illustrate the complexity and dive into the exhaustive explanation of the details. \n\nIt's extremely rare to see a professor and a dedicated user to put a lot of effort explaining, animating and describing mathematics the way he does.",
+        "likes": 14000,
+        "score": 0.6769,
+        "label": "positive",
+        "date": "2019-12-24"
+      },
+      {
+        "text": "📂Documents\n  └📁Videos\n      └📁 3Blue1Brown\n          └📁 Bad Videos\n              └⚠️ This folder is empty",
+        "likes": 9700,
+        "score": -0.8821,
+        "label": "negative",
+        "date": "2017-12-24"
+      },
+      {
+        "text": "Most educational videos give viewers the impression that they are learning something, while in reality, they cannot reliably explain any of the important points of the video later, so they haven't really learned anything. But your videos give me the impression that I haven't learned anything, because all the points you make are sort of obvious in isolation, while in reality, after watching them I find myself much better able to explain some of the concepts in simple, accurate terms. I hope more channels follow this pattern of excellent conceptual learning.",
+        "likes": 8300,
+        "score": -0.0649,
+        "label": "neutral",
+        "date": "2017-12-24"
+      },
+      {
+        "text": "Quote: “Any fool can make something complicated. It takes a genius to make it simple.”…..nailed.",
+        "likes": 6600,
+        "score": -0.3866,
+        "label": "negative",
+        "date": "2020-12-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "I study mathematics, physics and architecture. By definition this man is an ORACLE in the strict meaning of the word. \n\nWith all honesty I never imagined someone explaining complex topics with the dexterity this man has. He is literally an institution and an outstanding teacher. \n\nThe computer graphics and the illustrations are simply perplexing. This guy never evades complexity. He never evades complex arguments. He illustrate the complexity and dive into the exhaustive explanation of the details. \n\nIt's extremely rare to see a professor and a dedicated user to put a lot of effort explaining, animating and describing mathematics the way he does.",
+      "likes": 14000,
+      "label": "positive",
+      "score": 0.6769,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When your brain is smarter than you",
+      "likes": 16000,
+      "label": "positive",
+      "score": 0.376,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I can't wait for neural networking to be able to recognize my doctor's prescription.",
+      "likes": 5700,
+      "label": "positive",
+      "score": 0.9096,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "8 years ago and im learning this now😭😭😭😭💔💔",
+      "likes": 520,
+      "label": "positive",
+      "score": 0.8809,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Most educational videos give viewers the impression that they are learning something, while in reality, they cannot reliably explain any of the important points of the video later, so they haven't really learned anything. But your videos give me the impression that I haven't learned anything, because all the points you make are sort of obvious in isolation, while in reality, after watching them I find myself much better able to explain some of the concepts in simple, accurate terms. I hope more channels follow this pattern of excellent conceptual learning.",
+      "likes": 8300,
+      "label": "neutral",
+      "score": -0.0649,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "In class : printf(\"Hello world\");\nThe exam :",
+      "likes": 3700,
+      "label": "neutral",
+      "score": 0.0998,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bio teacher: what is a neuron?\nMe: a thing that holds a number between 0 and 1",
+      "likes": 3100,
+      "label": "neutral",
+      "score": 0.0093,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I’m studying for the AI Olympiad from inside Iran during wartime conditions, and these videos have helped me so much. And I just realized… wait, this was uploaded 8 years ago. OMG",
+      "likes": 160,
+      "label": "positive",
+      "score": 0.967,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Quote: “Any fool can make something complicated. It takes a genius to make it simple.”…..nailed.",
+      "likes": 6600,
+      "label": "negative",
+      "score": -0.3866,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm literally experiencing the future of education right now, and this was posted 6 years ago",
+      "likes": 1600,
+      "label": "positive",
+      "score": 0.8931,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Watching at work for learning after 8 years of release!!!",
+      "likes": 38,
+      "label": "positive",
+      "score": 0.7014,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "📂Documents\n  └📁Videos\n      └📁 3Blue1Brown\n          └📁 Bad Videos\n              └⚠️ This folder is empty",
+      "likes": 9700,
+      "label": "negative",
+      "score": -0.8821,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "It takes 3000-4000 lines of code to make those graphics possible, he's a freakin legend",
+      "likes": 2100,
+      "label": "positive",
+      "score": 0.8303,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "how is it possible that I can lie in my bed on a Sunday and am presented with mind-boggling cutting edge knowledge told by an incredibly soothing voice in a world class manner on a 2K screen of a pocket supercomputer basically for free",
+      "likes": 486,
+      "label": "positive",
+      "score": 0.871,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is amazing. Im a cs major, and my cybersecurity professor has started teaching us about machine learning security without teaching any machine learning (i dont think he realizes that none of us have taken the ML class yet...). These videos are a lifesaver for catching me up to speed to actually understand what is going on",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9576,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm studying AI for my masters degree and my professor told everyone to watch this video to understand the concept :D",
+      "likes": 707,
+      "label": "positive",
+      "score": 0.7726,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This guy: Uses dark screen to illustrate a long concept so that it's easy on the eyes.\nEveryone: \"Carefully, he's a hero.\"",
+      "likes": 453,
+      "label": "positive",
+      "score": 0.6159,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Written some notes from the video to read quickly. Hope it helps somebody. \n\nl Neural Networks can recognize hand written digits, letters, words ( in general, tokens )\n l What are Neurons?\n  ○ Something that holds a number [ 0, 1]\n  ○ The higher the number, the higher the \"activation\" rate\n l Consider a 28*28 table in which each unit is represented by a value between 0 to 1 ( activation number )\n  ○ Let us divide each row into a \"layer\", such that, if we were to divide all the layers, the last layer would contain 10 \"cells\" ( units ).\n  ○ Values are passed from the previous cells to the last layer ( 10 unit layer ), again, between 0 and 1. The higher or closer the value is to 1, the more probability exists that the image scanned represents that unit cell.\n    So, a unit cell that contains the highest value is indication that the index of the unit cell is the value of the image scanned.\n  ○ 16 cells in the second and third last cells are arbitrary.\n  ○ Each cell is linked ( causes activation ) to some ( not all ) other cells in the next layer which further cause more activation.\n  ○ Each 'cell' corresponds to some sort of identification about how much a certain region 'lights up', and then sends a value to another node which reacts based on the received value. \n  ○ To find whether a certain cell with light us, like each cell be represented by 'a Cell_Number ', and let each cell be 'assigned' a certain weight 'w'. The sum of all the products of each cells 'a' and 'w' will be:  \n   w1*a1 + w2*a2 + w3*a3 + w4*a4 + …  + wn*an \n  ○ Let these weighted sums represent some 'grid cell'. Each cell is either 'on' or 'off' with respect to being positive or negative. In this case, 'green' represents on, and 'red' represents off.\n  ○ Let us concern ourselves to a certain region where the cells are mostly on. Ergo, we would be basically summing up the weightages of those grid cells.\n  ○ Then, if you suppose a region where there are brighter grid cells in some part which are surrounded by dark grid cells, then that area is the main edge we're looking for.\n  ○ Of course the sum of weightages gives us very different value. In order to 'squish' that number line into 0 and 1 , we use the function:\n   Sigma(x) = 1/(1 + e^-x)\n  Which is a sigmoid function or a Logistic Curve. Our equation now becomes:\n   Sigmoid(w1*a1 + w2*a2 + w3*a3 + w4*a4 + …  + wn*an)\n  ○ But what if you don't always want to light up when it's a positive value, and rather want it to light up when the weighted sum of that grid cell full fills some condition, such as > 10. This is called 'Bias For Inactivity'. Using this example, our equation becomes,\n   Sigmoid(w1*a1 + w2*a2 + w3*a3 + w4*a4 + …  + wn*an  - 10)\n   Here, 10 is the \"bias\".\n  ○ The possibilities of the different knobs and dials open us to the term of \"Learning\", which just means to find the correct relation of values which perform the expected behavior. \n  ○ The complete expression above can be adjusted in the formula:\n   a(1) = Sigma(W*a(0) + b )\n   ( (1) and (0) are superscript here )\n\n   Where W = k*n matrix whose elements are weights corresponding to a cell.\n   a(0) = n*1 matrix whose elements are the 'a' of each cell.\n   b= n*1 matrix whose elements are the biases of each cell \n  ○ NOTE: Sigmoid function is not used very often now, instead it is replaced by ReLU ( Rectified Linear Unity ), which is defined as:\nReLU(a) = max(0, a), a linear function where f(a) = a for a>= 0, which for a < 0, f(a) = 0.",
+      "likes": 778,
+      "label": "positive",
+      "score": 0.6201,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hi , a guy from the future here , AI has finally fucked us all .",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.9682,
+      "date": "2026-12-23",
+      "is_toxic": false
+    },
+    {
+      "text": "Around 2 years ago I was a sophomore statistics student and had no idea what deep learning is, until I met this video and 3b1b channel. His clear explanation of neural network and animations blew my mind. Since then I started my journey in machine learning. For a random reason I clicked onto this video again, and realized how long my journey in this field have been. This video really changed my life and I am really grateful about it.",
+      "likes": 640,
+      "label": "positive",
+      "score": 0.9655,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Remember this video is 7 years old, and it was way ahead of it’s game. Great content and still relevant.",
+      "likes": 1200,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "No man, we don't get notifications for your videos. We search for 3b1b. That's how powerful your content is.",
+      "likes": 1300,
+      "label": "positive",
+      "score": 0.416,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "9 years later , am i too late?",
+      "likes": 70,
+      "label": "neutral",
+      "score": 0.0414,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "The fact that I was sent here by my university lecturer is a testament to how good 3Blue1Brown is.",
+      "likes": 3600,
+      "label": "positive",
+      "score": 0.9734,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "In schools everyone taught us to practice maths but this man teaches us to imagine maths",
+      "likes": 2300,
+      "label": "neutral",
+      "score": -0.1568,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am Programming for more than ten years and I never saw anyone explain a complex idea by such a clean and clear terms. Well done.",
+      "likes": 1400,
+      "label": "positive",
+      "score": 0.7185,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is my very first time commenting on a YouTube video, and it's just to say: This is the best explanation of anything ever.",
+      "likes": 255,
+      "label": "positive",
+      "score": 0.9756,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "@3Blue1Brown - A quick suggestion: Red-green color deficiency is the most common form of colorblindness.  When trying to represent information via a color spectrum, could you please choose colors other than red and green for this reason? Red and blue are good choices because they are distinguishable by both red-green color deficient people as well as blue-yellow color deficient people, which is the second-most common form of colorblindness. I was completely unable to tell which pixels have positive weights and which ones had negative weights in your example due to my colorblindness.  Thanks, and keep up the fantastic videos :)",
+      "likes": 153,
+      "label": "negative",
+      "score": -0.6001,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your videos are singlehandedly keeping my PhD research on track. Thank you for your time and effort!",
+      "likes": 2800,
+      "label": "positive",
+      "score": 0.9758,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this is my first introduction to machine learning and I watched this only twice to get it, really goes to show how good of a teacher this guy is, the effort he puts in is nothing short of amazing !",
+      "likes": 158,
+      "label": "positive",
+      "score": 0.9811,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "i dont think anyone has every explainted it to me so clearly and beautifully. thank you for your efforts for explaining complex concepts in such ansimple way. following and going to keep learning.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9578,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "As a person who has self-learned a bit of python and is just trying to learn this stuff, this is exactly the best place to begin.",
+      "likes": 980,
+      "label": "positive",
+      "score": 0.9376,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I just watched Welch labs machine learning playlist a few weeks ago. It was mind-blowing. I'm glad you're getting into machine learning too! : )",
+      "likes": 82,
+      "label": "positive",
+      "score": 0.9853,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "0:20 Well, the top one is a \"threh\".",
+      "likes": 64,
+      "label": "neutral",
+      "score": 0.0254,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I used to believe rich people were lucky or corrupt. After reading Smart Broke Dumb Rich by Zor Veyl I see it is mostly financial literacy. The kind they deliberately keep out of schools so regular people stay stuck.",
+      "likes": 506,
+      "label": "negative",
+      "score": -0.7437,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am blown away by the visual clarity of this description of otherwise a complex technology! More please, I am willing to pay!",
+      "likes": 2700,
+      "label": "positive",
+      "score": 0.9223,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This video kickstarted my journey in ML a year back. Trust me, back then I watched this video three times to finally understand. It might be challenging for few to get it but when you get it, it just feels amazing",
+      "likes": 369,
+      "label": "positive",
+      "score": 0.9658,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "3Blue1Brown\n\"Sigmoid Squishification Function\": 11:23\nMost brilliantly named function I have ever heard named. Absolutely brilliant. The merger of the technical with the simple with a double alliteration for easy memory.",
+      "likes": 76,
+      "label": "positive",
+      "score": 0.9833,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am amazed, this videos is 8 years old and so beautifully explained. This guy is something else.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9529,
+      "date": "2026-08-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Is anyone else nominating this series for the \"Distill Prize for Clarity\" in 2019? I really think he deserves it, excellent visualizations.",
+      "likes": 488,
+      "label": "positive",
+      "score": 0.9725,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "When you simplify the formula to matrix equation, there's a typo: at time 14:46, Bn should be Bk. The subscript should be k instead of n",
+      "likes": 48,
+      "label": "neutral",
+      "score": -0.2783,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Our generation is lucky to have mentors like you, thank you so much sir!",
+      "likes": 288,
+      "label": "positive",
+      "score": 0.9889,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "My 5-minute break turned into watching the entire video.",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.2588,
+      "date": "2026-12-10",
+      "is_toxic": false
+    },
+    {
+      "text": "THE TEACHING ASIDE , THOSE GRAPHICS MAN! TAKES  LOT OF EFFORT!",
+      "likes": 337,
+      "label": "positive",
+      "score": 0.5727,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am just astounded. I spent so much time trying to understand this concept. Everywhere I looked people would show the similar neural network animation, but no one ever really explained and exemplified every single step, layer, term and mathematics behind it. \n\nThe video is really well structured and with amazing animations. Extremely well done. My mind is so blown I can barely write this comment.",
+      "likes": 59,
+      "label": "positive",
+      "score": 0.5528,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This channel is so damn good. Other channels give some terrible analogies and some other explain it in extreme technical detail. This strikes the perfect balance and provides a foundation to understand the more technical details",
+      "likes": 54,
+      "label": "positive",
+      "score": 0.754,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6 minutes into the video and I can fully understand the concept here. I skipped Data Mining class because I cannot fully understand the concept taught at class. Thank you.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.1346,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Humanity has benefited a lot from your work Grant. Eternally thankful for your extraordinary work 🙏🏼",
+      "likes": 809,
+      "label": "positive",
+      "score": 0.9905,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Loved the video. Just a doubt - 14:49, the vector of biases should range from b0 to bk (in the video it is showing b0 to bn). There are k neurons in the second layer as per the matrix of weights, so there should be k number of biases.",
+      "likes": 32,
+      "label": "positive",
+      "score": 0.903,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "\"Even when it works, dig into why\" - 3B1B.   Your lessons are pure gold sir. I'm  here after watching the entire Essence of Linear Algebra. Thank you.",
+      "likes": 51,
+      "label": "positive",
+      "score": 0.9655,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I will never not be grateful for your videos. You have helped me countless times, throughout my studies and now in my worklife. Much appreciation from Copenhagen, Denmark. Thank you, thank you, thank you!",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9835,
+      "date": "2026-05-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I wonder if 3B1B had any clue how incredibly useful and helpful this video would become, 8 years after he released it. Literally watching it again right now because my college professor assigned it as homework.",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.8028,
+      "date": "2026-01-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Wow a lot of things that i've learned on this first year of system engineering are captured on this video, but previously I didn't understand the real essence of it. Thank you for these amazing vids! Greetings from Argentina :)",
+      "likes": 109,
+      "label": "positive",
+      "score": 0.985,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "OH GOD YES\nON THE FOURTEENTH TIME OF WATCHING THIS VIDEO\nI FINALLY GET IT\nthis is the best feeling in the universe",
+      "likes": 465,
+      "label": "positive",
+      "score": 0.9457,
+      "date": "2019-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "this was posted 9 years ago but still better than what I learned in graduate school... even one of the Ivy League",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.8816,
+      "date": "2026-10-24",
+      "is_toxic": false
+    },
+    {
+      "text": "@3Blue1Brown, At 15:06, the matrix-vector product should produce a vector with k entries, which is added to the vector b with n entries. However, I believe there should be k entries in vector b because each neuron in the second activation layer should have its own bias, rather than each neuron in the first one. Please correct me if I'm wrong!",
+      "likes": 14,
+      "label": "neutral",
+      "score": -0.04,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Every second of this video is a Pre-requisite to the next second of the video :D",
+      "likes": 224,
+      "label": "positive",
+      "score": 0.6191,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I just can't believe this came out 7 years ago. \n\nYou are the best.",
+      "likes": 20,
+      "label": "positive",
+      "score": 0.838,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This is the kind of explanation that makes learning genuinely enjoyable. Great work! 🙌",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9879,
+      "date": "2026-07-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thankyou, I finally understood the basic principle of a neural network which 4 years of college failed to teach me.",
+      "likes": 199,
+      "label": "positive",
+      "score": 0.1116,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I love how smooth the sine waves you use for the animation movement are, (when the pi's move their eyes from one side to the other the acceleration is determined by a sine function if you didn't know)",
+      "likes": 20,
+      "label": "positive",
+      "score": 0.9826,
+      "date": "2021-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I am currently doing my Master's in Data Science and this 18 minute video is better than any course I have taken so far",
+      "likes": 76,
+      "label": "positive",
+      "score": 0.9807,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "PART 1? THERE WILL BE MORE? YAS 3BLUE1BROWN IS DOING NEURAL NETWORKS! TODAY IS A GOOD DAY",
+      "likes": 625,
+      "label": "positive",
+      "score": 0.9843,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This will go down as one of the best lectures in history. What an amazing and concise explanation of something I thought I would never understand ...",
+      "likes": 60,
+      "label": "positive",
+      "score": 0.9831,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hard to believe this video is from 7 years ago way before ChatGPT and the current AI boom. Yet it explains neural networks so clearly and effectively. Truly ahead of its time!",
+      "likes": 58,
+      "label": "positive",
+      "score": 0.9385,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "just realised my lecturer used your videos content almost word for word and presented it in his slides. even after that yours is way more helpful. thank you for everything <3",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9601,
+      "date": "2026-09-24",
+      "is_toxic": false
+    },
+    {
+      "text": "One “like” is not enough for the work that has gone into making one such video. This video should be part of the curriculum and he should get the royalty for this. Awesome work!",
+      "likes": 614,
+      "label": "positive",
+      "score": 0.9553,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Brain: \"I'm a stupid human beeing..\"\nNeuron: \"Hold my 0 to 1!\"",
+      "likes": 1900,
+      "label": "negative",
+      "score": -0.9678,
+      "date": "2019-12-24",
+      "is_toxic": true
+    },
+    {
+      "text": "Brilliantly explained",
+      "likes": 662,
+      "label": "positive",
+      "score": 0.9726,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Great explanation! I watched it when I just started learning neural networks. And now, coming back with some experience, I can get some things on a deeper level.",
+      "likes": 0,
+      "label": "positive",
+      "score": 0.9583,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm in my first year of engineering, looking to go into CS, and this video makes me extremely excited for my coming education. I've already watched so many of your videos, and they've all had a similar effect. Thank you so much!",
+      "likes": 98,
+      "label": "positive",
+      "score": 0.9917,
+      "date": "2022-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "watching this for a second time and i can't believe how illuminating is to come back to the basics and get a renewed understanding -- grant, you're a treasure",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.9147,
+      "date": "2020-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This channel and the visualizations it produces to teach subjects like this one is the best advance in the history of communicating mathematical ideas.  It's extraordinarily inspiring that one person can have such a large impact on the world today (and for generations to come).  Thank you, Grant Sanderson.",
+      "likes": 15,
+      "label": "positive",
+      "score": 0.986,
+      "date": "2023-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This performance is underrated I did not expect it to be this good.",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.6525,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Neural networks is a topic I've wanted an intuitive understanding of for a while. 3b1b has the most intuitive explanations on YouTube.\n\nThis video could not be any better.",
+      "likes": 163,
+      "label": "positive",
+      "score": 0.941,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Finally, a video that does more than just present some neurons and layers and say, “here’s an activation function.” Your video describes how the model is developed and why the algorithmic approach is appropriate for the problems neural networks try to solve. Thanks!",
+      "likes": 39,
+      "label": "positive",
+      "score": 0.5846,
+      "date": "2018-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Thank you 3b1b. This video certainly gave me a deep enough understanding to allow my neural networks to retain the information.\n\nEDIT: seems like I'm not the only one making lame puns about the title.",
+      "likes": 1200,
+      "label": "positive",
+      "score": 0.8649,
+      "date": "2017-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "This tutorial is exactly what I needed I will come back to watch it again.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9497,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sigmoid squishification function might just be the best thing I've ever heard in maths",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.9481,
+      "date": "2024-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "I'm still in  a shock that none of my friend recommended me about this channel. Since the day I've started watching videos of 3Blue 1Brown, my life  has been most productive than ever! Never thought that a lockdown would result in so much productivity!",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.8302,
+      "date": "2020-12-24",
+      "is_toxic": false
+    }
+  ]
+}

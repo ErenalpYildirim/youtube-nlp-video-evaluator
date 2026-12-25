@@ -1,0 +1,125 @@
+{
+  "dataset": "AmaanP314/youtube-comment-sentiment (1M+ 2025 YouTube comments, VideoID-grouped split)",
+  "stage2_train_samples": 24000,
+  "train_seconds": 517.2,
+  "before_stage1": {
+    "real_youtube_test_3000": {
+      "loss": 0.9708,
+      "accuracy": 0.641,
+      "macro_f1": 0.6347,
+      "weighted_f1": 0.6347
+    },
+    "tr_winvoker_test_5000": {
+      "loss": 0.1568,
+      "accuracy": 0.9352,
+      "macro_f1": 0.9014,
+      "weighted_f1": 0.9389
+    },
+    "error_cases_correct": "0/5",
+    "case_studies": [
+      {
+        "text": "This channel is so damn underrated",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.99,
+        "correct": false
+      },
+      {
+        "text": "why are you such a legend men !! these nutty crazy proffs dont know how to deal with when they are teaching shit",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.966,
+        "correct": false
+      },
+      {
+        "text": "This playlist is so goated that I had to re-watch to understand everything once again 😭",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.925,
+        "correct": false
+      },
+      {
+        "text": "why dont the teachers just tell me this stuff lmao, its like they don't want anyone to understand or pass",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.874,
+        "correct": false
+      },
+      {
+        "text": "im going to hunt down my math teachers for not explaining like this",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.785,
+        "correct": false
+      }
+    ]
+  },
+  "after_stage2": {
+    "real_youtube_test_3000": {
+      "loss": 0.7141,
+      "accuracy": 0.7027,
+      "macro_f1": 0.7007,
+      "weighted_f1": 0.7007
+    },
+    "tr_winvoker_test_5000": {
+      "loss": 0.1755,
+      "accuracy": 0.9368,
+      "macro_f1": 0.9043,
+      "weighted_f1": 0.9397
+    },
+    "error_cases_correct": "1/5",
+    "case_studies": [
+      {
+        "text": "This channel is so damn underrated",
+        "expected": "positive",
+        "predicted": "positive",
+        "score": 0.909,
+        "correct": true
+      },
+      {
+        "text": "why are you such a legend men !! these nutty crazy proffs dont know how to deal with when they are teaching shit",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.89,
+        "correct": false
+      },
+      {
+        "text": "This playlist is so goated that I had to re-watch to understand everything once again 😭",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.53,
+        "correct": false
+      },
+      {
+        "text": "why dont the teachers just tell me this stuff lmao, its like they don't want anyone to understand or pass",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.82,
+        "correct": false
+      },
+      {
+        "text": "im going to hunt down my math teachers for not explaining like this",
+        "expected": "positive",
+        "predicted": "negative",
+        "score": -0.606,
+        "correct": false
+      }
+    ]
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6412,
+      "real_yt_val_f1": 0.7008,
+      "tr_val_f1": 0.9003,
+      "combined_val_f1": 0.8005
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5586,
+      "real_yt_val_f1": 0.7006,
+      "tr_val_f1": 0.905,
+      "combined_val_f1": 0.8028
+    }
+  ]
+}

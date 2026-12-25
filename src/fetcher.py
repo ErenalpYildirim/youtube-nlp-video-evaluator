@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from datetime import datetime, timezone
 from itertools import islice
 from pathlib import Path
@@ -26,7 +27,7 @@ VIDEO_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]{11}$")
 def extract_video_id(url_or_id: str) -> str:
     """Extract an 11-character YouTube video ID from a URL or raw ID."""
     if not url_or_id or not isinstance(url_or_id, str):
-        raise ValueError("Geçerli bir YouTube video bağlantısı veya ID'si girin.")
+        raise ValueError("Please provide a valid YouTube video URL or 11-character ID.")
 
     candidate = url_or_id.strip()
     if VIDEO_ID_PATTERN.match(candidate):
@@ -49,7 +50,7 @@ def extract_video_id(url_or_id: str) -> str:
         return video_id
 
     raise ValueError(
-        "Geçersiz YouTube URL formatı. Örnek: https://www.youtube.com/watch?v=VIDEO_ID"
+        "Invalid YouTube URL format. Example: https://www.youtube.com/watch?v=VIDEO_ID"
     )
 
 
@@ -92,8 +93,8 @@ def fetch_video_metadata(video_id: str, api_key: str | None = None) -> dict[str,
     fallback = {
         "id": video_id,
         "url": url,
-        "title": f"YouTube Videosu ({video_id})",
-        "channel": "Bilinmeyen Kanal",
+        "title": f"YouTube Video ({video_id})",
+        "channel": "Unknown Channel",
         "thumbnail": f"https://img.youtube.com/vi/{video_id}/hqdefault.jpg",
         "view_count": None,
         "like_count": None,
@@ -177,7 +178,7 @@ def _fetch_comments_via_api(
         except HttpError as exc:
             err_msg = str(exc)
             if "commentsDisabled" in err_msg:
-                raise RuntimeError("Bu videoda yorumlar kapatılmış.") from exc
+                raise RuntimeError("Comments are disabled on this video.") from exc
             raise
 
         for item in resp.get("items", []):
@@ -200,44 +201,64 @@ def _fetch_comments_via_api(
 
 
 def _fetch_comments_via_downloader(
-    video_id: str, max_comments: int, sort_by: str
+    video_id: str, max_comments: int, sort_by: str, max_retries: int = 3
 ) -> list[dict[str, Any]]:
-    """Fetch comments without an API key using youtube-comment-downloader."""
+    """Fetch comments without an API key using youtube-comment-downloader with retry resilience."""
     from youtube_comment_downloader import (
         SORT_BY_POPULAR,
         SORT_BY_RECENT,
         YoutubeCommentDownloader,
     )
 
-    downloader = YoutubeCommentDownloader()
     sort_mode = SORT_BY_POPULAR if sort_by == "popular" else SORT_BY_RECENT
     url = f"https://www.youtube.com/watch?v={video_id}"
 
-    comments: list[dict[str, Any]] = []
-    generator = downloader.get_comments_from_url(url, sort_by=sort_mode)
+    last_error: Exception | None = None
+    best_comments: list[dict[str, Any]] = []
 
-    # Filter out nested reply threads so one heated reply chain does not skew the video sample
-    top_level_gen = (raw for raw in generator if not raw.get("reply"))
+    for attempt in range(1, max_retries + 1):
+        comments: list[dict[str, Any]] = []
+        try:
+            downloader = YoutubeCommentDownloader()
+            generator = downloader.get_comments_from_url(url, sort_by=sort_mode, sleep=0.25)
 
-    for raw in islice(top_level_gen, max_comments):
-        date_str = None
-        if raw.get("time_parsed"):
-            try:
-                dt = datetime.fromtimestamp(float(raw["time_parsed"]), tz=timezone.utc)
-                date_str = dt.strftime("%Y-%m-%d")
-            except (ValueError, TypeError, OSError):
+            # Filter out nested reply threads so one heated reply chain does not skew the video sample
+            top_level_gen = (raw for raw in generator if not raw.get("reply"))
+
+            for raw in islice(top_level_gen, max_comments):
                 date_str = None
+                if raw.get("time_parsed"):
+                    try:
+                        dt = datetime.fromtimestamp(float(raw["time_parsed"]), tz=timezone.utc)
+                        date_str = dt.strftime("%Y-%m-%d")
+                    except (ValueError, TypeError, OSError):
+                        date_str = None
 
-        comments.append(
-            {
-                "text": raw.get("text", ""),
-                "likes": _parse_like_count(raw.get("votes")),
-                "author": raw.get("author", ""),
-                "date": date_str,
-            }
-        )
+                comments.append(
+                    {
+                        "text": raw.get("text", ""),
+                        "likes": _parse_like_count(raw.get("votes")),
+                        "author": raw.get("author", ""),
+                        "date": date_str,
+                    }
+                )
+            return comments
+        except Exception as exc:
+            last_error = exc
+            if len(comments) > len(best_comments):
+                best_comments = comments
+            # If YouTube dropped the connection mid-stream after we already collected enough comments, use them
+            if len(best_comments) >= min(25, max_comments):
+                return best_comments
+            if attempt < max_retries:
+                time.sleep(1.5 * attempt)
 
-    return comments
+    if best_comments:
+        return best_comments
+    raise RuntimeError(
+        f"YouTube closed the connection while fetching comments after {max_retries} retries. "
+        f"Please try again in a few seconds or lower Max Top-Level Comments. ({last_error})"
+    ) from last_error
 
 
 def fetch_comments(
@@ -293,9 +314,11 @@ def list_cached_videos() -> list[dict[str, str]]:
             score = data.get("evaluation", {}).get("overall_score")
             items.append(
                 {
+                    "cache_key": path.stem,
                     "id": video.get("id", path.stem),
                     "title": video.get("title", path.stem),
                     "channel": video.get("channel", ""),
+                    "model": data.get("model_name", "NLP Model"),
                     "score": f"{score:.1f}" if isinstance(score, (int, float)) else "-",
                 }
             )

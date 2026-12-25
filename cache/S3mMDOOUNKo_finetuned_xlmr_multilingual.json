@@ -1,0 +1,1457 @@
+{
+  "video": {
+    "id": "S3mMDOOUNKo",
+    "url": "https://www.youtube.com/watch?v=S3mMDOOUNKo",
+    "title": "\"Herkes Soytarı Olmamalı ama Soytarı Olana da Karışılmamalı\" | Batuhanfurkan5 | Atom S2B10",
+    "channel": "Socrates Dergi",
+    "thumbnail": "https://i.ytimg.com/vi/S3mMDOOUNKo/hqdefault.jpg",
+    "view_count": null,
+    "like_count": null,
+    "published_at": null
+  },
+  "model_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+  "stats": {
+    "total_fetched": 150,
+    "valid_comments": 149,
+    "spam_filtered": 1,
+    "toxic_count": 0
+  },
+  "evaluation": {
+    "overall_score": 70.8,
+    "sentiment_score": 65.8,
+    "community_health_score": 99.3,
+    "polarization_index": 0.523,
+    "confidence_level": "High",
+    "verdict": "Generally Positive",
+    "distribution": {
+      "positive": 72.5,
+      "neutral": 1.3,
+      "negative": 26.2
+    },
+    "summary_bullets": [
+      "Evaluated across 149 valid viewer comments with an overall score of **70.8/100 (Generally Positive)** — 72.5% positive, 1.3% neutral, and 26.2% negative.",
+      "Strong audience disagreement detected (Polarization Index: 0.52).",
+      "Highest viewer satisfaction observed in **Audio & Visuals** (97.7/100 across 1 mentions).",
+      "Community Health rated **99.3/100** (1 spam filtered, 0 toxic comments flagged)."
+    ]
+  },
+  "aspects": [
+    {
+      "aspect": "Content & Accuracy",
+      "mentions": 3,
+      "score": 85.7,
+      "avg_sentiment": 0.714,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    },
+    {
+      "aspect": "Audio & Visuals",
+      "mentions": 1,
+      "score": 97.7,
+      "avg_sentiment": 0.954,
+      "positive_ratio": 100.0,
+      "negative_ratio": 0.0
+    }
+  ],
+  "topics": [
+    {
+      "term": "iyi",
+      "count": 29,
+      "avg_sentiment": 0.624,
+      "tfidf_weight": 0.0472
+    },
+    {
+      "term": "arhan",
+      "count": 19,
+      "avg_sentiment": 0.625,
+      "tfidf_weight": 0.041
+    },
+    {
+      "term": "atom",
+      "count": 18,
+      "avg_sentiment": 0.706,
+      "tfidf_weight": 0.0367
+    },
+    {
+      "term": "adam",
+      "count": 17,
+      "avg_sentiment": 0.145,
+      "tfidf_weight": 0.0465
+    },
+    {
+      "term": "batu",
+      "count": 14,
+      "avg_sentiment": 0.503,
+      "tfidf_weight": 0.0328
+    },
+    {
+      "term": "ilk",
+      "count": 14,
+      "avg_sentiment": 0.329,
+      "tfidf_weight": 0.026
+    },
+    {
+      "term": "bölüm",
+      "count": 13,
+      "avg_sentiment": 0.634,
+      "tfidf_weight": 0.0329
+    },
+    {
+      "term": "takip",
+      "count": 13,
+      "avg_sentiment": 0.624,
+      "tfidf_weight": 0.0257
+    },
+    {
+      "term": "sağlık",
+      "count": 12,
+      "avg_sentiment": 0.748,
+      "tfidf_weight": 0.0286
+    },
+    {
+      "term": "komik",
+      "count": 12,
+      "avg_sentiment": 0.476,
+      "tfidf_weight": 0.0237
+    },
+    {
+      "term": "güzel",
+      "count": 10,
+      "avg_sentiment": 0.531,
+      "tfidf_weight": 0.0262
+    },
+    {
+      "term": "baba",
+      "count": 7,
+      "avg_sentiment": 0.831,
+      "tfidf_weight": 0.0216
+    }
+  ],
+  "timestamps": [
+    {
+      "time": "16:25",
+      "seconds": 985,
+      "mentions": 1,
+      "avg_sentiment": 0.367
+    },
+    {
+      "time": "32:06",
+      "seconds": 1926,
+      "mentions": 1,
+      "avg_sentiment": -0.059
+    },
+    {
+      "time": "27:05",
+      "seconds": 1625,
+      "mentions": 1,
+      "avg_sentiment": 0.029
+    }
+  ],
+  "highlights": {
+    "top_positive": [
+      {
+        "text": "su ana kadar izlediğim en iyi atom videosu olmus elinize sağlık, yayıncı arkadası da takibe aldım cok güldürdü ağzına sağlık",
+        "likes": 72,
+        "score": 0.9862,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "İzlediğim en iyi atomdu. Türkiye Twitter nın değerli parçalarından birisi. 2017 den beri severek takip ediyorum.",
+        "likes": 3,
+        "score": 0.9838,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "en keyifli atom videosu olmuş bizden biri… batuhanfurkan5",
+        "likes": 2,
+        "score": 0.9798,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "tc internet aleminin aktif en iyi ismi\nbravo arhan hoca",
+        "likes": 14,
+        "score": 0.976,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "Tanımadan geldim, videoyla tanıdım, cok sevdim. kaliteli konuk. devam böyle hojum",
+        "likes": 5,
+        "score": 0.9755,
+        "label": "positive",
+        "date": "2025-12-24"
+      }
+    ],
+    "top_negative": [
+      {
+        "text": "daha önce hiç görmediğim birini zart diye eşimiz dostumuz yaptın arhan ne adamsın sağol varol",
+        "likes": 9,
+        "score": -0.9589,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "2019da kacak yayın linki vesilesiyle yazdigim, yazdigim gibi cevap veren cevap verirken de dogum gununu kutladigimi ama cevap vermedigini gorup ozur dileyen koca yurekli bir adam.. yolun acik olsun.. (linki o istemisti)",
+        "likes": 2,
+        "score": -0.9517,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "Batuhanfurkan5 izlemediğim güne gün demiyorum maalesef bu adam bir marka",
+        "likes": 28,
+        "score": -0.9504,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "Bu adami ilk defa izledim cok komik bir adam degeri bilinmiyor 1 milyon izlenmeli not: zumzuminhoyum",
+        "likes": 33,
+        "score": -0.9306,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "vidyo boyunca gozlerim hep twitter fenomeni burak yilmaz kardesimi aradi... en sonda gordum ama yetmez beraber cektikleri acıklı tiktok vidyolarindan bir demet sunulmaliydi",
+        "likes": 3,
+        "score": -0.9224,
+        "label": "negative",
+        "date": "2025-12-24"
+      }
+    ],
+    "top_liked": [
+      {
+        "text": "Bu adam özel biri",
+        "likes": 942,
+        "score": -0.2958,
+        "label": "negative",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "Ünlü olmayıp internette en çok ayak izinin oldugu insanlardan birisi.",
+        "likes": 924,
+        "score": 0.6762,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "arhanın batuyu çok sevdiği halinden hareketlerinden belli videoda gülmediği tek bir an yok. çok sevdiği bir arkadaşını bizle tanıştırıyor gibi. oldukça da komik birine benziyor. tanıştığımıza memnun oldum batuhanfurkan5. bizi bu arkadaşla tanıştırdığın için teşekkürler arhan",
+        "likes": 887,
+        "score": 0.8803,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "bu adamı linkedinle tanıdım buralarda görmek çok mutlu etti",
+        "likes": 490,
+        "score": 0.9029,
+        "label": "positive",
+        "date": "2025-12-24"
+      },
+      {
+        "text": "geçen gün bu arkadaşın hindistan videolarını izlemiştim, sıfır saygısızlık, sıfır ırkçılık, sıfır ötekileştirme ile gitti geldi, helal olsun çok sevdim kendisini, socrateste görmek mutlu etti",
+        "likes": 437,
+        "score": 0.9576,
+        "label": "positive",
+        "date": "2026-04-24"
+      }
+    ]
+  },
+  "comments": [
+    {
+      "text": "geçen gün bu arkadaşın hindistan videolarını izlemiştim, sıfır saygısızlık, sıfır ırkçılık, sıfır ötekileştirme ile gitti geldi, helal olsun çok sevdim kendisini, socrateste görmek mutlu etti",
+      "likes": 437,
+      "label": "positive",
+      "score": 0.9576,
+      "date": "2026-04-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ünlü olmayıp internette en çok ayak izinin oldugu insanlardan birisi.",
+      "likes": 924,
+      "label": "positive",
+      "score": 0.6762,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adam özel biri",
+      "likes": 942,
+      "label": "negative",
+      "score": -0.2958,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "arhanın batuyu çok sevdiği halinden hareketlerinden belli videoda gülmediği tek bir an yok. çok sevdiği bir arkadaşını bizle tanıştırıyor gibi. oldukça da komik birine benziyor. tanıştığımıza memnun oldum batuhanfurkan5. bizi bu arkadaşla tanıştırdığın için teşekkürler arhan",
+      "likes": 887,
+      "label": "positive",
+      "score": 0.8803,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu adamı linkedinle tanıdım buralarda görmek çok mutlu etti",
+      "likes": 490,
+      "label": "positive",
+      "score": 0.9029,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadas hayatimda gordugum en recep ivedik insan olabilir. Bir gun recep ivedik spin off falan cekerlerse bu arkadas cok iyi oynar.",
+      "likes": 189,
+      "label": "positive",
+      "score": 0.1702,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu videoyu izleyip böyle güzel yorumları görünce çok duygulandım. O temiz kalbinle her şeyin en güzelini hak ediyorsun. Seni çok seviyorum canım kardeşim. Var ol.",
+      "likes": 312,
+      "label": "positive",
+      "score": 0.9723,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "“Ne anlatıyor bu değişik?” Diyebilirsiniz bu yorumu okuduğunuzda ama bunu yazmak benim için gerçekten önemli. Batuhan Furkan’ı düzenli izlemeye başladığım zaman hayatımın en zor dönemine denk geldi. Düşünülen gibi basit sıkıntıların da içinde değildim. Dayanıklılık eşiğimi hep yüksek olarak gördüğüm halde Psikolojimin artık hayatımdaki strese dayanamayıp her gün ağlamadan duramıyordum. Yıllardır kurduğum hayatımın alt üst olmuş enkazında hayatta kalmaya çalışırken bu adamı izlemeye başladım. Ne bir dizi, film ya da youtube videosu izleyebiliyordum. Hepsini 5. Dakikada kapatıyordum ama bu adamın yayınlarında gerçekten her şeyi unutuyorum. Sanırım bunun sebebi bu adamın ve moderatörlerinin hayatı, davranışları ve hareketleri bana çok benziyor. Kendimi ait hissettiğim bir ortam yaratmışlar ve benim yüzümü bir nebze olsun güldürüp, mutlu eden insanlar bir araya gelmiş gibi. Chat’i okuduğum ve chate katıldığım tek yayındır hatta. Chatteki güzel insanlar da yayının tam bir parçası olmuşlar ve bu harmoni içinde kendimi çok rahat hissediyorum. \nBatuhan Furkan5 yayınları benim için çok ayrı yerde. Elimden geldiğince destek olmaya çalışıyorum ve çalışacağım. Umarım ayağına taş değmez ve güzel talihi ile hayatta istediği başarılara ulaşır. Tüm Simitçilere ve moderatör ekibine sevgiler. ❤❤❤❤❤",
+      "likes": 71,
+      "label": "negative",
+      "score": -0.2135,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hayatımda ilk defa adını duyduğum bir adamı konuk etmişsin programına. Her bölümün sonunda Veridis Quo ile konuğuna hazırladığın derlemelerin konukta yarattığı duygusallığı her bölümde bir izleyici olarak naçizane ben de hissediyorum. Asıl mesele yaşatmak istediğin duyguyu izleyen herkeste uyandırabilmekte bence. Arhan eşsiz iş yapıyorsun. \n\nYalnızca güldüren futbol konsepti bir program olmaktan çıkıp konuğun duygusal iç dünyasını seyirciyle bütünleştirdiğin mükemmel bir iş haline getirdin. Eline emeğine sağlık her şey için teşekkürler.",
+      "likes": 125,
+      "label": "positive",
+      "score": 0.8415,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "su ana kadar izlediğim en iyi atom videosu olmus elinize sağlık, yayıncı arkadası da takibe aldım cok güldürdü ağzına sağlık",
+      "likes": 72,
+      "label": "positive",
+      "score": 0.9862,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2017 yıllarında çok severek 1 avuc insanla geceleri izlediğimiz  güzel kalpli Batuhanfurkan5i yıllardır izlemedim. Bi tane at sahibi olduğunu iddaa eden bir adam bilgisayar hediye edeceğini söylemişti. Batuhan da atın resmini duvara asmıstı yayınlara öyle giriyordu. Sonra da adam dolandırıcı cıkmstı galiba hala arada bi bunu hatırlayıp gülerim😂",
+      "likes": 58,
+      "label": "negative",
+      "score": -0.5637,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Uzun süreli bir atom izleyicisi olarak en eğlendiğim bölüm oldu, batuhanfurkan5 nerede yayın yapıyor?",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.8557,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ŞAKA YAPMAK YASAK ÖNERİ YASAK AKIL VERMEK YASAK GÜLMEK SERBEST HERKESE İYİ SEYİRLER BEN BU ADAMI ÇOK SEVDİM İLK DEFA İZLEDİM HARİKA...",
+      "likes": 84,
+      "label": "negative",
+      "score": -0.3633,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "video başında tanımak için dinledim ama sonrasında video sonuna kadar gülmekten yanaklarım ağrıdı desem yeridir 👍👍😂",
+      "likes": 28,
+      "label": "negative",
+      "score": -0.6741,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Geniş Aile'den Bora gibi samimiyetini hissetmediğimiz ünlüleri çağırmaktansa kendi tanıdığın ve güldüğün insanları çağırmaya devam et Hoju 👍",
+      "likes": 146,
+      "label": "positive",
+      "score": 0.7023,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhan Furkan'ı 2019 da falan baya izliyordum 90-100 kişilik sabit  izleyicilerden biriydim yurtdışına gelince saat farkından izleyemiyorum canlı bi süredir ama o zaman da beni çok güldürüyordu inanılmaz eğlenceli bi adam en çok güldüğüm insanlardan birisi, zor zamanlarında yayın açtı uğraştı inş bundan sonra hakettiği şeyleri biraz elde edebilir. Mert abiye de selamlar",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.975,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ATOMUN EN İYİ İÇERİĞİ OLMUŞ KRALIN AĞZINA SAĞLIK VE ARHANA TEŞEKKÜRLERİMİZLE",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.8781,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Arkadaşı tanıdığıma memnun oldum. Ben daha önce kendisi ile karşılaşmamışım, sevenlerine de saygılar. Sonraki atomlarda görüşmek üzere Arhan kardeşim.",
+      "likes": 126,
+      "label": "positive",
+      "score": 0.9332,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu kardeşimizi ilk defa gördüm ama gülmekten karnım çatladı nerde yayın yapıyor bilgilendirirseniz sevinirm",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.7985,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "yıllardır yayınlarına gelip gidiyorum,  oyun oynuyorum hatta ailemin yemeğe çağırmasının da kayda karışması dolayısıyla Şu Ses Türkiye şampiyonluğum dahi var. Bunca zamandır şartları ne olursa olsun emek sarf eden, mücadeleyi bırakmayan Batu Hocam'ın emeklerinin karşılığını yavaş yavaş aldığını görüyorum ve daha fazlasının olması için de kendisi için dua ediyorum. Kendisi hangi şartlarda olursa olsun bizi pozitif kişiliği ve olduğu gibi davranmasıyla güldürdü ve bize hayatımızın belli bir döneminde heyecanla başlamasını beklediğimiz bir amaç verdi. Umarım ki hak ettiği yerlere gelir, temiz kalbinin ve mücadelesinin ekmeğini yer. Yayınlarında ve discordunda kısıtlı bir zaman geçirmiş benim bile hayatımdaki yerin ve senle kurduğum bağ çok ayrıdır. Hocam, harika bir insansın. o7",
+      "likes": 123,
+      "label": "positive",
+      "score": 0.9541,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Her hafta bu adam gelsin",
+      "likes": 48,
+      "label": "negative",
+      "score": -0.6841,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Twitter'da görüyordum, kendisi hakkında çok bilgi sahibi değildim. Harika bir video olmuş çok iyi zaman geçirdim.",
+      "likes": 61,
+      "label": "positive",
+      "score": 0.2722,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Your son made it mama hes a success. Gurur duyuyoruz batuş baba",
+      "likes": 36,
+      "label": "positive",
+      "score": 0.9153,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "16:25 2018 senesinde kocaelide batuhanla kykda aynı odada kalmıştık dediği doğru 2 yan odadan uyuyamıyoruz diye gelmişlikleri var ahshsh ama çok orijinal be iyi niyetli bir adam yolu açık olsun",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.3673,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bir gülüşün yeter, dağıtır geceyi,\nAteş gibi yakar, ısıtır içimi.\nTutkuyla sar beni, hiç bırakmadan,\nUzaklar anlamsız, sen yanımdayken.\nHer anında hayatın seninleyim ben,\nAşkınla yazılsın en güzel şiirler.\nNe varsa gönlümde, hepsi seninle.\n\n-Kaya Ülper",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.9541,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Vay be internet her zaman insanı şaşırtıyor. İlk defa duyuyorum bu arkadaşı",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.3181,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kim bu arkadaş hayırdır atom bozuyor galiba diye açtığım bir video oldu. Kendisinin de dediği gibi daha önceden maruz kalıp güldüğüm bir kişiymiş. Bu bölüm de güzel oldu. Teşekkürler. \nNot: Caner 88 Erkin",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.3949,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu çocuğu tanıdığım için çok şanslıyım. dünyanın en komik insanı",
+      "likes": 34,
+      "label": "positive",
+      "score": 0.9642,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Her yayınında gülmekten yaşaran gözlerim, bu videoda bir başka yaşardı. Bu ultra kaliteli içerik için ünlü scout Arhan Hoca’yı canı gönülden tebrik ederim. Atom’un açık ara en iyi bölümü olmuş. Batuhanfurkan5 bir okuldur ve biz onun daimi öğrencisiyiz. saygılar Batu baba.",
+      "likes": 46,
+      "label": "positive",
+      "score": 0.9706,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhanfurkan5 izlemediğim güne gün demiyorum maalesef bu adam bir marka",
+      "likes": 28,
+      "label": "negative",
+      "score": -0.9504,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Güne keyifsiz başlarsam şu videonun başını izleyip keyfimi yerine getiriyorum",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.1078,
+      "date": "2026-11-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İlk defa denk geldim batuhan kardeşime. Bu da bizim ayıbımız olsun. Gece izledim yayını ev ahalisi uyanmasın diye kıkır kıkır güldüm. İnanılmaz bir adammış tebrikler:)",
+      "likes": 24,
+      "label": "positive",
+      "score": 0.1633,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Geçenlerde twitterdaki gs klibi önüme düşmüştü baya güldürmüştü, bu video da baya tatlı olmuş yine yapmışsın arhan hoju👏 Batuhan abiye de selamlar çok tatlı bir insanmış kendisi.",
+      "likes": 27,
+      "label": "positive",
+      "score": 0.8577,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Sıkı bir atom izleyicisiydim Arhan’ın Batu’nun yayinlarini izlemesi gibi ortak bi yanimizin olmasi beni cok sevindirmisken simdi de atom’a cikartması harikasın Arhan Baba, Harikasın Batuuu",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.8717,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "tc internet aleminin aktif en iyi ismi\nbravo arhan hoca",
+      "likes": 14,
+      "label": "positive",
+      "score": 0.976,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "periscope yayınlarından beri takipteyim sevmesi kolay bırakılması imkansız adam bf5",
+      "likes": 18,
+      "label": "positive",
+      "score": 0.3205,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2018 den beri bu çocuğu takip ediyorum. Yolu açık. Ulan senin için Twitch indirdim sadece sen takip ediyorum.",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.6006,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "simidimizden ısırırken kruvasan tadı almamızı sağlayan bir video olmuş emeği geçen herkesin ellerine sağlık",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.7436,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yatırım tavsiyesi değildir bu çocuk parlarr",
+      "likes": 6,
+      "label": "negative",
+      "score": -0.8733,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "daha önce hiç görmediğim birini zart diye eşimiz dostumuz yaptın arhan ne adamsın sağol varol",
+      "likes": 9,
+      "label": "negative",
+      "score": -0.9589,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "iyi günümüzde kötü günümüzde izleyip derdimizi sıkıntımızı unuttuğumuz, neşe kaynağımız, izlemediğimiz gün eksik hissettiğimiz adam. Bakiristan kurucu lider üyesi batuhan baba not: efebea1 diğer adıyla leanbarry",
+      "likes": 21,
+      "label": "positive",
+      "score": 0.2698,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2 ay önce falan twitterda keşfettim yakın dönemde felaket patlayacak diyodum içten içe. komik adam, güzel bölüm.",
+      "likes": 47,
+      "label": "positive",
+      "score": 0.4633,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Arhan yapmış şovunu. Artık niş zevklerine bizi de dahil ediyor",
+      "likes": 9,
+      "label": "negative",
+      "score": -0.1244,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "senin sayende tanıdım bu adamı arhancım, cidden atom izleyicisi sever bu tip adamları. mükemmelsin.",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.6233,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mütiş bölümdü. Simitçiler olarak arhan hocaya bu bölüm için teşekkürü borç biliriz\nBatuhanfurkan5 bir ailedir...",
+      "likes": 8,
+      "label": "positive",
+      "score": 0.0835,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mert1080p burhanjk pusatfk burakyılmaz babangida yılmaz batuhanfurkan5. Batuyu kaç senedir takip ediyorum hatırlamıyorum harbi çok sevindim izleyince. Bu bölüm ilk defa batuyu izleyenler için nasıl bilmiyorum ama benim için en iyi atom oldu. Tek başıma değilim bunu biliyorum 😀😀",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9526,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adamı atomla tanıdım, çok komik bir adammış yayınlarını takip etmeye başlayacağım video süper olmuş🥳",
+      "likes": 43,
+      "label": "negative",
+      "score": -0.1208,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu yorumu mutlulukla, gururla, bir yandan da buruk yazıyorum. Öncelikle Socrates dergiye ve Arhan'a teşekkürleri borç bilmek gerek. Batu ağabeyi bu videoyu izleyen çoğu düzenli izleyicileri gibi çok uzun zamandır tanıyan biri olarak, bu video ile adeta biyografisinin sizin sayenizle hazırlanması her bir izleyici gibi beni de çok onore etmiştir. Batu ağabeyin hak ettiği yerden de yükseğe gelmesini, hayallerini yaşamasını neredeyse kendi hayallerimden daha çok istiyorum. İnşallah kalbinin temizliği kaderine de yansır abim. Seni seviyoruz. \n-fuar06",
+      "likes": 17,
+      "label": "positive",
+      "score": 0.9171,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2018den beri izliyorum batuyu çok eğlenceli, çabalamadan komik olabilen biri , atomdaki en komik en eğlenceli bölüm bu olmuş..",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9656,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "aşırı orijinal bi karakter… vallahi çok sevdik yalan mı söyleyelim",
+      "likes": 12,
+      "label": "positive",
+      "score": 0.2109,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu adam bizim her şeyimiz",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.753,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "izlediğim en iyi atom bölümüydü gerçekten inanılmaz komikti ellerinize sağlık..",
+      "likes": 52,
+      "label": "positive",
+      "score": 0.9571,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "naçizane acayip akan bir bölüm olmuş hoju arka cepten konuk çıkarmış",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.9094,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Hiç tanımadıgım bir adamıda sevdirdin ya bravo Arhan👍",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.4693,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuyu 7-8 senedir takip ediyorum hem komik hem de kalbi en temiz adamlardan biri daha iyi yerleri hakediyor",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.2413,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "inşallah bu bölüm bf5in hayatının dönüm noktası olur ve hak ettiği yerlere gelir. arhan’a da yaptığı şeyden ötürü bf5 fanı olarak allah razı olsun diyelim",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9693,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "BatuhanFurkan5 her hafta gelmeli",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.3417,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok keyifliydi böyle samimi ve bizden insanları izlemeye hasret kalmışız👏 🥳",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.8461,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "arhancım artık kontravolta vakti gelmedi mi sence de. bu arada videoyu da acayip keyiflenerek seyrettik, eline sağlık",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.698,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Her bölümünden sonra bana bir kaç kez let it happen dinleten programdır atom harika bölümdü Arhan hoju eline emeğine sağlık🫡",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.7485,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Gülmekten alta bıraktıran bir program olmuş, batu hocayı takipteyiz bundan sonra",
+      "likes": 10,
+      "label": "negative",
+      "score": -0.4412,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Kuyuya şarkı söyleme klibini twitter'da görüp tanıdığım, her videosu her yayını birbirinden komik olan harika bir adam. İyi ki Atom'a çıkmış. Telefonu kaybolan çocuk videosunun da sahibi olduğunu öğrenmek ayrıca sevindirdi. Başarılarının devamını diliyorum. Saygılar🫡",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.9426,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "6 ay sonra sokrates YouTube'nin en popüler videosu yüklenmiş... Bf5 ailesi olmaktan gurur duyuyoruz!",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9607,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Adam inanılmaz komik ilk defa tanıdım bölümü kahkaha atarak izledim \nDaha çok görmemiz lazım bu adamı",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.205,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "batuhan kardeşim hatırlar beni beraber yapmıştık bedelliyi.onu burada görmek çok duygulandırdı",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.2838,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Zamanında tanımadığı bana ailesinden biri gibi davranmısti kendisi ve kurmayları. Her zaman kendi gibi olan samimiyeti ile hep güldüren insan yüzün hep gülsün. Unutma Müjdat en güzel günler bizim olacak en güzel...",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.7498,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Ufak kesitlerini bilsem de tanımadığım bir kişiydi burada görüp tanıdım inanılmaz güldüm ilk yayında orada olacağım",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.4913,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu zamana kadar yayınlanan en iyi 3 Atom programından biri, dünyanın en komik insanlarından birisi batuhanfurkan5. Hem Arhan’a hem de Batuhan’a çok teşekkürler bu video için",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9724,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2019 yılı yılbaşı gecesi, evde her şeyden ümidimi kesmiş oturuyorum ve bir twitch kanalına denk geliyorum, o günden bugüne hayatıma renk katan , güldüren tanışmasak bile benim için çok sevdiğim bir kardeşim olan batuhanfurkan5 umarım çok daha iyi yerlere geleceksin dostum ve bu video için çok teşekkürler arhan ❤",
+      "likes": 6,
+      "label": "positive",
+      "score": 0.9405,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhan Furkan 5.. yıllardır yayınlarını takip ettiğim dosttur bizlere iyi ki varsın reisim",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.5873,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Turkiye fenomeni Batuhanfurkan5 bir markadir!!!!",
+      "likes": 29,
+      "label": "positive",
+      "score": 0.3949,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "4-5 sene önce çok severek takip ettiğim ve çok eğlendiğim bir insandı batu. Sonra hayatın akışı bir şekilde uzak kaldım kendisinden. Hayatımıza neşe katan bu harika insanı bize hatırlattığın için teşekkür ederiz. ❤",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9597,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "kaya ülper ve blenchard'dan özür videolarını da görmeyi bekliyordum. Batu'yu yıllardır takip ediyorum, pek karşılığını alamasa da bu kadar ısrarlı bir şekilde yayın hayatına devam ettiğini gördükçe bi gün başaracağını düşünüyodum ve sanki yavaş yavaş onun zamanı geliyor. yolun açık olsun BAŞKAN",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.3714,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ön yargılı yaklaştım ama çok iyi bölümdü bu arkadaşın yayınlarını takip edeceğim",
+      "likes": 7,
+      "label": "positive",
+      "score": 0.071,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "32:06 2016 kışı twitter timelineda videoyu ilk görüşümü hatırladım gebermiştim gülmekten. o zamanları özletti",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.0588,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "tamam oğlum burdan da döner klibini aradık...",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.897,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Konuk ismi ilk gördüğümde şaşırmıştım bu kim ne alaka demiştim. Meğerse hepimiz uzun süredir tanıyormuşuz. Atom tarihinde en çok güldüğüm kahkahalar attığım bölüm bu oldu, gerçekten mükemmeldi.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9678,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İNANILMAZ Bİ BÖLÜMDÜÜÜ YAAA BATU BUNU OKUYASAN SEVİLİYOSUN CANIMIN İÇİ YAYINLARDA GÖRÜŞÜRÜZ - TAYLABABA1",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.6913,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adama herkes gülüyor ama neden hala ünlü değil diye diye kafayı yiyorduk. Sonunda birisi ekranlara çıkardı batuyu. Go girl",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.3971,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu adam her şeyi ama her şeyi biliyor. bu teknolojik alemdeki her şeyi istiyoruz!! -simitçi kardeşlere selam olsun",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.6869,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu programda tanıdım bu kardeşimi, ilginç bi şekilde hiç denk gelmemiş. çok zeki çok komik çocuk. helal olsun ne diyim",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.6565,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dün gece düşer düşmez izledik doyamadık sabah bir tur daha izleyelim😊",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.3132,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "tanımıyorum ama 2-3 videosuna denk gelmişim atom bağımlılığından açtım yağ gibi aktı gitti 👏🏼",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.1602,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Severek takip ediyoruz",
+      "likes": 9,
+      "label": "positive",
+      "score": 0.5909,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Linkedin'deki bir profili takip ederek buraya geldim. Güzel bir programmış teşekkürler",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9634,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ennnn keyif aldığım bölümlerden bir tanesi oldu. duşta söylemelik şarkı kitledi ama",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8619,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batu baba candır. Üniversite talebesiydik o zamandan beri batu, burak yılmaz, mert abi, daha ismini sayamadığım birçok kardeşle çok keyifli günler geceler oldu.\n\nSeneler geçti, avukat olduktan sonraki ilk maaşımla da batu babaya naçizane bi katkıda bulunmuştum. Kişisel tarihimin en tatmin anlarından biridir. Selamlar sevgiler",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9719,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "gassal yorumu diğer videoda mı?",
+      "likes": 60,
+      "label": "negative",
+      "score": -0.4748,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İzlediğim en iyi atomdu. Türkiye Twitter nın değerli parçalarından birisi. 2017 den beri severek takip ediyorum.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9838,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Canımız ciğerimiz her şeyimiz hep var ol Batu....",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.475,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Son kısımda batu babanın gözler dolunca bizim de gözler doldu, evin içinde sesini dinleye dinleye bizden biri gibi oldun reis.Allah yolunu bahtını açık etsin",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.4133,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "twitterdaki karda düşme videosundan, periskoptaki yayınlarından tanıdım seni batu.yıllardır takip ediyorum.senin samimiyetin ve doğallığın eğlenceli kişiliğinle bizleri çok güldürdün.inşallah hayal ettiğin hayatı yaşarsın.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9528,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İlk defa geçenlerde Galatasaray formalı adam videosunda tanıdım arkadaşı. Bu videoyu da şüpheyle açtım ama en iyi bölümlerden biri olmuş.",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9341,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ben bu adamı çok benimsemeye başladım başarılar dilerim...👏",
+      "likes": 35,
+      "label": "positive",
+      "score": 0.9235,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Tellak yorumu gelmemesi bir tık üzdü...",
+      "likes": 5,
+      "label": "negative",
+      "score": -0.4654,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Yıllarca arkadaşlarla izleyip güldüğümüz videoların sahibi. Umarım çok daha iyi yerlere gelirsin 🎉",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.4307,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2016’dan beri tanıyorum bir efsanedir severiz periscope’ta yayın yaptığı ramazan yayınlarını biliriz bir kingdir batuhanfurkan5 cansın",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.0064,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "BATUHANFURKAN5 bir kardeştir bizim için Arhanım çok kral adamsın sen de bu riski alıp konuk ettiğin için 😂",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.8667,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "İZLEDİĞİM EN İYİ ATOM VİDEOSUYDU",
+      "likes": 13,
+      "label": "positive",
+      "score": 0.9224,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Tanımadan geldim, videoyla tanıdım, cok sevdim. kaliteli konuk. devam böyle hojum",
+      "likes": 5,
+      "label": "positive",
+      "score": 0.9755,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "şahane bir bölümdü, batuhanfurkanı 2017den beri takip ederim sevdiğimiz bir kardeşimizdir",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9524,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Elemanı tanımıyodum ama en çok güldüğüm atom programı oldu",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.5665,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "en keyifli atom videosu olmuş bizden biri… batuhanfurkan5",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9798,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ilk defa batunun bir sohbetini bu kadar dinledim izledim inanılmaz keyifli ve komikti başarıları daim olsun",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9126,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Dünyanın en iyi videosu öyle bir demlendi ki 3 ay boyunca tüketiriz sıfır bayatlama olur",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9276,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Harika bi video olmus. Kahkaha atarak izlerken videonun sonu fena duygulandirdi batum mukemmel bi insansin iyi ki tanimisim seni canimsin seni seviyorum",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.7233,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "eline sağlık hoju çok güzel olmus❤",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.8787,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adam mutluysa biz de mutluyuz..",
+      "likes": 4,
+      "label": "positive",
+      "score": 0.9157,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "şu bölümü her hafta bir kere izlemezsem topum kardescan",
+      "likes": 44,
+      "label": "negative",
+      "score": -0.811,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "2019da kacak yayın linki vesilesiyle yazdigim, yazdigim gibi cevap veren cevap verirken de dogum gununu kutladigimi ama cevap vermedigini gorup ozur dileyen koca yurekli bir adam.. yolun acik olsun.. (linki o istemisti)",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.9517,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "batu kardeşimizin enteresan bir mizah anlayışı vardır severiz kendisini",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.1736,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Videoya tıklarken bunun ne işi var diye düşünüyordum. Bi izledim videoyu , best hocam best harikasınız",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8695,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Müthiş bir insan . Hak ettiği değeri görür umarım .",
+      "likes": 2,
+      "label": "neutral",
+      "score": 0.0026,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Uzun zamandır bu kadar keyifli bi 37 dakika geçirmemiştim en iyi konuğu almışsınız, batunun vale videosunu burada görmemek ukte kaldı içimde ama olsun. çok daha iyi yerlere gelmen dileğiyle batucum",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.6917,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "10/10 bölüm olmuş emeğinize sağlık keşke her bölüm bf5 gelse",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8419,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Heryerden çıkan adamın olmaması üzdü…",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.7646,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhan Furkan'ı tanımıyordum ama izlemekten çok keyif aldığım bir bölüm oldu. Akışa kaptıramayan, kasılan futbolcu ve benzeri konuklar yerine böyle konuklar çok daha iyi oturuyor programa.",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8523,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu adami ilk defa izledim cok komik bir adam degeri bilinmiyor 1 milyon izlenmeli not: zumzuminhoyum",
+      "likes": 33,
+      "label": "negative",
+      "score": -0.9306,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Eline sağlık Hoju",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.5184,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "küçükçekmece'nin gururu türkiye'nin aktif en komik 10 adamından beri. NAAAAAAAR NAR NAR NAR",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.475,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "batuhanfurkan5 adamdır çok güzel video olmuş 2016-2022 yıllarımın bi özeti olmuş resmen",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.7109,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "youtube tarihinde önemli bir yer edinecek 37 dakika… batuhanfurkan5 ailedir.. çok uzun zamandır bu ailenin üyesiyiz öyle böyle gururlanmadık. arhan hoja baş tacısın",
+      "likes": 10,
+      "label": "positive",
+      "score": 0.1735,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "çok keyifli bir bölüm olmuş. batuhan ağabeye çok selamlar 🙌🏻🦅",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9668,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "en iyi atom programi olmus.",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.9493,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "batuhanı bayadır izlerim çok sevindim katılmasına çok güldüm çok eğlendim emeği geçen herkesin ellerine sağlık bu video için",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.9493,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhan adammmmmmmmdır Allah başarılarının devamuını getirsin furkim 💘💖💕cansınn ( aşkolistan kurucu üyesi )",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.692,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "simitçiler olarak keyifle izledik batuş baba 🤙🤙",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.876,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "eski twitter tayfa be.",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.7685,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Okan Hoca’nın Avrupa karnesi 27:05",
+      "likes": 5,
+      "label": "neutral",
+      "score": 0.0285,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "ben bu adamla geldim bu adamla giderim bf5 <3",
+      "likes": 21,
+      "label": "negative",
+      "score": -0.0627,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "oğlun bu sefer galiba gerçekten başardı anne..",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.7518,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Çok keyifliydi iki arkadaşa teşekkür ederim",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.974,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "yer yatağından stüdyolara gurur duyuyoruz geldiğin yerle ağbey",
+      "likes": 59,
+      "label": "negative",
+      "score": -0.7894,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Mükemmel video olmuş",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.7995,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "cumartesi günü gelen 2000tl bağışın sebebi anlaşıldı demek ki batu babanın kaşesi 2000tl. süper video ellerine sağlık hojum",
+      "likes": 11,
+      "label": "positive",
+      "score": 0.9705,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "TÜM BAKİRİSTAN ÜYELERİ VE SİMİTÇİ KARDEŞLERE SELAM",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.2417,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "müthiş bir video olmuş ,kaya ülperi görmeyi çok isterdik ...",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8578,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Akti gitti. Elinize saglik ❤",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.1931,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "gözlerim burdan da döner ve burakın kapkaçına uğradığı videoyu da aradı. hayatta bol şans dostum",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.345,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "bu adamın internette bıraktığı ayak izi ne ag efsane ya",
+      "likes": 2,
+      "label": "negative",
+      "score": -0.7696,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Batuhanfurkan5 çetesi olarak gururla izledik ❤",
+      "likes": 13,
+      "label": "negative",
+      "score": -0.3565,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "vidyo boyunca gozlerim hep twitter fenomeni burak yilmaz kardesimi aradi... en sonda gordum ama yetmez beraber cektikleri acıklı tiktok vidyolarindan bir demet sunulmaliydi",
+      "likes": 3,
+      "label": "negative",
+      "score": -0.9224,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Şu vidyoyu 10 saat yap tek oturuşta izleyelim iyiki varsın atom iyi ki varsın batuhanfurkan5 kaçıncı izleyişim bilmiyorum artık..",
+      "likes": 1,
+      "label": "negative",
+      "score": -0.7942,
+      "date": "2026-06-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Maradona Arhan a konuk olmak istemeyen ünlü olmamalı olamaz. Maradona Arhan a destek çıkalım daha sık yayın yapabilsin. İyi ki varsın Maradona Arhan",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.4621,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "gereksiz güldüm süper olmuş",
+      "likes": 4,
+      "label": "negative",
+      "score": -0.0743,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "spor medyasının wonderkidi arhan, mükemmel içerik mükemmel bir video daha",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8999,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "önyargıyla yaklaşıp en güldüğüm video",
+      "likes": 3,
+      "label": "positive",
+      "score": 0.8062,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "Bu beyefendiyi hiç tanımamama rağmen bu sezon en çok güldüğüm bölüm oldu. Bölüm lise arka sıraları kokuyor, mizahı çok iyi😅😅",
+      "likes": 1,
+      "label": "positive",
+      "score": 0.8334,
+      "date": "2025-12-24",
+      "is_toxic": false
+    },
+    {
+      "text": "çok eğlendik baba",
+      "likes": 2,
+      "label": "positive",
+      "score": 0.9439,
+      "date": "2025-12-24",
+      "is_toxic": false
+    }
+  ]
+}
