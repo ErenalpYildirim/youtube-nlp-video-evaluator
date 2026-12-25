@@ -62,7 +62,7 @@ def main() -> None:
     texts_tr = [preprocess_transformer(t) for t in test_df["text"]]
 
     # 1. Real Dataset Distribution Plot (TweetEval + GoEmotions Human 3-Class — zero synthetic!)
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4.2))
+    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4))
     te_counts = {
         name.capitalize(): df["label"].value_counts().reindex([0, 1, 2], fill_value=0).values
         for name, df in te_splits.items()
@@ -70,7 +70,7 @@ def main() -> None:
     pd.DataFrame(te_counts, index=["Negative", "Neutral", "Positive"]).plot(
         kind="bar", ax=axes[0], color=["#2563eb", "#f59e0b", "#10b981"]
     )
-    axes[0].set_title("TweetEval Sentiment (Human-Annotated EN)")
+    axes[0].set_title("TweetEval Sentiment\n(Human-Annotated EN)", fontsize=11)
     axes[0].set_ylabel("Number of Samples")
     axes[0].tick_params(axis="x", rotation=0)
 
@@ -81,12 +81,12 @@ def main() -> None:
     pd.DataFrame(ge_counts, index=["Negative", "Neutral", "Positive"]).plot(
         kind="bar", ax=axes[1], color=["#7c3aed", "#ec4899", "#14b8a6"]
     )
-    axes[1].set_title("GoEmotions 3-Class Consensus (Human-Annotated Reddit)")
+    axes[1].set_title("GoEmotions 3-Class Consensus\n(Human-Annotated Reddit)", fontsize=11)
     axes[1].set_ylabel("Number of Samples")
     axes[1].tick_params(axis="x", rotation=0)
 
     plt.tight_layout()
-    plt.savefig(EVAL_DIR / "dataset_distribution.png", dpi=180)
+    plt.savefig(EVAL_DIR / "dataset_distribution.png", dpi=180, bbox_inches="tight")
     plt.close(fig)
     print("Updated eval/dataset_distribution.png (100% real datasets)")
 

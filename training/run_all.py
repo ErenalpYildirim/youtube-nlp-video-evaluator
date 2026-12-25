@@ -10,7 +10,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from training.optimize_model import run_optimization_and_summary
+from training.generate_real_benchmarks import main as run_real_benchmarks_and_int8
 from training.train_bilstm import train_bilstm
 from training.train_classical import train_and_tune_classical
 from training.train_transformer import train_distilroberta
@@ -27,8 +27,8 @@ def main() -> None:
     print("\n>>> [3/4] Transfer Learning: Fine-Tuning DistilRoBERTa (LR Sweep + FP16)")
     train_distilroberta()
 
-    print("\n>>> [4/4] Deployment Optimization: INT8 Quantization & Unified Benchmark")
-    run_optimization_and_summary()
+    print("\n>>> [4/4] Deployment Optimization: INT8 Quantization & Real Benchmark Plots")
+    run_real_benchmarks_and_int8()
 
     print(f"\n=== Full Training & Optimization Pipeline Completed in {(time.time() - t0) / 60:.1f} min ===")
 
