@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from pathlib import Path
 
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -14,10 +13,8 @@ from wordcloud import WordCloud
 
 from src.fetcher import list_cached_videos, load_cached_analysis
 from src.mock_data import MOCK_ANALYSIS_RESULT
-from src.nlp_engine import STOPWORDS_EN_TR, SentimentEngine, get_available_models
+from src.nlp_engine import MODEL_REGISTRY, STOPWORDS_EN_TR, SentimentEngine, get_available_models
 from src.scorer import analyze_youtube_video
-
-EVAL_DIR = Path(__file__).resolve().parent / "eval"
 
 st.set_page_config(
     page_title="YouTube NLP Video Evaluator",
@@ -28,6 +25,16 @@ st.set_page_config(
 
 CUSTOM_CSS = """
 <style>
+[data-testid="stAppDeployButton"],
+[data-testid="stDeployButton"],
+.stAppDeployButton,
+[data-testid="stMainMenu"],
+[data-testid="stToolbarActions"],
+#MainMenu,
+footer {
+    display: none !important;
+    visibility: hidden !important;
+}
 .verdict-badge {
     display: inline-block;
     padding: 0.4rem 0.9rem;
@@ -207,162 +214,28 @@ def render_comment_card(item: dict) -> None:
     )
 
 
-@st.fragment(run_every=3)
-def render_live_training_monitor() -> None:
-    st.markdown("### 📡 Live Training Monitor (Auto-Updates Every 3s)")
-    status_path = EVAL_DIR / "live_training_status.json"
-    if not status_path.exists():
-        st.info("No active or recent live training telemetry found (`eval/live_training_status.json`).")
-        return
-
-    try:
-        data = json.loads(status_path.read_text(encoding="utf-8"))
-    except Exception:
-        st.caption("Reading live status update...")
-        return
-
-    status = data.get("status", "unknown")
-    badge_color = "#16a34a" if status == "completed" else ("#2563eb" if status == "running" else "#f59e0b")
+def render_welcome() -> None:
     st.markdown(
-        f"**Model:** `{data.get('model', 'N/A')}` · **Device:** `{data.get('device', 'N/A')}` · "
-        f"**Status:** <span style='color:{badge_color};font-weight:700'>{status.upper()}</span>",
-        unsafe_allow_html=True,
+        """
+        ### Welcome
+        This application evaluates **YouTube videos** by analyzing viewer comments with **Natural Language Processing (NLP)**.
+        Instead of relying on simple positive/negative counts, it combines comment sentiment, viewer likes, spam & toxicity filtering,
+        and topic extraction into a clear **0–100 Video Evaluation Scorecard**.
+
+        #### What It Provides
+        - **Overall Video Score (0–100) & Verdict:** Like-weighted sentiment with Bayesian confidence smoothing, polarization detection, and community health.
+        - **Aspect & Topic Insights:** Breakdown across *Explanation & Clarity, Content & Accuracy, Audio & Visuals, Pacing & Editing,* and *Usefulness & Value*, plus top keyphrases and a word cloud.
+        - **Highlighted Moments & Comments:** Most discussed video timestamps (`mm:ss`), top positive/negative/most-liked comments, and CSV/JSON export.
+        - **Multi-Model & Video Comparison:** Switch between locally trained NLP models (supporting **English & Turkish**) and compare analyzed videos side by side.
+
+        #### How to Start
+        1. Paste a **YouTube video URL or ID** in the left sidebar.
+        2. Choose your preferred **NLP Sentiment Model** and maximum comment count.
+        3. Click **🚀 Analyze Video** — or load one of the cached demos from the sidebar.
+
+        > **Tip:** If you re-analyze the **same video with different settings** (such as a different comment limit or sort order), uncheck **Use local cache (if available)** in the sidebar so the video is fetched and analyzed fresh instead of loading the previously saved result.
+        """
     )
-    st.caption(data.get("message", ""))
-
-    pct = float(data.get("progress_pct", 0.0))
-    st.progress(min(1.0, max(0.0, pct / 100.0)), text=f"{pct:.1f}% Complete — Step {data.get('global_step', 0)} / {data.get('total_steps', 0)}")
-
-    m1, m2, m3, m4, m5 = st.columns(5)
-    m1.metric("⏳ Remaining (ETA)", data.get("eta_str", "--"))
-    m2.metric("⏱️ Elapsed", data.get("elapsed_str", "--"))
-    m3.metric("🔁 Epoch", f"{data.get('epoch', 0)} / {data.get('total_epochs', 0)}")
-    cur_loss = data.get("current_loss")
-    m4.metric("📉 Live Loss", f"{cur_loss:.4f}" if isinstance(cur_loss, (int, float)) else "--")
-    m5.metric("🖥️ GPU VRAM", f"{data.get('gpu_mem_mb', 0):.0f} MB")
-
-    step_hist = data.get("step_history", [])
-    if step_hist:
-        df_steps = pd.DataFrame(step_hist)
-        fig_loss = px.line(
-            df_steps,
-            x="step",
-            y="loss",
-            title="Real-Time Training Loss Curve",
-            labels={"step": "Optimizer Step", "loss": "Weighted Cross-Entropy Loss"},
-        )
-        fig_loss.update_layout(height=280, margin=dict(l=15, r=15, t=40, b=15))
-        st.plotly_chart(fig_loss, use_container_width=True)
-
-    ep_hist = data.get("epoch_history", [])
-    if ep_hist:
-        st.markdown("#### Epoch Validation Progress (English vs. Turkish)")
-        st.dataframe(pd.DataFrame(ep_hist), use_container_width=True, hide_index=True)
-
-    final_m = data.get("final_metrics")
-    if final_m:
-        st.markdown("#### Final Multilingual Test Evaluation")
-        rows = [
-            {"Benchmark": "EN TweetEval Test (N=12,284)", **final_m["en_tweeteval_test"]},
-            {"Benchmark": "TR Winvoker Test (N=5,000)", **final_m["tr_winvoker_test"]},
-            {"Benchmark": "EN YouTube Domain Test (N=90)", **final_m["en_youtube_test"]},
-            {"Benchmark": "TR YouTube Domain Test (N=60)", **final_m["tr_youtube_test"]},
-        ]
-        st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
-
-
-def render_benchmarks_tab() -> None:
-    st.markdown("### 🧪 Trained Models, Optimization & Ablation Benchmarks")
-    summary_path = EVAL_DIR / "final_benchmark_summary.json"
-    if not summary_path.exists():
-        st.info("Run `python training/run_all.py` to generate training benchmarks and plots.")
-        return
-
-    summary = json.loads(summary_path.read_text(encoding="utf-8"))
-    st.markdown("#### 1. Cross-Architecture Performance (Trained on TweetEval 45.6K -> Tested In-Domain & on YouTube)")
-    st.dataframe(pd.DataFrame(summary["models"]), use_container_width=True, hide_index=True)
-
-    c1, c2 = st.columns(2, gap="medium")
-    comp_img = EVAL_DIR / "model_comparison_chart.png"
-    ablation_img = EVAL_DIR / "ablation_study.png"
-    if comp_img.exists():
-        c1.image(str(comp_img), caption="Model Comparison: In-Domain vs. YouTube Domain-Transfer Macro-F1", use_container_width=True)
-    if ablation_img.exists():
-        c2.image(str(ablation_img), caption="Preprocessing & Feature Engineering Ablation Study", use_container_width=True)
-
-    st.markdown("#### 2. Training Curves (Custom BiLSTM+Attention vs. Fine-Tuned DistilRoBERTa)")
-    lc1, lc2 = st.columns(2, gap="medium")
-    bilstm_img = EVAL_DIR / "bilstm_learning_curves.png"
-    tr_img = EVAL_DIR / "transformer_learning_curves.png"
-    if bilstm_img.exists():
-        lc1.image(str(bilstm_img), caption="Custom BiLSTM + Attention Learning Curves", use_container_width=True)
-    if tr_img.exists():
-        lc2.image(str(tr_img), caption="Fine-Tuned DistilRoBERTa Learning Curves", use_container_width=True)
-
-    cm_img = EVAL_DIR / "confusion_matrices.png"
-    if cm_img.exists():
-        st.markdown("#### 3. Confusion Matrices on Real YouTube Comments")
-        st.image(str(cm_img), use_container_width=True)
-
-    quant = summary.get("quantization")
-    if quant:
-        st.markdown("#### 4. Deployment Optimization: Dynamic INT8 Quantization (CPU)")
-        q_df = pd.DataFrame(
-            [
-                {"Precision": "FP32 (Original)", **quant["fp32"]},
-                {"Precision": "INT8 Dynamic Quantized", **{k: v for k, v in quant["int8_dynamic"].items() if k not in {"speedup_x", "size_reduction_pct"}}},
-            ]
-        )
-        st.dataframe(q_df, use_container_width=True, hide_index=True)
-        st.success(
-            f"INT8 Quantization reduced model size by **{quant['int8_dynamic']['size_reduction_pct']}%** "
-            f"and achieved **{quant['int8_dynamic']['speedup_x']}x** CPU inference speedup."
-        )
-
-
-    multi_path = EVAL_DIR / "multilingual_results.json"
-    multi_img = EVAL_DIR / "multilingual_learning_curves.png"
-    if multi_path.exists():
-        st.markdown("#### 5. Bilingual Fine-Tuned XLM-RoBERTa (English + Turkish)")
-        mdata = json.loads(multi_path.read_text(encoding="utf-8"))
-        mrows = [
-            {"Benchmark": "EN TweetEval Test (N=12,284)", **mdata["en_tweeteval_test"]},
-            {"Benchmark": "TR Winvoker Test (N=5,000)", **mdata["tr_winvoker_test"]},
-            {"Benchmark": "EN YouTube Test (N=90)", **mdata["en_youtube_test"]},
-            {"Benchmark": "TR YouTube Test (N=60)", **mdata["tr_youtube_test"]},
-        ]
-        st.dataframe(pd.DataFrame(mrows), use_container_width=True, hide_index=True)
-        if multi_img.exists():
-            st.image(str(multi_img), caption="Bilingual XLM-RoBERTa Learning Curves (EN vs. TR)", use_container_width=True)
-
-    ge_path = EVAL_DIR / "goemotions_adaptation_results.json"
-    ge_img = EVAL_DIR / "goemotions_adaptation_comparison.png"
-    if ge_path.exists():
-        st.markdown("#### 6. Data Quality Experiment: Auto-Labeled (Stage 2A) vs. Human-Labeled GoEmotions (Stage 2B)")
-        ge = json.loads(ge_path.read_text(encoding="utf-8"))
-        ge_rows = [
-            {
-                "Stage": "Stage 1 (TweetEval + Winvoker)",
-                "GoEmotions Human F1 (N=4,575)": ge["stage1_clean"]["goemotions_test"]["macro_f1"],
-                "TR Winvoker F1 (N=5,000)": ge["stage1_clean"]["tr_winvoker_test"]["macro_f1"],
-                "3Blue1Brown False Negatives (/497)": f"{ge['stage1_clean']['audit_3blue1brown']['negative_count']} ({ge['stage1_clean']['audit_3blue1brown']['negative_pct']}%)",
-            },
-            {
-                "Stage": "Stage 2A (+Auto-Labeled 1M YouTube — Noisy)",
-                "GoEmotions Human F1 (N=4,575)": "— (Contaminated)",
-                "TR Winvoker F1 (N=5,000)": 0.9043,
-                "3Blue1Brown False Negatives (/497)": "27 (5.4% — Worse)",
-            },
-            {
-                "Stage": "Stage 2B (+Human-Labeled GoEmotions ACL 2020)",
-                "GoEmotions Human F1 (N=4,575)": ge["stage2b_human_goemotions"]["goemotions_test"]["macro_f1"],
-                "TR Winvoker F1 (N=5,000)": ge["stage2b_human_goemotions"]["tr_winvoker_test"]["macro_f1"],
-                "3Blue1Brown False Negatives (/497)": f"{ge['stage2b_human_goemotions']['audit_3blue1brown']['negative_count']} ({ge['stage2b_human_goemotions']['audit_3blue1brown']['negative_pct']}% — Best)",
-            },
-        ]
-        st.dataframe(pd.DataFrame(ge_rows), use_container_width=True, hide_index=True)
-        if ge_img.exists():
-            st.image(str(ge_img), caption="Stage 1 vs. Stage 2A (Noisy Auto-Labeled) vs. Stage 2B (Human GoEmotions)", use_container_width=True)
 
 
 def render_dashboard(data: dict) -> None:
@@ -394,14 +267,12 @@ def render_dashboard(data: dict) -> None:
 
     st.divider()
 
-    tab1, tab2, tab3, tab4, tab5, tab6 = st.tabs(
+    tab1, tab2, tab3, tab4 = st.tabs(
         [
             "📊 Video Scorecard",
             "🔍 Topics & Timestamps",
             "💬 Top Comments & Data",
             "⚖️ Compare Videos",
-            "🧪 Model Benchmarks",
-            "📡 Live Training Monitor",
         ]
     )
 
@@ -586,12 +457,6 @@ def render_dashboard(data: dict) -> None:
                 )
                 st.plotly_chart(fig_cmp, use_container_width=True)
 
-    with tab5:
-        render_benchmarks_tab()
-
-    with tab6:
-        render_live_training_monitor()
-
 
 def main() -> None:
     st.title("🎬 NLP-Based YouTube Comment Analysis & Video Evaluation System")
@@ -609,9 +474,17 @@ def main() -> None:
             "NLP Sentiment Model",
             options=list(model_labels.keys()),
             index=0,
-            help="Switch between our locally trained models to compare predictions live.",
+            help="Select an NLP sentiment model to compare predictions across architectures.",
         )
         selected_model_key = model_labels[selected_model_label]
+        model_info = MODEL_REGISTRY.get(selected_model_key, {})
+        if model_info.get("description"):
+            badge = model_info.get("badge", "")
+            msg = f"**{badge}**\n\n{model_info['description']}" if badge else model_info["description"]
+            if selected_model_key == "finetuned_xlmr_multilingual":
+                st.success(msg)
+            else:
+                st.info(msg)
 
         max_comments = st.slider(
             "Max Top-Level Comments",
@@ -625,7 +498,14 @@ def main() -> None:
             options=["Most Popular", "Most Recent"],
             horizontal=True,
         )
-        use_cache = st.checkbox("Use local cache (if available)", value=True)
+        use_cache = st.checkbox(
+            "Use local cache (if available)",
+            value=True,
+            help="Uncheck this when re-analyzing the same video with different settings (e.g., max comments or sort order) to run a fresh analysis.",
+        )
+        st.caption(
+            "💡 Uncheck **Use local cache** to get fresh results when re-analyzing the same video with different settings."
+        )
         run_btn = st.button("🚀 Analyze Video", type="primary", use_container_width=True)
 
         st.divider()
@@ -676,11 +556,7 @@ def main() -> None:
     if "analysis_result" in st.session_state:
         render_dashboard(st.session_state["analysis_result"])
     else:
-        home_tab1, home_tab2 = st.tabs(["📡 Live Training Monitor", "🧪 Model Benchmarks"])
-        with home_tab1:
-            render_live_training_monitor()
-        with home_tab2:
-            render_benchmarks_tab()
+        render_welcome()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,359 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+\usepackage{hyperref}
+
+\graphicspath{{../eval/}}
+
+\begin{document}
+
+\title{An End-to-End Natural Language Processing Framework for Bilingual YouTube Comment Analysis and Multi-Dimensional Video Evaluation}
+
+\author{
+\IEEEauthorblockN{Erenalp Yildirim}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{[University Name]}\\
+[City, Country] \\
+[erenalp@email.edu]}
+\and
+\IEEEauthorblockN{[Teammate Full Name]}
+\IEEEauthorblockA{\textit{Department of Computer Engineering} \\
+\textit{[University Name]}\\
+[City, Country] \\
+[teammate@email.edu]}
+}
+
+\maketitle
+
+\begin{abstract}
+Evaluating online educational and informational videos on YouTube has become increasingly challenging following the removal of public dislike counts and the prevalence of spam, bot activity, and informal internet slang in comment sections. Naive sentiment aggregation—such as computing raw positive comment percentages—frequently misrepresents video quality due to sample-size bias, nested reply-thread skew, and high-engagement criticism. In this paper, we design, train, optimize, and deploy an end-to-end Natural Language Processing (NLP) framework for bilingual (English and Turkish) YouTube comment analysis and multi-dimensional video evaluation. We conduct a systematic preprocessing and feature engineering ablation study (+2.85 Macro-F1 gain), benchmark five distinct model families including tuned classical classifiers, a custom PyTorch BiLSTM with additive self-attention trained from scratch, and fine-tuned Transformer architectures (\texttt{distilroberta-base} and bilingual \texttt{xlm-roberta-base}) on an NVIDIA RTX 4060 GPU. For CPU deployment, dynamic INT8 quantization reduces Transformer model size by 39.3\% (313.3~MB to 190.1~MB) and delivers a 2.57$\times$ inference speedup (1.73~ms/comment) with minimal accuracy loss. Crucially, live qualitative error analysis on real educational videos uncovers temporal slang shift, sentiment--target mismatch, and label-noise contamination from auto-labeled web datasets. A controlled data-quality experiment demonstrates that while auto-labeled YouTube data (Stage~2A) inflates false negatives on positive videos from 3.4\% to 5.4\%, adapting on 100\% human-annotated \texttt{GoEmotions} data with experience replay (Stage~2B) boosts informal-slang Macro-F1 by +11.33 points (0.6264 to 0.7397), improves Turkish Macro-F1 to 0.9131, and cuts real-video false negatives down to 2.4\%. Finally, comment-level predictions are integrated into a transparent 0--100 Video Evaluation Scorecard combining like-weighting, Bayesian confidence smoothing, polarization detection, aspect-based satisfaction, and community health metrics inside an interactive multi-model Streamlit dashboard.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Natural Language Processing, Sentiment Analysis, YouTube Comment Mining, Domain Adaptation, XLM-RoBERTa, BiLSTM-Attention, Model Quantization, Data Quality.
+\end{IEEEkeywords}
+
+% ============================================================
+\section{Introduction}
+YouTube hosts billions of hours of educational, technical, and entertainment video content, making viewer comments one of the richest remaining public signals of content quality—particularly after YouTube hid public dislike counts in 2021. However, manual inspection of hundreds of comments is infeasible for viewers, and simplistic positive-to-negative ratios fail to capture real-world nuances: a video with five positive comments should not outrank a video with five thousand positive comments; a single critique receiving thousands of likes carries far greater community consensus than an unliked remark; and a polarized video split evenly between praise and criticism is fundamentally different from a genuinely neutral tutorial.
+
+Furthermore, deploying sentiment models directly onto YouTube comments introduces severe NLP challenges: (1) noisy informal syntax, emojis, timestamps, and promotional spam; (2) multilingual audiences mixing English and Turkish; (3) modern internet slang (e.g., ``goated'', ``so damn underrated'') and humorous hyperbole rarely represented in older training corpora; and (4) \textit{sentiment--target mismatch}, where viewers express anger toward external entities (such as school instructors) in order to indirectly praise the video creator.
+
+To address these gaps as a complete academic NLP study rather than a zero-shot wrapper, we present an end-to-end training, optimization, evaluation, and deployment framework with five primary contributions:
+\begin{itemize}
+    \item \textbf{Resilient Data Ingestion \& Domain-Specific Preprocessing:} A fault-tolerant YouTube comment collector (YouTube Data API v3 with an API-free retry fallback and local caching) coupled with nested-reply filtering, timestamp extraction, spam/toxicity screening, and dual preprocessing pipelines.
+    \item \textbf{Controlled Ablation \& Multi-Architecture Training:} Quantitative preprocessing ablation and training/hyperparameter optimization across classical ML (Complement NB, LinearSVC, Logistic Regression), deep learning from scratch (2-layer BiLSTM with masked additive attention), and fine-tuned Transformers (\texttt{distilroberta-base} and bilingual \texttt{xlm-roberta-base}).
+    \item \textbf{Empirical Data-Quality vs.\ Data-Volume Study:} Live error analysis leading to a controlled three-stage comparison proving that human-annotated informal data (\texttt{GoEmotions}, ACL~2020) outperforms noisy auto-labeled million-row web corpora on real YouTube videos.
+    \item \textbf{Deployment Optimization:} Post-training dynamic INT8 quantization yielding 2.57$\times$ CPU speedup and 39.3\% size reduction.
+    \item \textbf{Multi-Dimensional Video Evaluation Engine:} A mathematically transparent 0--100 scoring framework integrating like-weighting, Bayesian smoothing, polarization detection, community health, aspect-based satisfaction, and an interactive multi-model Streamlit dashboard with live training ETA telemetry.
+\end{itemize}
+
+% ============================================================
+\section{Related Work}
+Classical sentiment analysis pipelines rely on sparse lexical representations such as TF-IDF over word and character $n$-grams paired with linear discriminators (Logistic Regression, Linear SVM, or Complement Naive Bayes)~\cite{pedregosa2011scikit}. While computationally fast and competitive on explicit polarity cues, bag-of-words models struggle with long-range negation, idiomatic slang, and cross-lingual transfer.
+
+Neural sequence models—particularly Bidirectional LSTMs augmented with additive attention mechanisms~\cite{bahdanau2015neural}—learn dense word representations and attend selectively to sentiment-bearing tokens without requiring manual $n$-gram engineering. Nevertheless, training recurrent architectures from scratch remains constrained by vocabulary coverage on noisy social media text.
+
+Pre-trained Transformer language models~\cite{vaswani2017attention} such as RoBERTa~\cite{liu2019roberta}, its distilled lightweight variant DistilRoBERTa~\cite{sanh2019distilbert}, and multilingual XLM-RoBERTa~\cite{conneau2020xlmr} substantially outperform classical and recurrent baselines on informal social benchmarks such as TweetEval~\cite{barbieri2020tweeteval}. Recent research highlights two practical bottlenecks when transferring these models to real-world platforms: (i) fine-grained informal emotions and humor—studied in human-annotated corpora such as Google Research's GoEmotions~\cite{demszky2020goemotions}—frequently confound coarse polarity models, and (ii) weak or auto-labeled large-scale datasets can introduce label-noise contamination and prior shift that degrade real-world generalization despite improving in-distribution test metrics.
+
+% ============================================================
+\section{System Architecture and Engineering Decisions}
+Fig.~\ref{fig:arch_flow} summarizes the end-to-end architecture, moving from YouTube ingestion through domain preprocessing, interchangeable locally trained sentiment models, and multi-dimensional video scoring.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{system_architecture.png}
+\caption{End-to-end architecture of the proposed bilingual YouTube comment analysis and multi-dimensional video evaluation framework.}
+\label{fig:arch_flow}
+\end{figure*}
+
+\subsection{Data Ingestion and Engineering Decisions}
+Our fetcher module (\texttt{src/fetcher.py}) supports both official YouTube Data API v3 access and a zero-key fallback (\texttt{youtube-comment-downloader} plus YouTube oEmbed metadata) with local JSON caching (\texttt{cache/}). During live validation, we encountered and resolved three critical engineering issues:
+\begin{enumerate}
+    \item \textbf{Nested Reply-Thread Skew:} Early live tests on an educational video (\texttt{aircAruvnKk}, 3Blue1Brown) initially produced an anomalous 46.7\% negative rate (score 55.7/100). Inspection revealed that the scraper interleaved nested reply chains (\texttt{reply=True}) from a single heated argument thread into the 60-comment sample. Filtering strictly to top-level comments immediately corrected the sample distribution to 59.3\% positive / 16.9\% negative (score 65.8/100).
+    \item \textbf{Connection Drop Resilience:} Rapid multi-page pagination occasionally triggered YouTube HTTP drops (\texttt{RemoteDisconnected}). Adding polite pagination pacing (\texttt{sleep=0.25s}), 3-attempt exponential backoff retries, and graceful partial-stream preservation ($\ge 25$ comments) eliminated live analysis crashes.
+    \item \textbf{Environment \& Checkpoint Management:} While the host machine ran Python 3.14, CUDA PyTorch wheels lacked stable support; isolating a dedicated Python 3.12 virtual environment enabled full RTX 4060 acceleration (\texttt{torch 2.11.0+cu128}). Because fine-tuned Transformer weights exceed GitHub's 100~MB limit (313~MB and 1.06~GB), checkpoints are excluded via \texttt{.gitignore} and reproduced via \texttt{training/run\_all.py} or shared via compressed archive.
+\end{enumerate}
+
+\subsection{Domain-Specific Preprocessing Pipeline}
+To preserve contextual cues for Transformers while reducing sparsity for classical/RNN models, we implement two dedicated cleaning tracks:
+\begin{itemize}
+    \item \textbf{Transformer Track:} HTML entity unescaping, tag stripping, URL/mention normalization (\texttt{http}, \texttt{@user}), and elongation capping (e.g., ``soooo'' $\rightarrow$ ``soo''), deliberately preserving casing, punctuation, and emojis.
+    \item \textbf{Classical/RNN Track:} Lowercasing (Turkish-aware \texttt{I/\.I}), URL/timestamp removal, emoji-to-token conversion (\texttt{emoji.demojize}, e.g., \texttt{emoji\_fire}), and stop-word filtering across English and Turkish.
+\end{itemize}
+Additionally, \texttt{src/preprocess.py} extracts \texttt{H:MM:SS} / \texttt{MM:SS} timestamps prior to cleaning (clustered in 5-second buckets to surface the most discussed video moments), filters promotional/copy-paste spam, and flags profanity/toxicity via word-boundary lexicon matching. During testing, substring aspect matching caused false hits (e.g., Turkish ``ses'' matching English ``processes''); replacing substring checks with exact token-set boundary matching resolved all false aspect triggers.
+
+\subsection{Multi-Dimensional Video Evaluation Engine (0--100)}
+Rather than reporting raw sentiment ratios, \texttt{src/scorer.py} aggregates comment-level probability vectors $(P_{\text{neg}}, P_{\text{neu}}, P_{\text{pos}})$ into a five-signal Video Scorecard. For each valid non-toxic comment $i \in \{1,\dots,N\}$, we compute a continuous polarity score $s_i = P_{\text{pos},i} - P_{\text{neg},i} \in [-1,+1]$ and a logarithmic community-endorsement weight:
+\begin{equation}
+w_i = 1 + \ln(1 + \text{likes}_i), \qquad \bar{S} = \frac{\sum_{i=1}^{N} w_i s_i}{\sum_{i=1}^{N} w_i}
+\end{equation}
+Logarithmic weighting reflects high-like consensus without allowing a single viral comment to dominate the score. To prevent small samples from producing extreme ratings, we apply Bayesian confidence smoothing with prior strength $m = 25$ toward neutral ($0$):
+\begin{equation}
+S_{\text{adj}} = \frac{N}{N + m} \cdot \bar{S}, \qquad \text{Score}_{\text{sent}} = 50 \cdot (S_{\text{adj}} + 1)
+\end{equation}
+Community Health penalizes spam and toxic ratios over total fetched comments $N_{\text{raw}}$, while Polarization measures audience disagreement:
+\begin{equation}
+\text{Score}_{\text{health}} = \text{clip}\!\left(100\left(1 - \frac{N_{\text{spam}} + 2 N_{\text{toxic}}}{N_{\text{raw}}}\right), 0, 100\right)
+\end{equation}
+\begin{equation}
+K = 2 \cdot \min(P_{\text{pos}}, P_{\text{neg}}) \in [0, 1]
+\end{equation}
+The final Overall Video Evaluation Score combines sentiment quality and community health:
+\begin{equation}
+\text{Score}_{\text{overall}} = \text{clip}\!\left(0.85 \cdot \text{Score}_{\text{sent}} + 0.15 \cdot \text{Score}_{\text{health}}, 0, 100\right)
+\end{equation}
+Videos are automatically labeled as \textit{Highly Recommended} ($\ge 80$), \textit{Generally Positive} ($65$--$79$), \textit{Polarized / Controversial} ($K \ge 0.56$ and $40 \le \text{Score}_{\text{overall}} \le 68$), \textit{Mixed / Neutral} ($45$--$64$), or \textit{Low Satisfaction} ($< 45$), alongside TF-IDF keyphrase polarity extraction and five aspect-level quality scores (\textit{Explanation \& Clarity}, \textit{Content \& Accuracy}, \textit{Audio \& Visuals}, \textit{Pacing \& Editing}, and \textit{Usefulness \& Value}).
+
+% ============================================================
+\section{Datasets and Experimental Setup}
+All training and evaluation experiments were executed locally on an \textbf{NVIDIA GeForce RTX 4060 Laptop GPU (8~GB VRAM)} with a 16-core CPU using PyTorch 2.11+cu128, Hugging Face Transformers~\cite{wolf2020transformers}, and scikit-learn, with fixed random seed 42 and FP16 mixed precision (\texttt{torch.amp}). Table~\ref{tab:datasets} details the six datasets used across our training, domain-transfer, and data-quality studies, and Fig.~\ref{fig:dataset_dist} visualizes the primary class imbalance in TweetEval.
+
+\begin{table}[t]
+\centering
+\caption{Summary of Datasets Used Across Training and Evaluation}
+\label{tab:datasets}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{Lang} & \textbf{Annotation} & \textbf{Train / Val / Test} & \textbf{Role} \\
+\midrule
+TweetEval Sentiment~\cite{barbieri2020tweeteval} & EN & Human & 45.6K / 2.0K / 12.3K & Stage 1 EN \\
+Winvoker TR Sentiment & TR & Human & 25.0K / 2.0K / 5.0K & Stage 1 TR \\
+AmaanP314 YouTube (2025) & EN & Auto (Noisy) & 18.0K / 2.0K / 3.0K & Stage 2A Exp. \\
+GoEmotions~\cite{demszky2020goemotions} (ACL'20) & EN & Human (3--5x) & 18.0K / 4.5K / 4.6K & Stage 2B Slang \\
+YouTube Curated Test & EN / TR & Human & -- / -- / 90 EN, 60 TR & Domain Eval \\
+3Blue1Brown Live Audit & EN & Real Video & -- / -- / 497 comments & Error Audit \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{dataset_distribution.png}
+\caption{Class distributions of the TweetEval sentiment benchmark (exhibiting minority negative class imbalance) and the balanced English YouTube domain-transfer test set ($N=90$).}
+\label{fig:dataset_dist}
+\end{figure}
+
+% ============================================================
+\section{Model Training, Optimization, and Results}
+
+\subsection{Preprocessing and Feature Engineering Ablation}
+Before model selection, we conducted a controlled ablation study on TweetEval validation ($N=2{,}000$) using class-balanced Logistic Regression ($C=1.0$). As shown in Table~\ref{tab:ablation} and Fig.~\ref{fig:ablation}, converting emojis into semantic tokens and combining sublinear word (1--2 gram) with character (3--5 gram) TF-IDF features improved validation Macro-F1 by \textbf{+2.85 percentage points} (0.6348 $\rightarrow$ 0.6633), confirming that emoji cues and subword morphology strongly benefit informal social text.
+
+\begin{table}[t]
+\centering
+\caption{Preprocessing \& Feature Engineering Ablation (TweetEval Val)}
+\label{tab:ablation}
+\scriptsize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Preprocessing \& Feature Variant} & \textbf{Val Acc} & \textbf{Val Macro-F1} \\
+\midrule
+1. Raw Text + Word Unigrams & 0.6530 & 0.6348 \\
+2. Cleaned (No Emojis) + Word Unigrams & 0.6545 & 0.6357 \\
+3. Cleaned + Emoji Tokens + Word (1--2 grams) & 0.6620 & 0.6418 \\
+\textbf{4. Cleaned + Emoji + Word(1--2) \& Char(3--5)} & \textbf{0.6840} & \textbf{0.6633} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{ablation_study.png}
+\caption{Validation Macro-F1 gains across incremental preprocessing and TF-IDF feature engineering stages.}
+\label{fig:ablation}
+\end{figure}
+
+\subsection{Hyperparameter Optimization and Architecture Comparison}
+We trained and tuned five distinct English sentiment architectures on all 45,615 TweetEval training samples:
+\begin{itemize}
+    \item \textbf{Classical ML (3-Fold Stratified GridSearchCV):} Complement Naive Bayes (best $\alpha=0.5$), Calibrated LinearSVC (best $C=0.25$, balanced), and Logistic Regression (best $C=1.0$, balanced) using the winning Word+Char TF-IDF union.
+    \item \textbf{Custom BiLSTM + Additive Attention (From Scratch):} A 2-layer bidirectional LSTM (embedding dim 128, hidden dim 128 per direction, vocabulary 25,000, dropout 0.35, LayerNorm, inverse-frequency class weights, AdamW $\text{lr}=2\times 10^{-3}$, ReduceLROnPlateau, early stopping at epoch 9; trained in 51~s on RTX 4060).
+    \item \textbf{Fine-Tuned DistilRoBERTa:} Starting from pure masked LM \texttt{distilroberta-base} (randomly initialized 3-class head), we first ran a learning-rate sweep over $\{2\times 10^{-5}, 3\times 10^{-5}, 5\times 10^{-5}\}$ on a 10,000-sample stratified subset, selecting $\text{lr}=2\times 10^{-5}$ (Val Macro-F1 0.6568 vs.\ 0.6564 and 0.6529). Full fine-tuning for 3 epochs with tempered class weights ($\sqrt{w_c}$), cosine warmup (10\%), and FP16 completed in 7.8 minutes.
+\end{itemize}
+
+Table~\ref{tab:models}, Fig.~\ref{fig:model_comp}, Fig.~\ref{fig:curves}, and Fig.~\ref{fig:cm} report the results. Fine-Tuned DistilRoBERTa outperforms the strongest classical model by \textbf{+7.57 Macro-F1} on the large-scale TweetEval Test benchmark (0.6905 vs.\ 0.6148) and \textbf{+18.81 Macro-F1} on the curated English YouTube test set (0.9778 vs.\ 0.7897). Interestingly, Tuned TF-IDF+LogReg outperformed BiLSTM+Attention trained from scratch (0.6148 vs.\ 0.5834), illustrating that character $n$-gram lexical features generalize better than uninitialized embeddings on noisy short texts.
+
+\textbf{Methodological Note on Realistic vs.\ Curated Evaluation:} It is important to distinguish between the curated YouTube test set ($N=90$, Macro-F1 0.9778) and large-scale noisy benchmarks. Because the 90-comment YouTube set consists of clean, unambiguous, explicitly phrased comments without heavy sarcasm or domain noise, its 0.9778 score represents a \textit{controlled upper-bound sanity indicator} rather than expected wild-web accuracy. Accordingly, we report realistic generalization performance on large-scale, human-annotated noisy social corpora—specifically \textbf{TweetEval Test ($N=12{,}284$, Macro-F1 0.6905)}, \textbf{GoEmotions Human Test ($N=4{,}575$, Macro-F1 0.7397)}, and \textbf{Winvoker Turkish Test ($N=5{,}000$, Macro-F1 0.9131)}—supplemented by live error auditing on 497 raw YouTube comments in Section~VI.
+
+\begin{table}[t]
+\centering
+\caption{Cross-Architecture Benchmark (Trained on TweetEval 45.6K; Curated YT Set Is a Clean Upper-Bound Check)}
+\label{tab:models}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Model Architecture} & \multicolumn{2}{c}{\textbf{TweetEval Test}} & \multicolumn{2}{c}{\textbf{YouTube Test}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & Acc & Mac-F1 & Acc & Mac-F1 \\
+\midrule
+Complement NB ($\alpha=0.5$) & 0.5662 & 0.5684 & 0.7889 & 0.7889 \\
+TF-IDF + LinearSVC ($C=0.25$) & 0.6215 & 0.6032 & 0.7222 & 0.7141 \\
+TF-IDF + LogReg ($C=1.0$) & 0.6152 & 0.6148 & 0.7889 & 0.7897 \\
+BiLSTM + Attention (Scratch) & 0.5860 & 0.5834 & 0.7556 & 0.7555 \\
+\textbf{Fine-Tuned DistilRoBERTa} & \textbf{0.6890} & \textbf{0.6905} & \textbf{0.9778} & \textbf{0.9778} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{model_comparison_chart.png}
+\caption{In-domain TweetEval Test ($N=12{,}284$) versus YouTube Domain-Transfer Test ($N=90$) Macro-F1 across all five trained architectures.}
+\label{fig:model_comp}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{bilstm_learning_curves.png}
+\vspace{2pt}
+\includegraphics[width=\columnwidth]{transformer_learning_curves.png}
+\caption{Training/validation loss and Macro-F1 learning curves for Custom BiLSTM+Attention (top) and Fine-Tuned DistilRoBERTa (bottom).}
+\label{fig:curves}
+\end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{confusion_matrices.png}
+\caption{Side-by-side confusion matrices on the English YouTube domain test set ($N=90$) comparing Tuned TF-IDF+LogReg, Custom BiLSTM+Attention, and Fine-Tuned DistilRoBERTa.}
+\label{fig:cm}
+\end{figure*}
+
+\subsection{Bilingual Fine-Tuning: XLM-RoBERTa (English + Turkish)}
+To support both English and Turkish YouTube communities within a single trained model, we fine-tuned pure \texttt{xlm-roberta-base} on 49,999 balanced bilingual comments (25,000 English TweetEval + 24,999 balanced 3-class Turkish Winvoker) for 3 epochs (batch size 32, gradient accumulation 2, $\text{lr}=2\times 10^{-5}$, FP16, 15.4~min on RTX 4060). Training telemetry was streamed every 10 optimizer steps to \texttt{eval/live\_training\_status.json}, powering an auto-refreshing Streamlit Live Training Monitor displaying exact ETA, loss curve, and GPU VRAM.
+
+As shown in Table~\ref{tab:bilingual} and Fig.~\ref{fig:multi_curves}, the single bilingual model matches monolingual DistilRoBERTa on English (0.6849 TweetEval F1, 0.9779 EN YouTube F1) while achieving \textbf{0.8996 Macro-F1 (93.4\% Accuracy)} on Turkish Winvoker Test and \textbf{0.8087 Macro-F1} on Turkish YouTube comments. Error inspection on Turkish YouTube revealed that technical setup questions mentioning ``error/hata'' (neutral) were occasionally pulled toward negative due to domain differences from product reviews.
+
+\begin{table}[t]
+\centering
+\caption{Stage 1 Bilingual Fine-Tuned XLM-RoBERTa Results (EN + TR)}
+\label{tab:bilingual}
+\scriptsize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Evaluation Benchmark} & \textbf{Samples} & \textbf{Accuracy} & \textbf{Macro-F1} \\
+\midrule
+EN TweetEval Test (In-Domain) & 12,284 & 0.6844 & 0.6849 \\
+TR Winvoker Test (In-Domain) & 5,000 & 0.9340 & 0.8996 \\
+EN YouTube Curated Test & 90 & 0.9778 & 0.9779 \\
+TR YouTube Curated Test & 60 & 0.8167 & 0.8087 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{multilingual_learning_curves.png}
+\caption{Step-level training loss and per-epoch English vs.\ Turkish validation Macro-F1 for Bilingual Fine-Tuned XLM-RoBERTa.}
+\label{fig:multi_curves}
+\end{figure}
+
+\subsection{Deployment Optimization: Dynamic INT8 Quantization}
+Because end-user laptops often lack dedicated GPUs, we applied PyTorch post-training dynamic INT8 quantization (\texttt{torch.ao.quantization.quantize\_dynamic}) to all \texttt{nn.Linear} layers of our Fine-Tuned DistilRoBERTa model and benchmarked CPU inference (Table~\ref{tab:quant}). INT8 quantization reduced checkpoint size by \textbf{39.3\%} (313.3~MB $\rightarrow$ 190.1~MB) and accelerated CPU throughput by \textbf{2.57$\times$} (4.43~ms $\rightarrow$ 1.73~ms/comment) with only a 0.0116 Macro-F1 tradeoff (0.9778 $\rightarrow$ 0.9662).
+
+\begin{table}[t]
+\centering
+\caption{CPU Deployment Optimization: FP32 vs.\ Dynamic INT8 Quantization}
+\label{tab:quant}
+\scriptsize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Precision} & \textbf{Size (MB)} & \textbf{Latency (ms)} & \textbf{Speedup} & \textbf{YT Mac-F1} \\
+\midrule
+FP32 (Original) & 313.3 & 4.43 & 1.00$\times$ & 0.9778 \\
+\textbf{INT8 Dynamic} & \textbf{190.1 (-39.3\%)} & \textbf{1.73} & \textbf{2.57$\times$} & \textbf{0.9662} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================
+\section{Iterative Error Analysis and Data-Quality Study}
+Deploying our Stage~1 bilingual model on real YouTube educational videos—specifically 3Blue1Brown's \textit{Linear Algebra} lecture (\texttt{k7RM-ot2NWY}, 497 top-level comments)—uncovered concrete false negatives among the top predicted negative remarks. Qualitative inspection classified these failures into three distinct linguistic phenomena:
+\begin{enumerate}
+    \item \textbf{Temporal \& Platform Slang Shift:} Modern YouTube praise containing lexical intensifiers or Gen-Z slang—such as \textit{``This channel is so damn underrated''} ($-0.99$) and \textit{``This playlist is so goated ... 😭''} ($-0.93$)—was absent from 2013--2017 Twitter data.
+    \item \textbf{Sentiment--Target Mismatch:} Comments criticizing external actors to implicitly praise the creator, e.g., \textit{``why dont the teachers just tell me this stuff lmao''} ($-0.87$) and \textit{``what my professor failed to explain... without any unnecessary BS''} ($-0.78$).
+    \item \textbf{Humorous Hyperbole \& Irony:} Playful exaggeration such as \textit{``im going to hunt down my math teachers for not explaining like this''} ($-0.79$) or \textit{``Bad Videos $\rightarrow$ This folder is empty''} ($-0.83$).
+\end{enumerate}
+
+\subsection{Stage 2A (Negative Experiment): Auto-Labeled 1M YouTube Data}
+To address YouTube slang shift, we first tested Stage~2A domain adaptation (\texttt{training/adapt\_youtube\_domain.py}) using 18,000 comments from the 1.03M-row 2025 YouTube dataset (\texttt{AmaanP314/youtube-comment-sentiment}, strictly split by \texttt{VideoID} to guarantee zero cross-video leakage) plus 6,000 Turkish replay samples. Although Macro-F1 on that dataset's held-out test split jumped by \textbf{+6.60 points} (0.6347 $\rightarrow$ 0.7007) and flipped \textit{``so damn underrated''} from $-0.99$ to $+0.91$, a live audit on the 497 real 3Blue1Brown comments revealed a critical regression: \textbf{false negatives rose from 17 (3.4\%) to 27 (5.4\%)}. Clear praise such as \textit{``Why are these videos SO good??!''} flipped from \texttt{Positive (+0.84)} to \texttt{Negative (-0.70)}, and \textit{``These videos are absolutely incredible—you're spoiling us!''} flipped from \texttt{+0.87} to \texttt{-0.08}. Inspection traced this failure to \textbf{weak-label noise and an artificial 33.3\% negative class prior} inherent to auto-labeled million-row web scrapes.
+
+\subsection{Stage 2B (Solution): Human-Annotated GoEmotions Adaptation}
+Guided by this diagnostic, we reverted to our clean human-annotated Stage~1 checkpoint and conducted Stage~2B adaptation (\texttt{training/adapt\_goemotions.py}) using 18,000 \textbf{100\% human-annotated} informal Reddit comments from Google Research's \texttt{GoEmotions}~\cite{demszky2020goemotions} (mapped via the official ACL~2020 3-class sentiment grouping with strict single-polarity consensus and natural class priors) combined with 6,000 Turkish Winvoker and 4,000 TweetEval replay samples.
+
+As summarized in Table~\ref{tab:data_quality} and Fig.~\ref{fig:goemotions}, Stage~2B delivered consistent gains without noisy contamination: informal-slang Macro-F1 on the GoEmotions human test split ($N=4{,}575$) surged by \textbf{+11.33 points} (0.6264 $\rightarrow$ 0.7397), Turkish Macro-F1 reached a new peak of \textbf{0.9131} (94.4\% accuracy), and false negatives on the 497 real 3Blue1Brown comments dropped from 27 (5.4\%, Stage~2A) and 17 (3.4\%, Stage~1) down to \textbf{12 (2.4\%)}—a \textbf{55.6\% false-negative reduction} over Stage~2A and \textbf{29.4\% reduction} over Stage~1. Idiomatic praise comments previously broken by Stage~2A were cleanly recovered (e.g., \textit{``you're spoiling us!''} restored to \texttt{Positive +0.98}; \textit{``carrying tertiary maths education''} and \textit{``it's a crime how I passed...''} removed from negative).
+
+\begin{table}[t]
+\centering
+\caption{Data-Quality Study: Stage 1 vs.\ 2A (Auto-Labeled) vs.\ 2B (Human)}
+\label{tab:data_quality}
+\scriptsize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Model Stage} & \textbf{GoEmotions F1} & \textbf{TR Test F1} & \textbf{3B1B Negs (/497)} \\
+\midrule
+Stage 1 (Human Baseline) & 0.6264 & 0.9014 & 17 (3.4\%) \\
+Stage 2A (+18K Auto YT) & --- \textit{(Noisy)} & 0.9043 & 27 (5.4\% $\uparrow$) \\
+\textbf{Stage 2B (+18K GoEmotions)} & \textbf{0.7397 (+11.3)} & \textbf{0.9131} & \textbf{12 (2.4\% $\downarrow$)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{goemotions_adaptation_comparison.png}
+\caption{Stage~1 vs.\ Stage~2A (auto-labeled, noisy) vs.\ Stage~2B (human-annotated GoEmotions) showing +11.33 informal-slang F1 gain and 55.6\% false-negative reduction on real YouTube comments.}
+\label{fig:goemotions}
+\end{figure}
+
+% ============================================================
+\section{Conclusion and Future Work}
+We presented a complete NLP engineering and research framework for bilingual YouTube comment analysis and multi-dimensional video evaluation. Across systematic ablation, hyperparameter optimization, five trained model architectures, bilingual XLM-RoBERTa fine-tuning, INT8 quantization, and live error analysis, our experiments yield two major takeaways: (1) fine-tuned Transformers paired with multi-dimensional scoring (like-weighting, Bayesian smoothing, polarization, aspect satisfaction, and community health) provide vastly more informative video evaluations than naive polarity percentages, and (2) \textit{annotation quality outweighs raw dataset volume}—adapting on clean human-labeled \texttt{GoEmotions} comments reduced real-world false negatives by 55.6\% compared to million-row auto-labeled web data.
+
+Future work will target the remaining error mode identified in Section~VI—\textit{sentiment--target mismatch}—by incorporating Target-Specific Aspect-Based Sentiment Analysis (distinguishing sentiment aimed at the video creator from sentiment aimed at external subjects such as school instructors), adding an auxiliary irony/sarcasm classifier trained on SemEval-2018 Irony, conducting human video-level Spearman rank-correlation evaluation, and publishing model checkpoints to Hugging Face Hub for seamless zero-setup deployment.
+
+% ============================================================
+\begin{thebibliography}{10}
+
+\bibitem{vaswani2017attention}
+A.~Vaswani \textit{et al.}, ``Attention is all you need,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~30, 2017.
+
+\bibitem{liu2019roberta}
+Y.~Liu \textit{et al.}, ``RoBERTa: A robustly optimized BERT pretraining approach,'' \textit{arXiv preprint arXiv:1907.11692}, 2019.
+
+\bibitem{sanh2019distilbert}
+V.~Sanh, L.~Debut, J.~Chaumond, and T.~Wolf, ``DistilBERT, a distilled version of BERT: Smaller, faster, cheaper and lighter,'' \textit{arXiv preprint arXiv:1910.01108}, 2019.
+
+\bibitem{conneau2020xlmr}
+A.~Conneau \textit{et al.}, ``Unsupervised cross-lingual representation learning at scale,'' in \textit{Proc. 58th Annu. Meeting Assoc. Comput. Linguist. (ACL)}, 2020, pp.~8440--8451.
+
+\bibitem{barbieri2020tweeteval}
+F.~Barbieri, J.~Camacho-Collados, L.~Espinosa-Anke, and L.~Neves, ``TweetEval: Unified benchmark and comparative evaluation for tweet classification,'' in \textit{Findings Assoc. Comput. Linguist.: EMNLP}, 2020, pp.~1644--1650.
+
+\bibitem{demszky2020goemotions}
+D.~Demszky \textit{et al.}, ``GoEmotions: A dataset of fine-grained emotions,'' in \textit{Proc. 58th Annu. Meeting Assoc. Comput. Linguist. (ACL)}, 2020, pp.~4040--4054.
+
+\bibitem{bahdanau2015neural}
+D.~Bahdanau, K.~Cho, and Y.~Bengio, ``Neural machine translation by jointly learning to align and translate,'' in \textit{Proc. Int. Conf. Learn. Represent. (ICLR)}, 2015.
+
+\bibitem{pedregosa2011scikit}
+F.~Pedregosa \textit{et al.}, ``Scikit-learn: Machine learning in Python,'' \textit{J. Mach. Learn. Res.}, vol.~12, pp.~2825--2830, 2011.
+
+\bibitem{wolf2020transformers}
+T.~Wolf \textit{et al.}, ``Transformers: State-of-the-art natural language processing,'' in \textit{Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP): System Demonstrations}, 2020, pp.~38--45.
+
+\bibitem{paszke2019pytorch}
+A.~Paszke \textit{et al.}, ``PyTorch: An imperative style, high-performance deep learning library,'' in \textit{Adv. Neural Inf. Process. Syst. (NeurIPS)}, vol.~32, 2019.
+
+\end{thebibliography}
+
+\end{document}

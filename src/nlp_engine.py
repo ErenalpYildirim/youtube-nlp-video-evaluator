@@ -22,29 +22,39 @@ FALLBACK_MULTILINGUAL = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
 
 MODEL_REGISTRY = {
     "finetuned_xlmr_multilingual": {
-        "display_name": "Fine-Tuned XLM-RoBERTa (Ours — EN + TR)",
+        "display_name": "Fine-Tuned XLM-RoBERTa (EN + TR)",
         "type": "hf_local",
         "path": FINETUNED_XLMR_DIR,
+        "badge": "⭐ Best Overall (Recommended)",
+        "description": "Bilingual (EN + TR) Transformer adapted on human-labeled GoEmotions, TweetEval & Winvoker. Lowest false negatives on real videos (TR F1: 0.913 · GoEmotions F1: 0.740).",
     },
     "finetuned_distilroberta": {
-        "display_name": "Fine-Tuned DistilRoBERTa (Ours — EN)",
+        "display_name": "Fine-Tuned DistilRoBERTa (EN)",
         "type": "hf_local",
         "path": FINETUNED_DIR,
+        "badge": "⚡ Fast English Transformer",
+        "description": "Lightweight fine-tuned Transformer for English videos (TweetEval Test F1: 0.691 across 12.3K comments). Faster CPU inference than XLM-RoBERTa.",
     },
     "custom_bilstm": {
-        "display_name": "Custom BiLSTM + Attention (Ours — EN)",
+        "display_name": "Custom BiLSTM + Attention (EN)",
         "type": "bilstm",
         "path": BILSTM_CKPT,
+        "badge": "🧠 Neural Baseline (Scratch)",
+        "description": "2-layer PyTorch BiLSTM with additive self-attention trained from scratch for English comments (TweetEval Test F1: 0.583).",
     },
     "tuned_tfidf_logreg": {
-        "display_name": "Tuned TF-IDF + LogReg (Ours — EN)",
+        "display_name": "Tuned TF-IDF + Logistic Regression (EN)",
         "type": "classical",
         "path": CLASSICAL_JOBLIB,
+        "badge": "🚀 Ultra-Fast Classical ML",
+        "description": "GridSearchCV-tuned Word+Char TF-IDF + Logistic Regression for English comments (TweetEval Test F1: 0.615). Near-instant CPU speed.",
     },
     "multilingual_xlmr": {
-        "display_name": "XLM-RoBERTa Pretrained (Fallback — EN + TR)",
+        "display_name": "XLM-RoBERTa Pretrained (EN + TR)",
         "type": "hf_hub",
         "path": FALLBACK_MULTILINGUAL,
+        "badge": "🌐 Pre-trained Multilingual",
+        "description": "Off-the-shelf multilingual Twitter-trained XLM-RoBERTa supporting both English and Turkish without local fine-tuned weights.",
     },
 }
 
