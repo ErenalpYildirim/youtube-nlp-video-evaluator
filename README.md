@@ -79,8 +79,8 @@ Models were trained on an NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM) using f
 | Custom BiLSTM + Attention | 0.6442 | 0.5860 | 0.5834 |
 | TF-IDF + LinearSVC (`C=0.25`) | 0.6581 | 0.6215 | 0.6032 |
 | TF-IDF + Logistic Regression (`C=1.0`) | 0.6633 | 0.6152 | 0.6148 |
-| Bilingual XLM-RoBERTa (Stage 1) | 0.7194 | 0.6844 | 0.6849 |
-| **Fine-Tuned DistilRoBERTa** | **0.7121** | **0.6890** | **0.6905** |
+| Bilingual XLM-RoBERTa (Stage 1) | **0.7194** | 0.6844 | 0.6849 |
+| **Fine-Tuned DistilRoBERTa** | 0.7121 | **0.6890** | **0.6905** |
 
 ### 3. Bilingual Fine-Tuning & Informal-Language Adaptation (XLM-RoBERTa)
 
