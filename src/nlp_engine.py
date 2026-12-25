@@ -27,7 +27,7 @@ MODEL_REGISTRY = {
         "path": FINETUNED_XLMR_DIR,
         "hf_repo": "erenalpyildirim/youtube-sentiment-xlmr-en-tr",
         "badge": "⭐ Best Overall (Recommended)",
-        "description": "Bilingual (EN + TR) Transformer adapted on human-labeled GoEmotions, TweetEval & Winvoker. Lowest false negatives on real videos (TR F1: 0.913 · GoEmotions F1: 0.740).",
+        "description": "Bilingual (EN + TR) Transformer fine-tuned on TweetEval, Winvoker & human-annotated GoEmotions (TR F1: 0.913 · GoEmotions F1: 0.740).",
     },
     "finetuned_distilroberta": {
         "display_name": "Fine-Tuned DistilRoBERTa (EN)",
