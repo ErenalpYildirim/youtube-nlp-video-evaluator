@@ -123,7 +123,8 @@ youtube-nlp-video-evaluator/
 │   ├── train_multilingual.py     # Bilingual EN + TR XLM-RoBERTa fine-tuning
 │   ├── adapt_youtube_domain.py   # Stage 2A auto-labeled domain adaptation experiment
 │   ├── adapt_goemotions.py       # Stage 2B human-annotated GoEmotions adaptation
-│   ├── optimize_model.py         # INT8 quantization benchmark and comparison plots
+│   ├── generate_real_benchmarks.py # Real TweetEval/GoEmotions plots, confusion matrices, and INT8 CPU benchmark
+│   ├── optimize_model.py         # Legacy initial quantization helper (superseded by generate_real_benchmarks.py)
 │   ├── upload_to_hf.py           # Script to publish fine-tuned checkpoints to Hugging Face Hub
 │   └── run_all.py                # End-to-end training pipeline runner
 ├── models/                       # Local lightweight trained models (BiLSTM & TF-IDF+LogReg)
