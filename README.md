@@ -71,17 +71,16 @@ Models were trained on an NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM) using f
 | Cleaned + Emoji Tokens + Word (1–2 grams) | 0.6620 | 0.6418 |
 | Cleaned + Emoji Tokens + Word (1–2) & Char (3–5) Union | **0.6840** | **0.6633** |
 
-### 2. English Architecture Comparison (Trained on TweetEval 45.6K)
+### 2. Cross-Architecture Comparison on Real TweetEval Test (N=12,284)
 
-| Model | TweetEval Test Acc (N=12,284) | TweetEval Test Macro-F1 | Curated YT Test Macro-F1 (N=90) |
+| Model | Val Macro-F1 | Test Acc | Test Macro-F1 |
 | :--- | :---: | :---: | :---: |
-| Complement Naive Bayes (`alpha=0.5`) | 0.5662 | 0.5684 | 0.7889 |
-| TF-IDF + LinearSVC (`C=0.25`) | 0.6215 | 0.6032 | 0.7141 |
-| TF-IDF + Logistic Regression (`C=1.0`) | 0.6152 | 0.6148 | 0.7897 |
-| Custom BiLSTM + Attention | 0.5860 | 0.5834 | 0.7555 |
-| **Fine-Tuned DistilRoBERTa** | **0.6890** | **0.6905** | **0.9778** |
-
-*Note: The 90-comment curated YouTube test set contains clear, unambiguous expressions and acts as an upper-bound check; realistic noisy-text performance is reflected by TweetEval (12,284), GoEmotions (4,575), and Winvoker (5,000).*
+| Complement Naive Bayes (`alpha=0.5`) | 0.6032 | 0.5662 | 0.5684 |
+| Custom BiLSTM + Attention | 0.6442 | 0.5860 | 0.5834 |
+| TF-IDF + LinearSVC (`C=0.25`) | 0.6581 | 0.6215 | 0.6032 |
+| TF-IDF + Logistic Regression (`C=1.0`) | 0.6633 | 0.6152 | 0.6148 |
+| Bilingual XLM-RoBERTa (Stage 1) | 0.7194 | 0.6844 | 0.6849 |
+| **Fine-Tuned DistilRoBERTa** | **0.7121** | **0.6890** | **0.6905** |
 
 ### 3. Bilingual Fine-Tuning & Data Quality Adaptation (XLM-RoBERTa)
 
@@ -91,12 +90,12 @@ Models were trained on an NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM) using f
 | Stage 2A | +18K Auto-Labeled YouTube (Noisy) | — | 0.9043 | 27 (5.4%) |
 | **Stage 2B (Deployed)** | **+18K Human GoEmotions + EN/TR Replay** | **0.7397** | **0.9131** | **12 (2.4%)** |
 
-### 4. CPU Deployment Optimization (Dynamic INT8 Quantization)
+### 4. CPU Deployment Optimization (Dynamic INT8 Quantization on Real TweetEval Test, N=500)
 
-| Precision | Size (MB) | CPU Latency (ms/comment) | Speedup | Curated YT Macro-F1 |
+| Precision | Size (MB) | CPU Latency (ms/comment) | Speedup | Real Macro-F1 |
 | :--- | :---: | :---: | :---: | :---: |
-| FP32 (DistilRoBERTa) | 313.3 | 4.43 | 1.00× | 0.9778 |
-| **INT8 Dynamic** | **190.1 (-39.3%)** | **1.73** | **2.57×** | **0.9662** |
+| FP32 (DistilRoBERTa) | 313.3 | 10.75 | 1.00× | 0.6957 |
+| **INT8 Dynamic** | **190.1 (-39.3%)** | **3.72** | **2.89×** | **0.7137** |
 
 ![Model Comparison](eval/model_comparison_chart.png)
 ![Data Quality Comparison](eval/goemotions_adaptation_comparison.png)
