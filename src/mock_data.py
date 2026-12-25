@@ -8,7 +8,7 @@ MOCK_ANALYSIS_RESULT = {
         "channel": "3Blue1Brown",
         "thumbnail": "https://img.youtube.com/vi/aircAruvnKk/hqdefault.jpg",
     },
-    "model_name": "Fine-Tuned DistilRoBERTa (Ours)",
+    "model_name": "Fine-Tuned XLM-RoBERTa (EN + TR)",
     "stats": {
         "total_fetched": 200,
         "valid_comments": 186,

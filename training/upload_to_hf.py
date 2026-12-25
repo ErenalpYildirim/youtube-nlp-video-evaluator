@@ -53,10 +53,9 @@ def main() -> None:
         uploaded_repos.append(repo_id)
         print(f"Done: https://huggingface.co/{repo_id}")
 
-    print("\n=== Upload Complete ===")
+    print("\nUpload complete:")
     for r in uploaded_repos:
         print(f"  - {r}")
-    print("\nShare your Hugging Face username so src/nlp_engine.py can auto-download these repos!")
 
 
 if __name__ == "__main__":

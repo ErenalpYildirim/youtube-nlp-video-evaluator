@@ -125,7 +125,7 @@ def compute_video_evaluation(
     video_meta: dict[str, Any],
     prep_result: dict[str, Any],
     analyzed_comments: list[dict[str, Any]],
-    model_name: str = "Fine-Tuned DistilRoBERTa (Ours)",
+    model_name: str = "Fine-Tuned XLM-RoBERTa (EN + TR)",
 ) -> dict[str, Any]:
     """Combine NLP outputs into the unified video evaluation JSON contract."""
     total_fetched = prep_result["total_fetched"]
